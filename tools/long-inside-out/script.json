@@ -1,0 +1,925 @@
+{
+ "title": "What Coffee Really Does to Your Body, Minute by Minute",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "FDA, Spilling the Beans: How Much Caffeine Is Too Much? (400 mg/day for healthy adults; 8 oz brewed coffee ~80-100 mg)",
+  "Institute of Medicine 2001, Caffeine for the Sustainment of Mental Task Performance (absorption ~45 min, half-life 2.5-10 h, CYP1A2)",
+  "Fredholm et al. 1999, Pharmacological Reviews (caffeine as adenosine receptor antagonist; receptor upregulation)",
+  "Brown, Cann & Read 1990, Gut (coffee stimulates rectosigmoid motor activity within ~4 min in 29%; decaf too)",
+  "Rao et al. 1998, Eur J Gastroenterol Hepatol (coffee and colonic motor activity)",
+  "Drake et al. 2013, J Clin Sleep Med (400 mg 6 h before bed reduced total sleep by >1 h)",
+  "Juliano & Griffiths 2004, Psychopharmacology (withdrawal onset 12-24 h, peak 20-51 h, lasts 2-9 days; from 100 mg/day)",
+  "Killer, Blannin & Jeukendrup 2014, PLoS One (no dehydration with moderate coffee intake)",
+  "Kim et al. 2021, JAMA Internal Medicine (386,258 UK Biobank participants; each extra daily cup ~3% lower arrhythmia risk)",
+  "Poole et al. 2017, BMJ umbrella review (3-4 cups/day largest risk reduction; liver disease, type 2 diabetes)",
+  "Guest et al. 2021, ISSN position stand: caffeine and exercise performance",
+  "Dulloo et al. 1989, Am J Clin Nutr (caffeine raises metabolic rate a few percent)",
+  "Nathanson 1984, Science (caffeine as a natural insecticide in plants)",
+  "Robertson et al. 1978, NEJM (caffeine raises plasma adrenaline)",
+  "Mayo Clinic, Caffeine content for coffee, tea, soda and more (decaf ~2-15 mg per 8 oz)"
+ ],
+ "lines": [
+  {
+   "text": "Right now, about two billion cups of coffee are being poured around the world every single day.",
+   "shot": [
+    "man",
+    "sip",
+    "",
+    ""
+   ]
+  },
+  {
+   "text": "And almost nobody stops to think about what that drink is actually doing inside their body.",
+   "shot": [
+    "cups",
+    "5",
+    "2 BILLION A DAY"
+   ]
+  },
+  {
+   "text": "Because the moment you take that first sip, a tiny molecule starts a race to your brain,",
+   "shot": [
+    "xr",
+    "brain",
+    "YOUR BRAIN"
+   ]
+  },
+  {
+   "text": "where it quietly switches off the feeling of being tired.",
+   "shot": [
+    "lock",
+    "block",
+    "CAFFEINE"
+   ]
+  },
+  {
+   "text": "So today, we're following one cup of coffee through your body, minute by minute,",
+   "shot": [
+    "clock",
+    "MINUTE BY MINUTE"
+   ]
+  },
+  {
+   "text": "from the first sip, all the way to the next morning,",
+   "shot": [
+    "curve",
+    "rise",
+    "THE NEXT 24 HOURS"
+   ]
+  },
+  {
+   "text": "and you'll find out why the crash happens, and the one mistake that ruins your sleep.",
+   "shot": [
+    "warn",
+    "THE CRASH"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Let's start at minute zero.",
+   "shot": [
+    "chap",
+    "1",
+    "MINUTE ZERO",
+    "THE FIRST SIP"
+   ]
+  },
+  {
+   "text": "You pick up a regular mug of brewed coffee, about eight ounces,",
+   "shot": [
+    "man",
+    "sip",
+    "ONE CUP"
+   ]
+  },
+  {
+   "text": "and inside it, there's somewhere around eighty to a hundred milligrams of caffeine.",
+   "shot": [
+    "stat",
+    "95 MG",
+    "OF CAFFEINE"
+   ]
+  },
+  {
+   "text": "That bitter taste you notice first? That's partly the caffeine itself,",
+   "shot": [
+    "man",
+    "smile",
+    "BITTER"
+   ]
+  },
+  {
+   "text": "because your tongue is built to flag bitter things, a leftover alarm from a time when bitter often meant poison.",
+   "shot": [
+    "xr",
+    "tongue",
+    "BITTER = WARNING"
+   ]
+  },
+  {
+   "text": "In fact, coffee plants make caffeine partly to protect themselves, because it's toxic to many of the insects that try to eat their leaves and seeds.",
+   "shot": [
+    "plant",
+    "NATURAL BUG SPRAY"
+   ]
+  },
+  {
+   "text": "The coffee slides down into your stomach,",
+   "shot": [
+    "stom",
+    "STOMACH"
+   ]
+  },
+  {
+   "text": "and almost right away, your stomach starts making more acid,",
+   "shot": [
+    "stom",
+    "ACID UP"
+   ]
+  },
+  {
+   "text": "which is one reason a cup on an empty stomach can feel a bit rough for some people.",
+   "shot": [
+    "xr",
+    "stomach",
+    "MORE ACID"
+   ]
+  },
+  {
+   "text": "But here's the fast part: caffeine doesn't wait to be digested.",
+   "shot": [
+    "blood",
+    "INTO THE BLOOD"
+   ]
+  },
+  {
+   "text": "It's a small molecule that dissolves in both water and fat,",
+   "shot": [
+    "blood",
+    "ABSORBED"
+   ]
+  },
+  {
+   "text": "so it slips straight through the lining of your stomach and small intestine and into your blood.",
+   "shot": [
+    "blood",
+    "EVERYWHERE"
+   ]
+  },
+  {
+   "text": "And for about a third of people, something else happens surprisingly quickly.",
+   "shot": [
+    "gut",
+    "THE COLON WAKES UP"
+   ]
+  },
+  {
+   "text": "In one study, coffee woke up the lower bowel within about four minutes,",
+   "shot": [
+    "clock",
+    "4 MINUTES"
+   ]
+  },
+  {
+   "text": "and even decaf did it too, which means it's not only the caffeine.",
+   "shot": [
+    "gut",
+    "NOT JUST CAFFEINE"
+   ]
+  },
+  {
+   "text": "Coffee seems to trigger hormones like gastrin that tell your gut to get moving,",
+   "shot": [
+    "xr",
+    "gut",
+    "THE GUT REFLEX"
+   ]
+  },
+  {
+   "text": "which is why that morning cup sends so many people looking for a bathroom.",
+   "shot": [
+    "man",
+    "shock",
+    "URGENT"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Now, around minute ten, things start to get interesting.",
+   "shot": [
+    "chap",
+    "2",
+    "MINUTE 10",
+    "THE BRAIN"
+   ]
+  },
+  {
+   "text": "The caffeine riding in your blood reaches your brain,",
+   "shot": [
+    "blood",
+    "TO THE BRAIN"
+   ]
+  },
+  {
+   "text": "and it crosses the blood brain barrier easily, the security wall most substances can't get through.",
+   "shot": [
+    "xr",
+    "brain",
+    "NO BARRIER"
+   ]
+  },
+  {
+   "text": "To understand what it does there, you need to know why you feel tired in the first place.",
+   "shot": [
+    "man",
+    "tired",
+    "WHY YOU'RE TIRED"
+   ]
+  },
+  {
+   "text": "From the moment you wake up, your brain cells burn energy, and that leaves behind a molecule called adenosine.",
+   "shot": [
+    "lock",
+    "tired",
+    "ADENOSINE"
+   ]
+  },
+  {
+   "text": "Adenosine slowly builds up all day, and it docks onto special receptors on your neurons,",
+   "shot": [
+    "lock",
+    "tired",
+    "SLEEP PRESSURE"
+   ]
+  },
+  {
+   "text": "like a key sliding into a lock, sending one simple message: slow down, it's time to rest.",
+   "shot": [
+    "lock",
+    "tired",
+    "SLOW DOWN"
+   ]
+  },
+  {
+   "text": "The more adenosine that docks, the heavier your eyelids feel.",
+   "shot": [
+    "man",
+    "yawn",
+    "SLEEPY"
+   ]
+  },
+  {
+   "text": "Here's the trick: caffeine is shaped a lot like adenosine.",
+   "shot": [
+    "lock",
+    "block",
+    "LOOKALIKE"
+   ]
+  },
+  {
+   "text": "So it slides into those same locks, but it doesn't turn them.",
+   "shot": [
+    "lock",
+    "block",
+    "WRONG KEY"
+   ]
+  },
+  {
+   "text": "It just sits there, blocking the lock, so the real adenosine can't get in.",
+   "shot": [
+    "lock",
+    "bounce",
+    "BLOCKED"
+   ]
+  },
+  {
+   "text": "The tiredness is still there, waiting, but your brain simply can't hear it anymore.",
+   "shot": [
+    "man",
+    "wide",
+    "AWAKE"
+   ]
+  },
+  {
+   "text": "So caffeine doesn't actually give you energy.",
+   "shot": [
+    "myth",
+    "ENERGY?"
+   ]
+  },
+  {
+   "text": "It hides your tiredness, which is a very different thing, and that matters later.",
+   "shot": [
+    "truth",
+    "IT HIDES TIREDNESS"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Somewhere between thirty minutes and an hour, you hit the peak.",
+   "shot": [
+    "chap",
+    "3",
+    "MINUTE 45",
+    "THE PEAK"
+   ]
+  },
+  {
+   "text": "By then, almost all of the caffeine has been absorbed, and the level in your blood is at its highest.",
+   "shot": [
+    "curve",
+    "peak",
+    "PEAK"
+   ]
+  },
+  {
+   "text": "With the brakes taken off, your nervous system revs up,",
+   "shot": [
+    "xr",
+    "body",
+    "ALERT MODE"
+   ]
+  },
+  {
+   "text": "and your adrenal glands release more adrenaline, the same hormone behind your fight or flight response.",
+   "shot": [
+    "xr",
+    "adrenal",
+    "ADRENALINE"
+   ]
+  },
+  {
+   "text": "Your heart may beat a little faster,",
+   "shot": [
+    "heart",
+    "HEART RATE"
+   ]
+  },
+  {
+   "text": "and your blood pressure can rise by a few points, especially if you don't usually drink coffee.",
+   "shot": [
+    "heart",
+    "BLOOD PRESSURE"
+   ]
+  },
+  {
+   "text": "Meanwhile, chemicals like dopamine get a small boost in the parts of the brain linked to motivation,",
+   "shot": [
+    "man",
+    "grin",
+    "FOCUS"
+   ]
+  },
+  {
+   "text": "so your reaction time gets quicker, and simple tasks feel easier to stick with.",
+   "shot": [
+    "man",
+    "point",
+    "FASTER REACTIONS"
+   ]
+  },
+  {
+   "text": "And for a typical person, those effects last a few hours, fading slowly rather than switching off all at once.",
+   "shot": [
+    "clock",
+    "A FEW HOURS"
+   ]
+  },
+  {
+   "text": "Athletes know this well. In studies, a moderate dose of caffeine helps people run, swim and cycle a little longer,",
+   "shot": [
+    "run",
+    "ENDURANCE"
+   ]
+  },
+  {
+   "text": "partly because the same workout simply feels less hard.",
+   "shot": [
+    "run",
+    "FEELS EASIER"
+   ]
+  },
+  {
+   "text": "Your metabolism speeds up a little too, burning a few percent more calories for a few hours.",
+   "shot": [
+    "stat",
+    "+3%",
+    "METABOLISM"
+   ]
+  },
+  {
+   "text": "But before you call it a fat burner, that boost is small, and your body adapts to it over time.",
+   "shot": [
+    "myth",
+    "FAT BURNER"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Now let's jump ahead to hour five.",
+   "shot": [
+    "chap",
+    "4",
+    "HOUR 5",
+    "THE HALF LIFE"
+   ]
+  },
+  {
+   "text": "While you were enjoying the buzz, your liver was busy breaking the caffeine down,",
+   "shot": [
+    "xr",
+    "liver",
+    "THE LIVER"
+   ]
+  },
+  {
+   "text": "using one main enzyme with a not so catchy name, C Y P one A two.",
+   "shot": [
+    "liver",
+    "CYP1A2"
+   ]
+  },
+  {
+   "text": "For a typical healthy adult, it takes around five hours to clear half of the caffeine.",
+   "shot": [
+    "curve",
+    "half",
+    "HALF-LIFE"
+   ]
+  },
+  {
+   "text": "That's called the half life, and it means at hour five, half of that coffee is still in you.",
+   "shot": [
+    "curve",
+    "half",
+    "STILL HALF"
+   ]
+  },
+  {
+   "text": "But that number swings a lot between people, from about three hours to seven or more.",
+   "shot": [
+    "bars",
+    "FAST",
+    "3 H",
+    "SLOW",
+    "7 H"
+   ]
+  },
+  {
+   "text": "Part of it is your genes. Some people carry a fast version of that liver enzyme,",
+   "shot": [
+    "liver",
+    "GENES"
+   ]
+  },
+  {
+   "text": "while others are slow metabolizers, who can feel one afternoon coffee late into the night.",
+   "shot": [
+    "man",
+    "tired",
+    "SLOW"
+   ]
+  },
+  {
+   "text": "Pregnancy can slow caffeine clearance down a lot, especially later on,",
+   "shot": [
+    "warn",
+    "PREGNANCY = SLOWER"
+   ]
+  },
+  {
+   "text": "and some medicines can do the same, while smoking actually speeds it up.",
+   "shot": [
+    "warn",
+    "SOME MEDS TOO"
+   ]
+  },
+  {
+   "text": "And as the caffeine slowly leaves, something sneaky happens.",
+   "shot": [
+    "lock",
+    "flood",
+    "THE CRASH"
+   ]
+  },
+  {
+   "text": "Remember all that adenosine that kept piling up while the locks were blocked?",
+   "shot": [
+    "lock",
+    "flood",
+    "ADENOSINE RUSH"
+   ]
+  },
+  {
+   "text": "As the caffeine lets go, it rushes into the open receptors, and that's the crash you feel in the afternoon.",
+   "shot": [
+    "man",
+    "yawn",
+    "THE CRASH"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Which brings us to the mistake that ruins so many nights.",
+   "shot": [
+    "chap",
+    "5",
+    "HOUR 10",
+    "BEDTIME"
+   ]
+  },
+  {
+   "text": "Let's say you had a large, strong coffee at four in the afternoon and you go to bed at ten.",
+   "shot": [
+    "bed",
+    "WIDE AWAKE"
+   ]
+  },
+  {
+   "text": "Six hours later, a big chunk of that caffeine is still circulating in your brain.",
+   "shot": [
+    "curve",
+    "bed",
+    "STILL IN YOU"
+   ]
+  },
+  {
+   "text": "You might fall asleep fine, but your deep sleep gets lighter and more broken.",
+   "shot": [
+    "bed",
+    "LIGHTER SLEEP"
+   ]
+  },
+  {
+   "text": "In one sleep lab study, caffeine taken six hours before bed cut total sleep by more than an hour,",
+   "shot": [
+    "stat",
+    "1 HOUR",
+    "LESS SLEEP"
+   ]
+  },
+  {
+   "text": "and the strange part is that many people didn't notice anything was wrong.",
+   "shot": [
+    "man",
+    "smile",
+    "\"I SLEPT FINE\""
+   ]
+  },
+  {
+   "text": "Then you wake up groggy, reach for more coffee to fix it, and the loop starts again.",
+   "shot": [
+    "man",
+    "tired",
+    "TIRED AGAIN"
+   ]
+  },
+  {
+   "text": "That's why many sleep experts suggest a caffeine cut off of around six to eight hours before bed.",
+   "shot": [
+    "clock",
+    "CUT-OFF TIME"
+   ]
+  },
+  {
+   "text": "So if you want the boost without paying for it at night, have your coffee earlier in the day, and get some daylight in the morning instead.",
+   "shot": [
+    "man",
+    "point",
+    "EARLIER = BETTER"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Now, what if you do this every single day?",
+   "shot": [
+    "chap",
+    "6",
+    "DAY 2",
+    "THE HABIT"
+   ]
+  },
+  {
+   "text": "Your brain notices that its adenosine locks keep getting blocked, and it fights back.",
+   "shot": [
+    "lock",
+    "more",
+    "MORE LOCKS"
+   ]
+  },
+  {
+   "text": "It appears to grow extra receptors, so you need more caffeine to feel the same kick.",
+   "shot": [
+    "lock",
+    "more",
+    "TOLERANCE"
+   ]
+  },
+  {
+   "text": "That's tolerance, and for some effects it can start building within just a few days.",
+   "shot": [
+    "cups",
+    "3",
+    "TOLERANCE"
+   ]
+  },
+  {
+   "text": "Some researchers even think that for many daily drinkers, the morning cup mostly just brings them back up to normal.",
+   "shot": [
+    "man",
+    "smile",
+    "BACK TO NORMAL"
+   ]
+  },
+  {
+   "text": "And if you then suddenly skip your coffee, all those extra locks are left wide open.",
+   "shot": [
+    "man",
+    "shock",
+    "SKIP A DAY"
+   ]
+  },
+  {
+   "text": "The most common result is a headache, as blood vessels in your head widen again,",
+   "shot": [
+    "xr",
+    "head",
+    "HEADACHE"
+   ]
+  },
+  {
+   "text": "along with tiredness, low mood, and a foggy, hard to focus feeling.",
+   "shot": [
+    "man",
+    "tired",
+    "FOGGY"
+   ]
+  },
+  {
+   "text": "Withdrawal usually starts twelve to twenty four hours after your last cup,",
+   "shot": [
+    "clock",
+    "12-24 HOURS"
+   ]
+  },
+  {
+   "text": "it tends to be worst around day one or two,",
+   "shot": [
+    "cal",
+    "2",
+    "DAYS"
+   ]
+  },
+  {
+   "text": "and it can last anywhere from two days to about nine days.",
+   "shot": [
+    "cal",
+    "9",
+    "DAYS MAX"
+   ]
+  },
+  {
+   "text": "Surprisingly, it can happen even if your habit is just one small cup a day.",
+   "shot": [
+    "stat",
+    "100 MG",
+    "IS ENOUGH"
+   ]
+  },
+  {
+   "text": "The good news is that it fades, and cutting back slowly over a week or two makes it much easier.",
+   "shot": [
+    "man",
+    "smile",
+    "IT PASSES"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Now for a myth you've probably heard: that coffee dehydrates you.",
+   "shot": [
+    "chap",
+    "7",
+    "THE MYTH",
+    "DOES COFFEE DRY YOU OUT?"
+   ]
+  },
+  {
+   "text": "It's true that caffeine is a mild diuretic, which means it can make you pee a bit more,",
+   "shot": [
+    "man",
+    "point",
+    "DIURETIC?"
+   ]
+  },
+  {
+   "text": "but in a study of men who drank about four cups a day, coffee hydrated them just as well as water.",
+   "shot": [
+    "myth",
+    "DEHYDRATION"
+   ]
+  },
+  {
+   "text": "The water in the cup more than makes up for the small diuretic effect, especially in regular drinkers.",
+   "shot": [
+    "truth",
+    "COFFEE COUNTS"
+   ]
+  },
+  {
+   "text": "And here's a second surprise. For years people worried that coffee causes heart rhythm problems,",
+   "shot": [
+    "heart",
+    "HEART MYTH"
+   ]
+  },
+  {
+   "text": "but a study of more than three hundred and eighty thousand people found that each extra daily cup was linked to a three percent lower risk.",
+   "shot": [
+    "bars",
+    "MORE CUPS",
+    "-3%",
+    "RISK",
+    "ARRHYTHMIA"
+   ]
+  },
+  {
+   "text": "That doesn't mean coffee is medicine, but for most healthy people, a normal amount isn't the enemy.",
+   "shot": [
+    "truth",
+    "NOT A CURE"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "So what happens after years of daily coffee?",
+   "shot": [
+    "chap",
+    "8",
+    "YEAR 10",
+    "THE LONG RUN"
+   ]
+  },
+  {
+   "text": "A huge review in the British Medical Journal pulled together more than two hundred earlier analyses of coffee and health,",
+   "shot": [
+    "stat",
+    "200+",
+    "ANALYSES"
+   ]
+  },
+  {
+   "text": "and found that people who drank about three to four cups a day had the lowest risk of dying early,",
+   "shot": [
+    "cups",
+    "4",
+    "3-4 CUPS"
+   ]
+  },
+  {
+   "text": "along with lower rates of liver disease and type two diabetes.",
+   "shot": [
+    "xr",
+    "liver",
+    "LIVER"
+   ]
+  },
+  {
+   "text": "Now, these studies show links, not proof, because coffee drinkers can differ in other ways too.",
+   "shot": [
+    "warn",
+    "LINKED, NOT PROVEN"
+   ]
+  },
+  {
+   "text": "For healthy adults, the US Food and Drug Administration says up to four hundred milligrams a day,",
+   "shot": [
+    "stat",
+    "400 MG",
+    "DAILY LIMIT"
+   ]
+  },
+  {
+   "text": "roughly four cups of brewed coffee, is generally not linked to dangerous effects.",
+   "shot": [
+    "cups",
+    "4",
+    "ABOUT 4 CUPS"
+   ]
+  },
+  {
+   "text": "And if you love the taste but not the buzz, decaf still has a little caffeine, usually somewhere around two to fifteen milligrams a cup.",
+   "shot": [
+    "cups",
+    "1",
+    "DECAF \u2260 ZERO"
+   ]
+  },
+  {
+   "text": "Just remember that a giant sweet coffee drink can carry more sugar than a can of soda,",
+   "shot": [
+    "warn",
+    "SUGAR & SYRUP"
+   ]
+  },
+  {
+   "text": "so the healthy part is the coffee, not the syrup.",
+   "shot": [
+    "man",
+    "smirk",
+    "BLACK?"
+   ]
+  },
+  {
+   "text": "And way too much caffeine, especially from energy drinks or powders, can cause a racing heart, shaking and anxiety.",
+   "shot": [
+    "warn",
+    "TOO MUCH"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "So let's recap one cup.",
+   "shot": [
+    "chap",
+    "9",
+    "RECAP",
+    "ONE CUP, 24 HOURS"
+   ]
+  },
+  {
+   "text": "In the first minutes, your stomach makes more acid and your gut wakes up.",
+   "shot": [
+    "clock",
+    "MINUTE 0"
+   ]
+  },
+  {
+   "text": "Around minute ten, caffeine reaches your brain and blocks the tiredness signal.",
+   "shot": [
+    "lock",
+    "block",
+    "MINUTE 10"
+   ]
+  },
+  {
+   "text": "By minute forty five, you're at the peak, alert, focused, with a faster pulse.",
+   "shot": [
+    "curve",
+    "peak",
+    "MINUTE 45"
+   ]
+  },
+  {
+   "text": "At hour five, half of it is still in you,",
+   "shot": [
+    "curve",
+    "half",
+    "HOUR 5"
+   ]
+  },
+  {
+   "text": "and if it's too close to bedtime, your sleep pays the price.",
+   "shot": [
+    "bed",
+    "BEDTIME"
+   ]
+  },
+  {
+   "text": "Drink it every day, and your brain adds more receptors to keep up.",
+   "shot": [
+    "lock",
+    "more",
+    "EVERY DAY"
+   ]
+  },
+  {
+   "text": "So coffee isn't magic, and it isn't poison, it's a tool. Use it well, and time it right.",
+   "shot": [
+    "man",
+    "grin",
+    "WELL TIMED"
+   ]
+  },
+  {
+   "text": "Next time you take that first sip, you'll know exactly what's starting inside you.",
+   "shot": [
+    "man",
+    "sip",
+    "TOMORROW"
+   ]
+  },
+  {
+   "text": "And if you want a new what if every day, subscribe to AlphaLogics.",
+   "shot": [
+    "sub",
+    "SUBSCRIBE"
+   ]
+  }
+ ]
+}

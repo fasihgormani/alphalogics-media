@@ -1,0 +1,113 @@
+# One line = one cut. Format: template|arg|arg >> narration
+man|sip|| >> Right now, about two billion cups of coffee are being poured around the world every single day.
+cups|5|2 BILLION A DAY >> And almost nobody stops to think about what that drink is actually doing inside their body.
+xr|brain|YOUR BRAIN >> Because the moment you take that first sip, a tiny molecule starts a race to your brain,
+lock|block|CAFFEINE >> where it quietly switches off the feeling of being tired.
+clock|MINUTE BY MINUTE >> So today, we're following one cup of coffee through your body, minute by minute,
+curve|rise|THE NEXT 24 HOURS >> from the first sip, all the way to the next morning,
+warn|THE CRASH >> and you'll find out why the crash happens, and the one mistake that ruins your sleep.
+chap|1|MINUTE ZERO|THE FIRST SIP >> Let's start at minute zero.
+man|sip|ONE CUP >> You pick up a regular mug of brewed coffee, about eight ounces,
+stat|95 MG|OF CAFFEINE >> and inside it, there's somewhere around eighty to a hundred milligrams of caffeine.
+man|smile|BITTER >> That bitter taste you notice first? That's partly the caffeine itself,
+xr|tongue|BITTER = WARNING >> because your tongue is built to flag bitter things, a leftover alarm from a time when bitter often meant poison.
+plant|NATURAL BUG SPRAY >> In fact, coffee plants make caffeine partly to protect themselves, because it's toxic to many of the insects that try to eat their leaves and seeds.
+stom|STOMACH >> The coffee slides down into your stomach,
+stom|ACID UP >> and almost right away, your stomach starts making more acid,
+xr|stomach|MORE ACID >> which is one reason a cup on an empty stomach can feel a bit rough for some people.
+blood|INTO THE BLOOD >> But here's the fast part: caffeine doesn't wait to be digested.
+blood|ABSORBED >> It's a small molecule that dissolves in both water and fat,
+blood|EVERYWHERE >> so it slips straight through the lining of your stomach and small intestine and into your blood.
+gut|THE COLON WAKES UP >> And for about a third of people, something else happens surprisingly quickly.
+clock|4 MINUTES >> In one study, coffee woke up the lower bowel within about four minutes,
+gut|NOT JUST CAFFEINE >> and even decaf did it too, which means it's not only the caffeine.
+xr|gut|THE GUT REFLEX >> Coffee seems to trigger hormones like gastrin that tell your gut to get moving,
+man|shock|URGENT >> which is why that morning cup sends so many people looking for a bathroom.
+chap|2|MINUTE 10|THE BRAIN >> Now, around minute ten, things start to get interesting.
+blood|TO THE BRAIN >> The caffeine riding in your blood reaches your brain,
+xr|brain|NO BARRIER >> and it crosses the blood brain barrier easily, the security wall most substances can't get through.
+man|tired|WHY YOU'RE TIRED >> To understand what it does there, you need to know why you feel tired in the first place.
+lock|tired|ADENOSINE >> From the moment you wake up, your brain cells burn energy, and that leaves behind a molecule called adenosine.
+lock|tired|SLEEP PRESSURE >> Adenosine slowly builds up all day, and it docks onto special receptors on your neurons,
+lock|tired|SLOW DOWN >> like a key sliding into a lock, sending one simple message: slow down, it's time to rest.
+man|yawn|SLEEPY >> The more adenosine that docks, the heavier your eyelids feel.
+lock|block|LOOKALIKE >> Here's the trick: caffeine is shaped a lot like adenosine.
+lock|block|WRONG KEY >> So it slides into those same locks, but it doesn't turn them.
+lock|bounce|BLOCKED >> It just sits there, blocking the lock, so the real adenosine can't get in.
+man|wide|AWAKE >> The tiredness is still there, waiting, but your brain simply can't hear it anymore.
+myth|ENERGY? >> So caffeine doesn't actually give you energy.
+truth|IT HIDES TIREDNESS >> It hides your tiredness, which is a very different thing, and that matters later.
+chap|3|MINUTE 45|THE PEAK >> Somewhere between thirty minutes and an hour, you hit the peak.
+curve|peak|PEAK >> By then, almost all of the caffeine has been absorbed, and the level in your blood is at its highest.
+xr|body|ALERT MODE >> With the brakes taken off, your nervous system revs up,
+xr|adrenal|ADRENALINE >> and your adrenal glands release more adrenaline, the same hormone behind your fight or flight response.
+heart|HEART RATE >> Your heart may beat a little faster,
+heart|BLOOD PRESSURE >> and your blood pressure can rise by a few points, especially if you don't usually drink coffee.
+man|grin|FOCUS >> Meanwhile, chemicals like dopamine get a small boost in the parts of the brain linked to motivation,
+man|point|FASTER REACTIONS >> so your reaction time gets quicker, and simple tasks feel easier to stick with.
+clock|A FEW HOURS >> And for a typical person, those effects last a few hours, fading slowly rather than switching off all at once.
+run|ENDURANCE >> Athletes know this well. In studies, a moderate dose of caffeine helps people run, swim and cycle a little longer,
+run|FEELS EASIER >> partly because the same workout simply feels less hard.
+stat|+3%|METABOLISM >> Your metabolism speeds up a little too, burning a few percent more calories for a few hours.
+myth|FAT BURNER >> But before you call it a fat burner, that boost is small, and your body adapts to it over time.
+chap|4|HOUR 5|THE HALF LIFE >> Now let's jump ahead to hour five.
+xr|liver|THE LIVER >> While you were enjoying the buzz, your liver was busy breaking the caffeine down,
+liver|CYP1A2 >> using one main enzyme with a not so catchy name, C Y P one A two.
+curve|half|HALF-LIFE >> For a typical healthy adult, it takes around five hours to clear half of the caffeine.
+curve|half|STILL HALF >> That's called the half life, and it means at hour five, half of that coffee is still in you.
+bars|FAST|3 H|SLOW|7 H >> But that number swings a lot between people, from about three hours to seven or more.
+liver|GENES >> Part of it is your genes. Some people carry a fast version of that liver enzyme,
+man|tired|SLOW >> while others are slow metabolizers, who can feel one afternoon coffee late into the night.
+warn|PREGNANCY = SLOWER >> Pregnancy can slow caffeine clearance down a lot, especially later on,
+warn|SOME MEDS TOO >> and some medicines can do the same, while smoking actually speeds it up.
+lock|flood|THE CRASH >> And as the caffeine slowly leaves, something sneaky happens.
+lock|flood|ADENOSINE RUSH >> Remember all that adenosine that kept piling up while the locks were blocked?
+man|yawn|THE CRASH >> As the caffeine lets go, it rushes into the open receptors, and that's the crash you feel in the afternoon.
+chap|5|HOUR 10|BEDTIME >> Which brings us to the mistake that ruins so many nights.
+bed|WIDE AWAKE >> Let's say you had a large, strong coffee at four in the afternoon and you go to bed at ten.
+curve|bed|STILL IN YOU >> Six hours later, a big chunk of that caffeine is still circulating in your brain.
+bed|LIGHTER SLEEP >> You might fall asleep fine, but your deep sleep gets lighter and more broken.
+stat|1 HOUR|LESS SLEEP >> In one sleep lab study, caffeine taken six hours before bed cut total sleep by more than an hour,
+man|smile|"I SLEPT FINE" >> and the strange part is that many people didn't notice anything was wrong.
+man|tired|TIRED AGAIN >> Then you wake up groggy, reach for more coffee to fix it, and the loop starts again.
+clock|CUT-OFF TIME >> That's why many sleep experts suggest a caffeine cut off of around six to eight hours before bed.
+chap|6|DAY 2|THE HABIT >> Now, what if you do this every single day?
+lock|more|MORE LOCKS >> Your brain notices that its adenosine locks keep getting blocked, and it fights back.
+lock|more|TOLERANCE >> It appears to grow extra receptors, so you need more caffeine to feel the same kick.
+cups|3|TOLERANCE >> That's tolerance, and for some effects it can start building within just a few days.
+man|smile|BACK TO NORMAL >> Some researchers even think that for many daily drinkers, the morning cup mostly just brings them back up to normal.
+man|shock|SKIP A DAY >> And if you then suddenly skip your coffee, all those extra locks are left wide open.
+xr|head|HEADACHE >> The most common result is a headache, as blood vessels in your head widen again,
+man|tired|FOGGY >> along with tiredness, low mood, and a foggy, hard to focus feeling.
+clock|12-24 HOURS >> Withdrawal usually starts twelve to twenty four hours after your last cup,
+cal|2|DAYS >> it tends to be worst around day one or two,
+cal|9|DAYS MAX >> and it can last anywhere from two days to about nine days.
+stat|100 MG|IS ENOUGH >> Surprisingly, it can happen even if your habit is just one small cup a day.
+man|smile|IT PASSES >> The good news is that it fades, and cutting back slowly over a week or two makes it much easier.
+chap|7|THE MYTH|DOES COFFEE DRY YOU OUT? >> Now for a myth you've probably heard: that coffee dehydrates you.
+man|point|DIURETIC? >> It's true that caffeine is a mild diuretic, which means it can make you pee a bit more,
+myth|DEHYDRATION >> but in a study of men who drank about four cups a day, coffee hydrated them just as well as water.
+truth|COFFEE COUNTS >> The water in the cup more than makes up for the small diuretic effect, especially in regular drinkers.
+heart|HEART MYTH >> And here's a second surprise. For years people worried that coffee causes heart rhythm problems,
+bars|MORE CUPS|-3%|RISK|ARRHYTHMIA >> but a study of more than three hundred and eighty thousand people found that each extra daily cup was linked to a three percent lower risk.
+truth|NOT A CURE >> That doesn't mean coffee is medicine, but for most healthy people, a normal amount isn't the enemy.
+chap|8|YEAR 10|THE LONG RUN >> So what happens after years of daily coffee?
+stat|200+|ANALYSES >> A huge review in the British Medical Journal pulled together more than two hundred earlier analyses of coffee and health,
+cups|4|3-4 CUPS >> and found that people who drank about three to four cups a day had the lowest risk of dying early,
+xr|liver|LIVER >> along with lower rates of liver disease and type two diabetes.
+warn|LINKED, NOT PROVEN >> Now, these studies show links, not proof, because coffee drinkers can differ in other ways too.
+stat|400 MG|DAILY LIMIT >> For healthy adults, the US Food and Drug Administration says up to four hundred milligrams a day,
+cups|4|ABOUT 4 CUPS >> roughly four cups of brewed coffee, is generally not linked to dangerous effects.
+warn|SUGAR & SYRUP >> Just remember that a giant sweet coffee drink can carry more sugar than a can of soda,
+man|smirk|BLACK? >> so the healthy part is the coffee, not the syrup.
+warn|TOO MUCH >> And way too much caffeine, especially from energy drinks or powders, can cause a racing heart, shaking and anxiety.
+chap|9|RECAP|ONE CUP, 24 HOURS >> So let's recap one cup.
+clock|MINUTE 0 >> In the first minutes, your stomach makes more acid and your gut wakes up.
+lock|block|MINUTE 10 >> Around minute ten, caffeine reaches your brain and blocks the tiredness signal.
+curve|peak|MINUTE 45 >> By minute forty five, you're at the peak, alert, focused, with a faster pulse.
+curve|half|HOUR 5 >> At hour five, half of it is still in you,
+bed|BEDTIME >> and if it's too close to bedtime, your sleep pays the price.
+lock|more|EVERY DAY >> Drink it every day, and your brain adds more receptors to keep up.
+man|grin|WELL TIMED >> So coffee isn't magic, and it isn't poison, it's a tool. Use it well, and time it right.
+man|sip|TOMORROW >> Next time you take that first sip, you'll know exactly what's starting inside you.
+sub|SUBSCRIBE >> And if you want a new what if every day, subscribe to AlphaLogics.
