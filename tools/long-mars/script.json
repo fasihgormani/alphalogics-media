@@ -1,0 +1,901 @@
+{
+ "title": "What Happens If You Step on Mars Without a Spacesuit? Second by Second",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "NASA JPL, Mars at a Glance (surface pressure <1% of Earth's; 95% CO2; avg -53 C/-64 F, -128 C to 27 C; 38% gravity; day 24 h 39 min 35 s; 1.5x Earth's distance)",
+  "NASA NSSDC Mars Fact Sheet (surface pressure ~6.36 mb; ~0.6 kPa; diameter ~53% of Earth's)",
+  "Mahaffy et al. 2013, Science (Curiosity SAM: O2 ~0.145% of Mars atmosphere)",
+  "Aerospaceweb.org, Human Exposure to the Vacuum of Space (consciousness 9-12 s in animal studies; recovery if recompressed within ~90 s; death believed unavoidable after 2-4 min; swelling up to twice normal volume; blood does not boil; holding breath ruptures lungs; 1965 NASA JSC chamber accident: unconscious at ~14 s, repressurization began within 15 s, saliva boiling as last memory; some animals had heart fibrillation in the first minute)",
+  "Landis, G., Human Exposure to Vacuum (NASA Glenn; Kittinger 1960 hand swelling; reverse oxygen diffusion)",
+  "Scientific American, Survival in Space Unprotected Is Possible--Briefly",
+  "Armstrong limit: ~6.3 kPa, water boils at 37 C (U.S. Standard Atmosphere; aerospace medicine texts)",
+  "U.S. Standard Atmosphere 1976 (pressure ~0.57 kPa at 35 km)",
+  "Divers Alert Network: pulmonary barotrauma from breath-holding during ascent",
+  "Hecht et al. 2009, Science (Phoenix lander found perchlorate in Martian soil)",
+  "NASA: Mars has no global magnetic field / no ozone layer; strong surface UV",
+  "NASA EMU spacesuit operating pressure 4.3 psi pure oxygen",
+  "Water boils at ~70 C atop Mount Everest (boiling point vs pressure)"
+ ],
+ "lines": [
+  {
+   "text": "Imagine you've just landed on Mars, and you're standing at the open hatch, ready to take the first step.",
+   "shot": [
+    "mars",
+    "hatch",
+    "",
+    ""
+   ]
+  },
+  {
+   "text": "But there's one problem. Your spacesuit is still hanging inside.",
+   "shot": [
+    "mars",
+    "hatch",
+    "NO SPACESUIT"
+   ]
+  },
+  {
+   "text": "So what would actually happen to your body if you stepped out anyway?",
+   "shot": [
+    "mars",
+    "shock",
+    "WHAT HAPPENS?"
+   ]
+  },
+  {
+   "text": "It sounds like a movie scene, but scientists actually know a lot about this,",
+   "shot": [
+    "truth",
+    "REAL SCIENCE"
+   ]
+  },
+  {
+   "text": "from real accidents, from pilots, and from vacuum chamber experiments done decades ago.",
+   "shot": [
+    "chamber",
+    "ACCIDENTS + TESTS"
+   ]
+  },
+  {
+   "text": "And by the end of this video, you'll know exactly how long you would last, and what kills you first.",
+   "shot": [
+    "clock",
+    "HOW LONG?"
+   ]
+  },
+  {
+   "text": "Today, we're going second by second, from the moment the Martian air touches your skin,",
+   "shot": [
+    "clock",
+    "SECOND BY SECOND"
+   ]
+  },
+  {
+   "text": "all the way to the point where nobody could bring you back,",
+   "shot": [
+    "warn",
+    "THE POINT OF NO RETURN"
+   ]
+  },
+  {
+   "text": "and along the way, we'll bust the biggest myth from the movies.",
+   "shot": [
+    "myth",
+    "YOU EXPLODE"
+   ]
+  },
+  {
+   "text": "Let's start at second zero.",
+   "shot": [
+    "chap",
+    "1",
+    "SECOND ZERO",
+    "THE AIR"
+   ]
+  },
+  {
+   "text": "Mars is a small, cold world, about half the width of Earth,",
+   "shot": [
+    "planet",
+    "HALF EARTH'S SIZE"
+   ]
+  },
+  {
+   "text": "sitting about one and a half times farther from the Sun than we are.",
+   "shot": [
+    "planet",
+    "227 MILLION KM"
+   ]
+  },
+  {
+   "text": "When you look up, the sky isn't blue. It's a hazy butterscotch color, because fine red dust hangs in the thin air.",
+   "shot": [
+    "mars",
+    "n",
+    "BUTTERSCOTCH SKY"
+   ]
+  },
+  {
+   "text": "A day there lasts twenty four hours and thirty nine minutes, so sunrise and sunset would feel almost familiar.",
+   "shot": [
+    "cal",
+    "24H 39M",
+    "ONE MARS DAY"
+   ]
+  },
+  {
+   "text": "And the first thing that hits you isn't the cold. It's the air, or really, the lack of it.",
+   "shot": [
+    "mars",
+    "n",
+    "THE AIR"
+   ]
+  },
+  {
+   "text": "The air pressure on the surface of Mars is less than one percent of what you feel at sea level on Earth.",
+   "shot": [
+    "cmp",
+    "EARTH",
+    "100%",
+    "1",
+    "MARS",
+    "0.6%",
+    "0.02"
+   ]
+  },
+  {
+   "text": "And what little air there is, is about ninety five percent carbon dioxide.",
+   "shot": [
+    "stat",
+    "95%",
+    "CARBON DIOXIDE"
+   ]
+  },
+  {
+   "text": "There's almost no oxygen at all, much less than one percent.",
+   "shot": [
+    "stat",
+    "<1%",
+    "OXYGEN"
+   ]
+  },
+  {
+   "text": "To feel pressure that low on Earth, you would have to rise about thirty five kilometers into the sky,",
+   "shot": [
+    "stat",
+    "35 KM",
+    "UP ON EARTH"
+   ]
+  },
+  {
+   "text": "more than three times higher than a passenger jet flies.",
+   "shot": [
+    "plane",
+    "3X AIRLINER HEIGHT"
+   ]
+  },
+  {
+   "text": "So even if the pressure were fine, there would be nothing useful for your lungs to grab.",
+   "shot": [
+    "xr",
+    "lungs",
+    "NOTHING TO BREATHE"
+   ]
+  },
+  {
+   "text": "You'd feel strangely light, because Mars has only about thirty eight percent of Earth's gravity,",
+   "shot": [
+    "mars",
+    "n",
+    "38% GRAVITY"
+   ]
+  },
+  {
+   "text": "but you wouldn't have time to enjoy it.",
+   "shot": [
+    "mars",
+    "n",
+    "NO TIME TO ENJOY IT"
+   ]
+  },
+  {
+   "text": "Seconds one to five. Your lungs.",
+   "shot": [
+    "chap",
+    "2",
+    "SECONDS 1-5",
+    "YOUR LUNGS"
+   ]
+  },
+  {
+   "text": "The instant the pressure drops, the air inside your lungs wants to rush out to match the thin air outside.",
+   "shot": [
+    "xr",
+    "lungs",
+    "AIR RUSHES OUT"
+   ]
+  },
+  {
+   "text": "You'd feel a sudden whoosh as the air leaves your chest, almost like a sigh you can't stop.",
+   "shot": [
+    "mars",
+    "wide",
+    "WHOOSH"
+   ]
+  },
+  {
+   "text": "And here's the strange part: the worst thing you could do is take a deep breath and hold it.",
+   "shot": [
+    "warn",
+    "DON'T HOLD YOUR BREATH"
+   ]
+  },
+  {
+   "text": "If you held that air in, it would expand and could tear the delicate tissue of your lungs,",
+   "shot": [
+    "xr",
+    "lungs",
+    "LUNG DAMAGE"
+   ]
+  },
+  {
+   "text": "pushing bubbles of air into your bloodstream, which is usually fatal.",
+   "shot": [
+    "xr",
+    "blood",
+    "AIR IN THE BLOOD"
+   ]
+  },
+  {
+   "text": "Scuba divers learn this same lesson: never hold your breath while rising to the surface,",
+   "shot": [
+    "warn",
+    "DIVERS KNOW THIS"
+   ]
+  },
+  {
+   "text": "because the same physics can tear the lungs when the pressure around you drops too fast.",
+   "shot": [
+    "xr",
+    "lungs",
+    "SAME PHYSICS"
+   ]
+  },
+  {
+   "text": "Space safety experts all agree on the same rule: breathe out, and keep your airway open.",
+   "shot": [
+    "truth",
+    "BREATHE OUT"
+   ]
+  },
+  {
+   "text": "So you exhale, and that buys you a few more seconds.",
+   "shot": [
+    "mars",
+    "wide",
+    "EXHALE"
+   ]
+  },
+  {
+   "text": "Seconds five to fifteen. Things start to boil.",
+   "shot": [
+    "chap",
+    "3",
+    "SECONDS 5-15",
+    "BOILING"
+   ]
+  },
+  {
+   "text": "On Earth, water boils at one hundred degrees Celsius,",
+   "shot": [
+    "boil",
+    "room",
+    "WATER BOILS AT 100\u00b0C"
+   ]
+  },
+  {
+   "text": "but the lower the pressure around it, the lower the temperature it needs to boil.",
+   "shot": [
+    "boil",
+    "low",
+    "LESS PRESSURE = LOWER"
+   ]
+  },
+  {
+   "text": "Think of air pressure as an invisible lid pressing down on the water, holding its molecules in.",
+   "shot": [
+    "lid",
+    "PRESSURE = A LID"
+   ]
+  },
+  {
+   "text": "On top of Mount Everest, where the air is thinner, water already boils at only around seventy degrees.",
+   "shot": [
+    "boil",
+    "low",
+    "EVEREST: ~70\u00b0C"
+   ]
+  },
+  {
+   "text": "At about six percent of sea level pressure, there's a line called the Armstrong limit,",
+   "shot": [
+    "stat",
+    "6%",
+    "ARMSTRONG LIMIT"
+   ]
+  },
+  {
+   "text": "where water boils at thirty seven degrees, which is your normal body temperature.",
+   "shot": [
+    "boil",
+    "body",
+    "BOILS AT 37\u00b0C"
+   ]
+  },
+  {
+   "text": "And the surface of Mars sits about ten times below that line.",
+   "shot": [
+    "cmp",
+    "ARMSTRONG LIMIT",
+    "6.3 kPa",
+    "1",
+    "MARS",
+    "0.6 kPa",
+    "0.1"
+   ]
+  },
+  {
+   "text": "So the moisture on your tongue starts to fizz and bubble away.",
+   "shot": [
+    "xr",
+    "tongue",
+    "SALIVA BOILS"
+   ]
+  },
+  {
+   "text": "The thin layer of tears on your eyes evaporates too,",
+   "shot": [
+    "mars",
+    "wide",
+    "EYES DRY OUT"
+   ]
+  },
+  {
+   "text": "and as all that water boils off, it steals heat, so your mouth and lips start to feel icy cold.",
+   "shot": [
+    "mars",
+    "tired",
+    "COOLS YOUR MOUTH"
+   ]
+  },
+  {
+   "text": "We actually know what this feels like, because it happened to a real person.",
+   "shot": [
+    "chamber",
+    "A REAL ACCIDENT"
+   ]
+  },
+  {
+   "text": "In the nineteen sixties, a NASA engineer was testing a spacesuit inside a huge vacuum chamber in Houston,",
+   "shot": [
+    "chamber",
+    "VACUUM CHAMBER"
+   ]
+  },
+  {
+   "text": "when a hose came loose and his suit lost its air in seconds.",
+   "shot": [
+    "chamber",
+    "SUIT LEAK"
+   ]
+  },
+  {
+   "text": "He later said the last thing he remembered was feeling the saliva on his tongue start to bubble.",
+   "shot": [
+    "xr",
+    "tongue",
+    "HIS LAST MEMORY"
+   ]
+  },
+  {
+   "text": "Second fifteen. Lights out.",
+   "shot": [
+    "chap",
+    "4",
+    "SECOND 15",
+    "LIGHTS OUT"
+   ]
+  },
+  {
+   "text": "Here's something most people don't expect. In near vacuum, oxygen doesn't just stop coming in.",
+   "shot": [
+    "xr",
+    "blood",
+    "OXYGEN LEAVES"
+   ]
+  },
+  {
+   "text": "It actually starts flowing backwards, out of your blood and into your empty lungs,",
+   "shot": [
+    "xr",
+    "lungs",
+    "OXYGEN OUT"
+   ]
+  },
+  {
+   "text": "because gases always move from where there's more of them to where there's less,",
+   "shot": [
+    "diff",
+    "HIGH TO LOW"
+   ]
+  },
+  {
+   "text": "and suddenly, your lungs are the place with less.",
+   "shot": [
+    "xr",
+    "lungs",
+    "EMPTY LUNGS"
+   ]
+  },
+  {
+   "text": "so the oxygen level in your blood crashes faster than if you simply held your breath.",
+   "shot": [
+    "xr",
+    "blood",
+    "O2 DROPS FAST"
+   ]
+  },
+  {
+   "text": "Your brain is the first organ to notice,",
+   "shot": [
+    "xr",
+    "brain",
+    "YOUR BRAIN"
+   ]
+  },
+  {
+   "text": "Pilots call the time you can still think clearly and act your time of useful consciousness, and in near vacuum, it's shockingly short.",
+   "shot": [
+    "clock",
+    "USEFUL CONSCIOUSNESS"
+   ]
+  },
+  {
+   "text": "and in animal studies, subjects stayed conscious for only about nine to twelve seconds.",
+   "shot": [
+    "stat",
+    "9-12 S",
+    "AWAKE"
+   ]
+  },
+  {
+   "text": "Your vision greys out, your thoughts get fuzzy, and around the fifteen second mark, you collapse.",
+   "shot": [
+    "mars",
+    "tired",
+    "BLACKOUT"
+   ]
+  },
+  {
+   "text": "That NASA engineer passed out after about fourteen seconds,",
+   "shot": [
+    "chamber",
+    "14 SECONDS"
+   ]
+  },
+  {
+   "text": "but the crew began pumping air back in within fifteen seconds, and he woke up soon after, unharmed.",
+   "shot": [
+    "chamber",
+    "SAVED"
+   ]
+  },
+  {
+   "text": "On Mars, though, nobody is pumping the air back in.",
+   "shot": [
+    "mars",
+    "tired",
+    "NO ONE COMING"
+   ]
+  },
+  {
+   "text": "Seconds fifteen to sixty. The swelling.",
+   "shot": [
+    "chap",
+    "5",
+    "SECONDS 15-60",
+    "THE SWELLING"
+   ]
+  },
+  {
+   "text": "Now the water in your body's soft tissues starts turning into vapor, a process doctors call ebullism.",
+   "shot": [
+    "swell",
+    "0",
+    "EBULLISM"
+   ]
+  },
+  {
+   "text": "Your skin and the tissue under it begin to puff up, and you could swell to as much as twice your normal size.",
+   "shot": [
+    "swell",
+    "1",
+    "UP TO 2X"
+   ]
+  },
+  {
+   "text": "This is exactly why high altitude pilots wear tight pressure suits, to squeeze the body and stop this swelling.",
+   "shot": [
+    "mars",
+    "n",
+    "PRESSURE SUITS"
+   ]
+  },
+  {
+   "text": "On its own, the swelling is painful but often reversible, if the pressure comes back quickly enough.",
+   "shot": [
+    "truth",
+    "OFTEN REVERSIBLE"
+   ]
+  },
+  {
+   "text": "A pilot in nineteen sixty felt this in one hand, when his glove leaked during a record breaking balloon jump.",
+   "shot": [
+    "cal",
+    "1960",
+    "A REAL CASE"
+   ]
+  },
+  {
+   "text": "His hand swelled to about twice its size, and it went back to normal a few hours after he landed.",
+   "shot": [
+    "swell",
+    "hand",
+    "HAND SWELLS"
+   ]
+  },
+  {
+   "text": "And this is where the movie myth comes in. You would not explode.",
+   "shot": [
+    "myth",
+    "YOU EXPLODE"
+   ]
+  },
+  {
+   "text": "Your skin is surprisingly strong and stretchy, and it holds everything together.",
+   "shot": [
+    "truth",
+    "SKIN HOLDS"
+   ]
+  },
+  {
+   "text": "Your blood doesn't boil either, at least not inside your blood vessels,",
+   "shot": [
+    "blood",
+    "BLOOD DOESN'T BOIL"
+   ]
+  },
+  {
+   "text": "because your heart keeps that blood under enough pressure to stop it.",
+   "shot": [
+    "heart",
+    "BLOOD PRESSURE"
+   ]
+  },
+  {
+   "text": "But your heart is under huge strain, pumping blood that's starved of oxygen,",
+   "shot": [
+    "heart",
+    "HEART STRAIN"
+   ]
+  },
+  {
+   "text": "and in some animal tests, the heart fell out of rhythm within the first minute.",
+   "shot": [
+    "warn",
+    "HEART RHYTHM"
+   ]
+  },
+  {
+   "text": "Seconds sixty to ninety. The cold and the sun.",
+   "shot": [
+    "chap",
+    "6",
+    "SECONDS 60-90",
+    "COLD AND SUN"
+   ]
+  },
+  {
+   "text": "The average temperature on Mars is around minus fifty three degrees Celsius, about minus sixty four Fahrenheit.",
+   "shot": [
+    "thermo",
+    "-53\u00b0C",
+    "AVERAGE TEMPERATURE"
+   ]
+  },
+  {
+   "text": "Near the equator on a summer afternoon, the ground can warm to around twenty degrees,",
+   "shot": [
+    "thermo",
+    "20\u00b0C",
+    "EQUATOR NOON"
+   ]
+  },
+  {
+   "text": "but at the poles in winter, it can drop below minus one hundred and twenty degrees.",
+   "shot": [
+    "thermo",
+    "-128\u00b0C",
+    "POLAR NIGHT"
+   ]
+  },
+  {
+   "text": "So you'd freeze solid in seconds, right? Actually, no.",
+   "shot": [
+    "myth",
+    "FROZEN SOLID"
+   ]
+  },
+  {
+   "text": "Heat leaves your body mostly by warming the air around you, and there's barely any air to warm,",
+   "shot": [
+    "mars",
+    "tired",
+    "THIN AIR = SLOW COOLING"
+   ]
+  },
+  {
+   "text": "so you would lose heat slowly, and you would not turn into a block of ice in the first few minutes.",
+   "shot": [
+    "truth",
+    "NOT A POPSICLE"
+   ]
+  },
+  {
+   "text": "Above you, the Sun is beating down with no ozone layer to filter it,",
+   "shot": [
+    "sun",
+    "NO OZONE LAYER"
+   ]
+  },
+  {
+   "text": "so your skin is hit by harsh ultraviolet light, much stronger than on any beach on Earth.",
+   "shot": [
+    "sun",
+    "HARSH UV"
+   ]
+  },
+  {
+   "text": "Mars also has no global magnetic field, so radiation from space reaches the ground,",
+   "shot": [
+    "planet",
+    "NO MAGNETIC SHIELD"
+   ]
+  },
+  {
+   "text": "though over a couple of minutes, that's the least of your worries.",
+   "shot": [
+    "clock",
+    "NOT IN 90 SECONDS"
+   ]
+  },
+  {
+   "text": "And the reddish dust at your feet contains salts called perchlorates, which are toxic to people.",
+   "shot": [
+    "dust",
+    "TOXIC DUST"
+   ]
+  },
+  {
+   "text": "But none of these is what ends things. The real problem is still the missing air.",
+   "shot": [
+    "truth",
+    "NOT THE KILLER"
+   ]
+  },
+  {
+   "text": "Ninety seconds. The point of no return.",
+   "shot": [
+    "chap",
+    "7",
+    "90 SECONDS",
+    "NO RETURN"
+   ]
+  },
+  {
+   "text": "In the vacuum tests on dogs and chimpanzees, most animals recovered if the air came back within about ninety seconds.",
+   "shot": [
+    "stat",
+    "90 S",
+    "THE LIMIT"
+   ]
+  },
+  {
+   "text": "So a crewmate would need to drag you back into a pressurized airlock inside that window,",
+   "shot": [
+    "chamber",
+    "AIRLOCK, FAST"
+   ]
+  },
+  {
+   "text": "and after somewhere between two and four minutes, death is believed to be unavoidable,",
+   "shot": [
+    "clock",
+    "2 TO 4 MINUTES"
+   ]
+  },
+  {
+   "text": "because your heart can no longer keep going without oxygen.",
+   "shot": [
+    "heart",
+    "HEART STOPS"
+   ]
+  },
+  {
+   "text": "So if you stood on Mars without a suit, you'd have about fifteen seconds of awareness,",
+   "shot": [
+    "mars",
+    "tired",
+    "NO WAY BACK"
+   ]
+  },
+  {
+   "text": "and roughly a minute and a half before even a perfect rescue would come too late.",
+   "shot": [
+    "clock",
+    "ABOUT 90 SECONDS"
+   ]
+  },
+  {
+   "text": "That's how unforgiving the Martian surface really is: one careless step outside, and the countdown has already started.",
+   "shot": [
+    "mars",
+    "tired",
+    "NO SECOND CHANCE"
+   ]
+  },
+  {
+   "text": "And here's the surprising part.",
+   "shot": [
+    "chap",
+    "8",
+    "THE SURPRISE",
+    "WHY SUITS"
+   ]
+  },
+  {
+   "text": "A Mars suit isn't mainly a warm coat. It's a portable bubble of Earth.",
+   "shot": [
+    "mars",
+    "helmet",
+    "PRESSURE, NOT COLD"
+   ]
+  },
+  {
+   "text": "NASA's spacewalk suits hold about four point three pounds per square inch, less than a third of sea level pressure,",
+   "shot": [
+    "stat",
+    "4.3 PSI",
+    "SUIT PRESSURE"
+   ]
+  },
+  {
+   "text": "but because that air is pure oxygen, it's enough to keep you fully awake.",
+   "shot": [
+    "stat",
+    "100%",
+    "PURE OXYGEN"
+   ]
+  },
+  {
+   "text": "Its most important job is to squeeze your body with pressure and feed you oxygen,",
+   "shot": [
+    "mars",
+    "helmet",
+    "A PERSONAL PLANET"
+   ]
+  },
+  {
+   "text": "because pressure, not cold, is the thing that keeps your blood liquid and your brain awake.",
+   "shot": [
+    "truth",
+    "THE REAL JOB"
+   ]
+  },
+  {
+   "text": "Every seal, zipper and glove on that suit exists for one reason: to hold back the same thin air you just met.",
+   "shot": [
+    "mars",
+    "helmet",
+    "EVERY SEAL MATTERS"
+   ]
+  },
+  {
+   "text": "So let's recap.",
+   "shot": [
+    "chap",
+    "9",
+    "RECAP",
+    "SECOND BY SECOND"
+   ]
+  },
+  {
+   "text": "On Mars, the air is less than one percent as thick as Earth's, and almost none of it is oxygen.",
+   "shot": [
+    "cmp",
+    "EARTH",
+    "100%",
+    "1",
+    "MARS",
+    "0.6%",
+    "0.02"
+   ]
+  },
+  {
+   "text": "In the first seconds, your lungs empty, and holding your breath would be deadly.",
+   "shot": [
+    "xr",
+    "lungs",
+    "BREATHE OUT"
+   ]
+  },
+  {
+   "text": "Within fifteen seconds, the water on your tongue and eyes boils at body temperature,",
+   "shot": [
+    "xr",
+    "tongue",
+    "SALIVA BOILS"
+   ]
+  },
+  {
+   "text": "and you pass out as oxygen flows backwards out of your blood.",
+   "shot": [
+    "mars",
+    "tired",
+    "LIGHTS OUT"
+   ]
+  },
+  {
+   "text": "Over the next minute, your body swells, but your skin holds, and you don't explode,",
+   "shot": [
+    "swell",
+    "1",
+    "SWELL, DON'T POP"
+   ]
+  },
+  {
+   "text": "the cold works slowly, and the real clock is the missing pressure,",
+   "shot": [
+    "thermo",
+    "-53\u00b0C",
+    "SLOW FREEZE"
+   ]
+  },
+  {
+   "text": "with about ninety seconds before rescue becomes impossible.",
+   "shot": [
+    "clock",
+    "90 SECONDS"
+   ]
+  },
+  {
+   "text": "So if you're ever the first person on Mars, check your suit twice.",
+   "shot": [
+    "mars",
+    "point",
+    "NEXT STOP?"
+   ]
+  },
+  {
+   "text": "And if you want a new what if every day, subscribe to AlphaLogics. See you in the next one.",
+   "shot": [
+    "sub"
+   ]
+  }
+ ]
+}
