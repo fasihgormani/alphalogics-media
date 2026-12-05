@@ -1,0 +1,29 @@
+{
+  "title": "What Happens to Your Brain When You Scroll for 3 Hours?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Harvard SITN, 'Dopamine, Smartphones & You: A battle for your time' (2018): unpredictable, variable rewards (like slot machines) drive dopamine-based reward learning and keep people checking",
+    "American Academy of Ophthalmology / Cleveland Clinic: people blink about 15 times a minute normally but far less (about a third to half as often) when staring at screens, causing dry, tired eyes",
+    "Hansraj KK (2014), Surgical Technology International, 'Assessment of stresses in the cervical spine caused by posture and position of the head': a 60 degree tilt loads the neck with about 27 kg (60 lb)",
+    "Infinite scroll removes natural stopping cues (Aza Raskin, its inventor; Center for Humane Technology)",
+    "Chang AM et al. (2015), PNAS: reading a light-emitting screen before bed suppresses melatonin and delays sleep timing",
+    "Hunt MG et al. (2018), Journal of Social and Clinical Psychology: limiting social media to about 30 minutes a day for three weeks significantly reduced loneliness and depression"
+  ],
+  "lines": [
+    { "text": "What happens to your brain if you scroll for three hours straight?", "caps": "What *happens | to your *brain | if you *scroll | for *three hours?" },
+    { "text": "Well, every swipe is a tiny gamble,", "caps": "Every *swipe | is a tiny *gamble" },
+    { "text": "because the next video might be boring, or amazing.", "caps": "The next *video | might be *boring | or *amazing" },
+    { "text": "And that uncertainty keeps your brain's reward system hooked, just like a slot machine.", "caps": "That *uncertainty | keeps your *reward | system *hooked | like a *slot machine" },
+    { "text": "Meanwhile, you blink way less than normal, so your eyes dry out and start to ache.", "caps": "You *blink | way *less | your eyes *dry out | and *ache" },
+    { "text": "Your head tilts forward, putting up to twenty-seven kilos of force on your neck.", "caps": "Your head *tilts | up to *27 kilos | on your *neck" },
+    { "text": "And because the feed never ends, there's no stopping point, so hours just disappear.", "caps": "The feed *never | *ends | no *stopping point | hours *disappear" },
+    { "text": "Do it at night, and the bright screen pushes back your sleep.", "caps": "Do it at *night | the bright *screen | pushes back your *sleep" },
+    { "text": "But in one study, people who cut social media to thirty minutes a day felt less lonely and less depressed in just three weeks.", "caps": "In one *study | cut to *30 minutes | a *day | less *lonely | less *depressed | in *three weeks" },
+    { "text": "So, how long have you been scrolling?", "caps": "So, how *long | have you been *scrolling?", "gap": 0.2 }
+  ]
+}
