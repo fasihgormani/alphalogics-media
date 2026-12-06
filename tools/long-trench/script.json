@@ -1,0 +1,853 @@
+{
+ "title": "What If You Fell Into the Mariana Trench? Meter by Meter",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "NOAA Ocean Exploration / NCEI: Challenger Deep about 10,935 m (35,876 ft); about 2,100 m deeper than Mount Everest (8,849 m) is tall; trench ~2,550 km long, crescent shaped; Pacific Plate subducting beneath the Mariana Plate",
+  "Guinness World Records / NOAA: pressure at the Challenger Deep more than 1,000 times sea-level pressure (~1,086 bar, ~8 tons per square inch)",
+  "NOAA Ocean Service: pressure increases ~1 atmosphere every 10 m; ocean zones (sunlight 0-200 m, twilight 200-1,000 m, midnight 1,000-4,000 m, abyss 4,000-6,000 m, hadal 6,000 m+); average ocean depth ~3,682 m; no sunlight below ~1,000 m",
+  "Divers Alert Network: ear barotrauma and equalizing; Boyle's law lung gas volume (1/2 at 10 m, 1/3 at 20 m, 1/4 at 30 m)",
+  "Godek & Freeman, StatPearls: Physiology, Diving Reflex (bradycardia, peripheral vasoconstriction)",
+  "AIDA / Guinness: Herbert Nitsch No-Limits freedive 214 m (2007)",
+  "NOAA: diel vertical migration, largest migration on Earth; deep scattering layer detected by WWII sonar as a 'false bottom'",
+  "Martini & Haddock 2017, Scientific Reports: ~76% of observed pelagic animals bioluminescent",
+  "Schorr et al. 2014, PLoS ONE: Cuvier's beaked whale dive to 2,992 m; sperm whales routinely 1,000+ m, up to ~2,000 m",
+  "NOAA: Titanic wreck at ~3,800 m (12,500 ft)",
+  "NOAA Ocean Service: marine snow, can take weeks to reach the seafloor; abyssal plains cover ~50% of Earth's surface",
+  "NOAA Ocean Exploration: styrofoam cups shrink at depth",
+  "Natural History Museum London / UWA 2023: Pseudoliparis snailfish filmed at 8,336 m in the Izu-Ogasawara Trench (Aug 2022); TMAO limit ~8,200-8,400 m (Yancey et al. 2014, PNAS)",
+  "Jamieson et al.: hadal amphipods incl. Hirondellea gigas in the Challenger Deep; supergiant amphipods (Alicella gigantea) >30 cm",
+  "Scripps / NOAA 2011: xenophyophores found at 10,641 m in the Sirena Deep, Mariana Trench (up to ~10 cm)",
+  "U.S. Naval History and Heritage Command, H-Gram 041: Trieste 23 Jan 1960, descent 4 h 47 min, viewing port in entrance tube cracked, ~20 min on bottom due to sediment cloud",
+  "National Geographic 2012: James Cameron Deepsea Challenger solo dive, ~2 h 36 min descent",
+  "Chiba et al. 2018, Marine Policy / National Geographic: plastic bag recorded in the Mariana Trench at ~10,900 m (Deep-Sea Debris Database)",
+  "NOAA: Challenger Deep bottom water ~1-4 C; Trieste reported diatomaceous ooze on the floor"
+ ],
+ "lines": [
+  {
+   "text": "Imagine stepping off the side of a boat in the middle of the Pacific Ocean, right above the deepest place on Earth.",
+   "shot": [
+    "boat",
+    "n",
+    "PACIFIC OCEAN"
+   ]
+  },
+  {
+   "text": "Below your feet, the water keeps going down for almost eleven kilometers.",
+   "shot": [
+    "zones",
+    "10935",
+    "~11 KM DOWN"
+   ]
+  },
+  {
+   "text": "That's deeper than Mount Everest is tall, with about two kilometers of water to spare.",
+   "shot": [
+    "zones",
+    "everest",
+    "EVEREST FITS"
+   ]
+  },
+  {
+   "text": "So what would actually happen to you, meter by meter, if you sank all the way to the bottom of the Mariana Trench?",
+   "shot": [
+    "depth",
+    "3",
+    "man",
+    "METER BY METER"
+   ]
+  },
+  {
+   "text": "Stick around, because the deeper we go, the stranger it gets, and at the very bottom, there's something waiting that nobody expected to find.",
+   "shot": [
+    "stat",
+    "???",
+    "AT THE BOTTOM"
+   ]
+  },
+  {
+   "text": "Chapter one. The first ten meters.",
+   "shot": [
+    "chap",
+    "1",
+    "THE FIRST 10 M",
+    "0 TO 10 METERS"
+   ]
+  },
+  {
+   "text": "The moment your head goes under, the ocean starts pressing on you from every direction.",
+   "shot": [
+    "depth",
+    "2",
+    "man",
+    "PRESSURE"
+   ]
+  },
+  {
+   "text": "At the surface, the air above you is already pushing down with what we call one atmosphere of pressure.",
+   "shot": [
+    "stat",
+    "1 ATM",
+    "AT THE SURFACE"
+   ]
+  },
+  {
+   "text": "But water is about eight hundred times denser than air, so every ten meters you sink adds another full atmosphere on top of you.",
+   "shot": [
+    "stat",
+    "+1 ATM",
+    "EVERY 10 METERS"
+   ]
+  },
+  {
+   "text": "The first thing you'll notice is your ears.",
+   "shot": [
+    "ears",
+    "in",
+    "YOUR EARS"
+   ]
+  },
+  {
+   "text": "Just two or three meters down, the water pushes your eardrums inward, and it can start to hurt.",
+   "shot": [
+    "ears",
+    "in",
+    "PUSHED IN"
+   ]
+  },
+  {
+   "text": "Divers fix this by gently pushing a little air into their ears to balance the pressure.",
+   "shot": [
+    "ears",
+    "eq",
+    "EQUALIZE"
+   ]
+  },
+  {
+   "text": "Then there are your lungs.",
+   "shot": [
+    "lungs",
+    "0",
+    "YOUR LUNGS"
+   ]
+  },
+  {
+   "text": "Air squeezes easily, so by the time you reach ten meters, the air in your lungs is pressed to half its size.",
+   "shot": [
+    "lungs",
+    "10",
+    "HALF SIZE"
+   ]
+  },
+  {
+   "text": "At twenty meters, it's a third, and at thirty meters, it's just a quarter.",
+   "shot": [
+    "lungs",
+    "30",
+    "1/4 SIZE"
+   ]
+  },
+  {
+   "text": "Meanwhile, the cold water on your face flips a hidden switch in your body, called the dive reflex.",
+   "shot": [
+    "heart",
+    "DIVE REFLEX"
+   ]
+  },
+  {
+   "text": "Your heart slows down, and blood moves away from your arms and legs toward your heart and brain, to save oxygen.",
+   "shot": [
+    "xr",
+    "brain",
+    "SAVING OXYGEN"
+   ]
+  },
+  {
+   "text": "It's the same trick that whales and seals use, and humans still carry a weaker version of it.",
+   "shot": [
+    "cr",
+    "whale",
+    "SAME TRICK"
+   ]
+  },
+  {
+   "text": "Chapter two. The sunlight zone.",
+   "shot": [
+    "chap",
+    "2",
+    "SUNLIGHT ZONE",
+    "0 TO 200 METERS"
+   ]
+  },
+  {
+   "text": "The top two hundred meters of the ocean is where almost all of the sunlight is.",
+   "shot": [
+    "depth",
+    "60",
+    "man",
+    "SUNLIGHT ZONE"
+   ]
+  },
+  {
+   "text": "It's warm, bright and full of life, from tiny drifting plankton to sharks, turtles and huge silver schools of fish.",
+   "shot": [
+    "cr",
+    "school",
+    "FULL OF LIFE"
+   ]
+  },
+  {
+   "text": "But this is also where human limits show up, and they show up fast.",
+   "shot": [
+    "depth",
+    "100",
+    "man",
+    "HUMAN LIMIT"
+   ]
+  },
+  {
+   "text": "Most people can't hold their breath for more than a minute or two,",
+   "shot": [
+    "clock",
+    "1-2 MINUTES"
+   ]
+  },
+  {
+   "text": "and the deepest anyone has ever gone on a single breath is two hundred fourteen meters, a record set by Herbert Nitsch in two thousand seven, riding a weighted sled down and a balloon back up.",
+   "shot": [
+    "stat",
+    "214 M",
+    "ONE BREATH"
+   ]
+  },
+  {
+   "text": "Without years of training like that, you'd be in serious trouble long before then, because you'd simply run out of air.",
+   "shot": [
+    "warn",
+    "NO AIR"
+   ]
+  },
+  {
+   "text": "So for the rest of this trip, let's cheat a little.",
+   "shot": [
+    "depth",
+    "150",
+    "bubble",
+    "LET'S CHEAT"
+   ]
+  },
+  {
+   "text": "Picture yourself inside an unbreakable glass bubble, with fresh air and normal pressure inside, sinking slowly into the dark.",
+   "shot": [
+    "depth",
+    "180",
+    "bubble",
+    "UNBREAKABLE BUBBLE"
+   ]
+  },
+  {
+   "text": "Chapter three. The twilight zone.",
+   "shot": [
+    "chap",
+    "3",
+    "TWILIGHT ZONE",
+    "200 TO 1,000 METERS"
+   ]
+  },
+  {
+   "text": "Below two hundred meters, things change quickly.",
+   "shot": [
+    "depth",
+    "250",
+    "bubble",
+    "200 METERS"
+   ]
+  },
+  {
+   "text": "Water soaks up red light first, then yellow and green, until all that's left is a faint, deep blue.",
+   "shot": [
+    "light",
+    "COLORS FADE"
+   ]
+  },
+  {
+   "text": "There isn't enough light here for plants to grow, so there's no seaweed and no forests, only animals.",
+   "shot": [
+    "depth",
+    "450",
+    "bubble",
+    "NO PLANTS"
+   ]
+  },
+  {
+   "text": "And many of them have huge eyes, built to catch every last bit of light.",
+   "shot": [
+    "cr",
+    "hatchet",
+    "HUGE EYES"
+   ]
+  },
+  {
+   "text": "Here's something wild.",
+   "shot": [
+    "cr",
+    "hatchet",
+    "WILD"
+   ]
+  },
+  {
+   "text": "Every night, billions of these animals swim up toward the surface to feed in the dark, then sink back down before sunrise.",
+   "shot": [
+    "migr",
+    "EVERY NIGHT"
+   ]
+  },
+  {
+   "text": "It's thought to be the biggest daily migration of animals on the whole planet.",
+   "shot": [
+    "migr",
+    "BIGGEST MIGRATION"
+   ]
+  },
+  {
+   "text": "During World War Two, navy sonar operators kept seeing a mysterious layer that looked like a false seafloor, and it moved up and down every day.",
+   "shot": [
+    "sonar",
+    "FALSE SEAFLOOR"
+   ]
+  },
+  {
+   "text": "It turned out to be this crowd of animals, so thick that it bounced sound back like solid ground.",
+   "shot": [
+    "sonar",
+    "IT WAS ANIMALS"
+   ]
+  },
+  {
+   "text": "By about one thousand meters, the last trace of sunlight is gone.",
+   "shot": [
+    "depth",
+    "1000",
+    "bubble",
+    "1,000 METERS"
+   ]
+  },
+  {
+   "text": "Chapter four. The midnight zone.",
+   "shot": [
+    "chap",
+    "4",
+    "MIDNIGHT ZONE",
+    "1,000 TO 4,000 METERS"
+   ]
+  },
+  {
+   "text": "From here on down, it is completely black, forever.",
+   "shot": [
+    "depth",
+    "1500",
+    "bubble",
+    "TOTAL DARKNESS"
+   ]
+  },
+  {
+   "text": "The water is only a few degrees above freezing, and the pressure is already more than a hundred times what you feel at the surface.",
+   "shot": [
+    "cold",
+    "4\u00b0C",
+    "NEAR FREEZING"
+   ]
+  },
+  {
+   "text": "But it isn't dark everywhere.",
+   "shot": [
+    "cr",
+    "glow",
+    "LITTLE LIGHTS"
+   ]
+  },
+  {
+   "text": "Most of the animals down here make their own light, a trick called bioluminescence.",
+   "shot": [
+    "cr",
+    "jelly",
+    "BIOLUMINESCENCE"
+   ]
+  },
+  {
+   "text": "One big study of deep sea video found that about three quarters of the animals it saw could glow.",
+   "shot": [
+    "stat",
+    "76%",
+    "CAN GLOW"
+   ]
+  },
+  {
+   "text": "Anglerfish dangle a glowing lure in front of their mouths, and anything curious enough to come closer gets eaten.",
+   "shot": [
+    "cr",
+    "angler",
+    "ANGLERFISH"
+   ]
+  },
+  {
+   "text": "Some shrimp even spit out clouds of glowing goo, to dazzle whatever is trying to eat them.",
+   "shot": [
+    "cr",
+    "shrimp",
+    "GLOWING GOO"
+   ]
+  },
+  {
+   "text": "And you're not the only visitor from above, either.",
+   "shot": [
+    "depth",
+    "2000",
+    "bubble",
+    "2,000 METERS"
+   ]
+  },
+  {
+   "text": "Sperm whales dive more than a thousand meters down to hunt squid, sometimes even past two thousand.",
+   "shot": [
+    "cr",
+    "whale",
+    "SPERM WHALE"
+   ]
+  },
+  {
+   "text": "And a Cuvier's beaked whale was once tracked at almost three thousand meters, the deepest dive ever recorded for a mammal.",
+   "shot": [
+    "stat",
+    "2,992 M",
+    "DEEPEST MAMMAL"
+   ]
+  },
+  {
+   "text": "Keep sinking, and around three thousand seven hundred meters, you reach the average depth of the whole ocean.",
+   "shot": [
+    "zones",
+    "3700",
+    "AVERAGE DEPTH"
+   ]
+  },
+  {
+   "text": "A little deeper, at about three thousand eight hundred meters, you'd pass the depth where the wreck of the Titanic lies.",
+   "shot": [
+    "wreck",
+    "TITANIC 3,800 M"
+   ]
+  },
+  {
+   "text": "And yet, you're still only about a third of the way to the bottom.",
+   "shot": [
+    "zones",
+    "3800",
+    "1/3 OF THE WAY"
+   ]
+  },
+  {
+   "text": "Chapter five. The abyss.",
+   "shot": [
+    "chap",
+    "5",
+    "THE ABYSS",
+    "4,000 TO 6,000 METERS"
+   ]
+  },
+  {
+   "text": "Below four thousand meters lies the abyss, an enormous, flat and muddy plain that covers about half of the planet's surface.",
+   "shot": [
+    "depth",
+    "4500",
+    "bubble",
+    "THE ABYSS"
+   ]
+  },
+  {
+   "text": "Food is so scarce here that most of it falls from above, as a slow drift of dead plankton and waste called marine snow.",
+   "shot": [
+    "snow",
+    "MARINE SNOW"
+   ]
+  },
+  {
+   "text": "Some of those flakes take weeks to sink all the way down.",
+   "shot": [
+    "snow",
+    "WEEKS TO SINK"
+   ]
+  },
+  {
+   "text": "By now, the pressure is getting serious, more than four hundred times the surface.",
+   "shot": [
+    "stat",
+    "400X",
+    "THE PRESSURE"
+   ]
+  },
+  {
+   "text": "Scientists like to show it with a simple trick.",
+   "shot": [
+    "press",
+    "cup",
+    "A FOAM CUP"
+   ]
+  },
+  {
+   "text": "They decorate a foam coffee cup, tie it to their deep sea gear, and send it down.",
+   "shot": [
+    "press",
+    "cup",
+    "SENT DOWN"
+   ]
+  },
+  {
+   "text": "When it comes back up, the cup has shrunk into a tiny copy of itself, because the pressure squeezed the air out of the foam.",
+   "shot": [
+    "press",
+    "cup2",
+    "SHRUNK!"
+   ]
+  },
+  {
+   "text": "Which brings us to a big myth.",
+   "shot": [
+    "myth",
+    "CRUSHED FLAT?"
+   ]
+  },
+  {
+   "text": "Lots of people think a human body down here would be crushed flat like a soda can, the instant the pressure hit it.",
+   "shot": [
+    "myth",
+    "CRUSHED FLAT?"
+   ]
+  },
+  {
+   "text": "Not quite. Your body is mostly water, and water barely squeezes at all, even at these depths.",
+   "shot": [
+    "truth",
+    "MOSTLY WATER"
+   ]
+  },
+  {
+   "text": "The real danger is the air spaces inside you, your lungs, your sinuses and your ears, which get squashed while everything around them stays the same size.",
+   "shot": [
+    "press",
+    "body",
+    "AIR SPACES"
+   ]
+  },
+  {
+   "text": "It's one reason many deep sea fish don't carry a gas filled swim bladder like shallow fish do.",
+   "shot": [
+    "cr",
+    "fish2",
+    "NO GAS INSIDE"
+   ]
+  },
+  {
+   "text": "Chapter six. The hadal zone.",
+   "shot": [
+    "chap",
+    "6",
+    "THE HADAL ZONE",
+    "6,000 TO 11,000 METERS"
+   ]
+  },
+  {
+   "text": "At around six thousand meters, the flat abyss suddenly drops away into the trench itself.",
+   "shot": [
+    "depth",
+    "6000",
+    "bubble",
+    "THE TRENCH"
+   ]
+  },
+  {
+   "text": "The Mariana Trench is a giant crescent shaped scar in the floor of the western Pacific, about two thousand five hundred kilometers long.",
+   "shot": [
+    "map",
+    "2,550 KM LONG"
+   ]
+  },
+  {
+   "text": "It formed because one of Earth's tectonic plates, the Pacific Plate, is slowly sliding underneath another one and sinking down into the mantle.",
+   "shot": [
+    "plates",
+    "SUBDUCTION"
+   ]
+  },
+  {
+   "text": "This zone is named after Hades, the Greek god of the underworld, and it's easy to see why.",
+   "shot": [
+    "depth",
+    "7000",
+    "bubble",
+    "HADES"
+   ]
+  },
+  {
+   "text": "And yet, there's still life.",
+   "shot": [
+    "cr",
+    "snail",
+    "STILL LIFE"
+   ]
+  },
+  {
+   "text": "In twenty twenty-two, scientists filmed a small snailfish swimming at eight thousand three hundred thirty-six meters, in a trench off Japan, the deepest fish ever seen alive.",
+   "shot": [
+    "cr",
+    "snail",
+    "8,336 METERS"
+   ]
+  },
+  {
+   "text": "Snailfish look nothing like the monsters you'd expect. They're soft, pale and almost see-through, like a little ghostly tadpole.",
+   "shot": [
+    "cr",
+    "snail",
+    "GHOSTLY TADPOLE"
+   ]
+  },
+  {
+   "text": "But researchers think that's about as deep as any fish can go.",
+   "shot": [
+    "stat",
+    "~8,400 M",
+    "FISH LIMIT"
+   ]
+  },
+  {
+   "text": "Fish rely on a molecule called T M A O to keep their proteins working under pressure, and somewhere around eight thousand two hundred to eight thousand four hundred meters, they simply can't pack in enough of it.",
+   "shot": [
+    "mol",
+    "TMAO"
+   ]
+  },
+  {
+   "text": "Deeper still, the animals in charge are amphipods, shrimp-like scavengers that swarm over anything that falls to the bottom.",
+   "shot": [
+    "cr",
+    "amphi",
+    "AMPHIPODS"
+   ]
+  },
+  {
+   "text": "In some trenches, giant ones grow longer than thirty centimeters.",
+   "shot": [
+    "cr",
+    "amphi",
+    "30+ CM"
+   ]
+  },
+  {
+   "text": "And more than ten kilometers down, scientists have found xenophyophores, single living cells that can grow as big as your fist.",
+   "shot": [
+    "cr",
+    "xeno",
+    "ONE CELL"
+   ]
+  },
+  {
+   "text": "Chapter seven. The bottom.",
+   "shot": [
+    "chap",
+    "7",
+    "THE BOTTOM",
+    "10,935 METERS"
+   ]
+  },
+  {
+   "text": "After hours of sinking, your bubble finally settles onto the floor of the Challenger Deep, the lowest point of the trench.",
+   "shot": [
+    "depth",
+    "10935",
+    "bubble",
+    "CHALLENGER DEEP"
+   ]
+  },
+  {
+   "text": "You're about ten thousand nine hundred thirty-five meters down.",
+   "shot": [
+    "stat",
+    "10,935 M",
+    "BELOW THE WAVES"
+   ]
+  },
+  {
+   "text": "Outside the glass, the water pushes with more than a thousand times the pressure at the surface.",
+   "shot": [
+    "stat",
+    "1,000X",
+    "THE PRESSURE"
+   ]
+  },
+  {
+   "text": "That's nearly eight tons on every square inch, like an elephant standing on a postage stamp.",
+   "shot": [
+    "press",
+    "square",
+    "ON 1 SQUARE INCH"
+   ]
+  },
+  {
+   "text": "The water is just one to four degrees Celsius, and there's no light at all, except the light you brought with you.",
+   "shot": [
+    "cold",
+    "2\u00b0C",
+    "NO LIGHT"
+   ]
+  },
+  {
+   "text": "The floor is a soft, pale ooze, built from the tiny shells of dead organisms that drifted down over thousands of years.",
+   "shot": [
+    "depth",
+    "10935",
+    "bubble",
+    "SOFT OOZE"
+   ]
+  },
+  {
+   "text": "Only a small number of people have ever been here.",
+   "shot": [
+    "bathy",
+    "down",
+    "VERY FEW"
+   ]
+  },
+  {
+   "text": "The first were Jacques Piccard and Don Walsh, in nineteen sixty, inside a deep diving vessel called the Trieste.",
+   "shot": [
+    "bathy",
+    "down",
+    "TRIESTE, 1960"
+   ]
+  },
+  {
+   "text": "Their trip down took four hours and forty-seven minutes,",
+   "shot": [
+    "clock",
+    "4 H 47 MIN"
+   ]
+  },
+  {
+   "text": "and on the way, a loud bang shook the whole craft. A window in its entrance tunnel had cracked.",
+   "shot": [
+    "bathy",
+    "crack",
+    "CRACK!"
+   ]
+  },
+  {
+   "text": "They kept going anyway, but when they landed, they stirred up so much silt that they could barely see during their twenty minutes on the bottom.",
+   "shot": [
+    "bathy",
+    "cloud",
+    "20 MINUTES"
+   ]
+  },
+  {
+   "text": "Fifty-two years later, filmmaker James Cameron made the first solo dive, reaching the bottom in about two and a half hours.",
+   "shot": [
+    "bathy",
+    "cameron",
+    "SOLO, 2012"
+   ]
+  },
+  {
+   "text": "And then came a discovery that nobody wanted.",
+   "shot": [
+    "bag",
+    "?"
+   ]
+  },
+  {
+   "text": "Scientists combing through decades of deep sea dive footage spotted something lying almost eleven thousand meters down, in the Mariana Trench.",
+   "shot": [
+    "bag",
+    "~11,000 M"
+   ]
+  },
+  {
+   "text": "It was a plastic shopping bag.",
+   "shot": [
+    "bag",
+    "A PLASTIC BAG"
+   ]
+  },
+  {
+   "text": "The deepest, darkest place on Earth, and our trash got there before almost any human did.",
+   "shot": [
+    "bag",
+    "OUR TRASH"
+   ]
+  },
+  {
+   "text": "So let's recap your trip.",
+   "shot": [
+    "zones",
+    "0",
+    "RECAP"
+   ]
+  },
+  {
+   "text": "In the first ten meters, your ears and lungs feel the squeeze, and your body slows your heart to save oxygen.",
+   "shot": [
+    "lungs",
+    "10",
+    "THE SQUEEZE"
+   ]
+  },
+  {
+   "text": "By two hundred meters, you've passed the human record, and the colors start to fade.",
+   "shot": [
+    "light",
+    "COLORS FADE"
+   ]
+  },
+  {
+   "text": "By one thousand meters, it's pitch black, and the only lights belong to the animals.",
+   "shot": [
+    "cr",
+    "angler",
+    "THEIR LIGHTS"
+   ]
+  },
+  {
+   "text": "Past six thousand meters, you drop into the trench, where only the toughest creatures survive.",
+   "shot": [
+    "cr",
+    "snail",
+    "TOUGHEST LIFE"
+   ]
+  },
+  {
+   "text": "And at almost eleven kilometers down, you reach a cold, silent floor, where even a plastic bag got there first.",
+   "shot": [
+    "bag",
+    "THE BOTTOM"
+   ]
+  },
+  {
+   "text": "If you enjoyed this dive, hit subscribe for a new what if every day.",
+   "shot": [
+    "subscribe"
+   ]
+  },
+  {
+   "text": "And tell me in the comments, which zone would you most like to explore?",
+   "shot": [
+    "zones",
+    "4000",
+    "COMMENT BELOW"
+   ]
+  }
+ ]
+}
