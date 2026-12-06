@@ -1,0 +1,29 @@
+{
+  "title": "What If the Earth Stopped Spinning for One Second?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.24,
+  "music": "tension",
+  "sources": [
+    "Space.com, 'What would happen if Earth suddenly stopped spinning?' (surface at the equator moves about 1,000 mph; the atmosphere and everything not bolted down would keep moving, winds and ocean surges): https://www.space.com/what-if-earth-stopped-spinning.html",
+    "Astronomy.com, 'What would happen if Earth stopped spinning?' (we don't feel the spin because ground, air and oceans move with us at a steady speed; sudden stop sends everything flying east): https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+    "Smithsonian National Air and Space Museum, How Things Fly, 'If Earth stopped rotating on its axis, what would happen?': https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
+    "Speed of sound at sea level is about 767 mph; airliners cruise at about 550-600 mph (so ~1,000 mph is faster than both; at 40 degrees latitude the surface still moves ~800 mph)",
+    "Stephenson, Morrison & Hohenkerk 2016, Proc. R. Soc. A (ancient eclipse records): the day lengthens by about 1.8 milliseconds per century; CORDIS summary 'Earth's days are getting longer by two milliseconds a century': https://cordis.europa.eu/article/id/120604-trending-science-earths-days-are-getting-longer-by-two-milliseconds-a-century"
+  ],
+  "lines": [
+    { "text": "What if the Earth stopped spinning, for just one second?", "caps": "What *if | Earth *stopped | for one *second?" },
+    { "text": "Right now, you're spinning with it at up to a thousand miles an hour,", "caps": "You're *spinning | up to *1,000 | miles an *hour" },
+    { "text": "but you never feel it, because the ground, the air and the oceans all move with you.", "caps": "You never *feel it | the *ground | the *air | and the *oceans | all *move | with *you" },
+    { "text": "So if the planet suddenly stopped, everything on it would keep going.", "caps": "If it *suddenly | *stopped | everything keeps *going" },
+    { "text": "You'd shoot sideways, faster than a jet plane,", "caps": "You'd shoot *sideways | faster than a *jet" },
+    { "text": "and the air would blast past as a wind faster than sound,", "caps": "And the *air | would *blast past | as a *wind | faster than *sound" },
+    { "text": "flattening forests and tearing the roofs off houses.", "caps": "*Flattening | *forests | tearing the *roofs | off *houses" },
+    { "text": "The oceans would keep going too, sweeping huge waves over the coasts.", "caps": "The *oceans | keep going *too | huge *waves | over the *coasts" },
+    { "text": "And when Earth starts spinning again a second later, it all happens again in reverse.", "caps": "When Earth *starts | spinning *again | it all *happens | again in *reverse" },
+    { "text": "The good news? Nothing could ever stop our planet that fast.", "caps": "The good *news? | *Nothing could | ever *stop | our *planet | that *fast" },
+    { "text": "It is slowing down, but only by about two milliseconds a century.", "caps": "It is *slowing | by about *two | *milliseconds | a *century", "gap": 0.2 }
+  ]
+}
