@@ -1,0 +1,68 @@
+{
+ "title": "What Happens If You Never Cut Your Nails?",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "sources": [
+  "Yaemsiri et al. 2010, J Eur Acad Dermatol Venereol, 'Growth rate of human fingernails and toenails in healthy American young adults' (pubmed 19744178): fingernails ~3.47 mm/month, so ~4 cm in a year",
+  "Guinness World Records, 'Longest fingernails on a single hand ever': Shridhar Chillal (India), 909.6 cm combined, grown 66 years from 1952, cut in July 2018",
+  "NPR 2018-07-13, 'Man with the world's longest fingernails cuts them off after 66 years' (nails curled into spirals; his left hand was left permanently deformed/disabled)",
+  "Wikipedia, Shridhar Chillal (weight of the nails left his left hand permanently disabled; nails grew curled and twisted)",
+  "CDC/WHO hand hygiene guidance for health-care settings: keep natural nail tips short (under 1/4 inch); the area under fingernails harbours high concentrations of bacteria (McGinley et al. 1988)",
+  "Keratin nails become brittle and split or break as they get long (American Academy of Dermatology nail care tips)"
+ ],
+ "lines": [
+  {
+   "text": "What happens if you never cut your nails again?",
+   "caps": "What *happens | if you *never | cut your *nails?"
+  },
+  {
+   "text": "Well, your fingernails grow about three and a half millimeters every month,",
+   "caps": "Your *fingernails | grow about *three | and a *half | *millimeters | every *month"
+  },
+  {
+   "text": "which doesn't sound like much,",
+   "caps": "Doesn't *sound | like *much"
+  },
+  {
+   "text": "but after one year, they'd stick out about four centimeters past your fingertips.",
+   "caps": "After *one year | they'd stick *out | about *four | *centimeters | past your *fingertips"
+  },
+  {
+   "text": "And here's the weird part:",
+   "caps": "Here's the | *weird part"
+  },
+  {
+   "text": "long nails don't grow straight, they start to curl and twist into spirals.",
+   "caps": "Long *nails | don't grow *straight | they *curl | and *twist | into *spirals"
+  },
+  {
+   "text": "Underneath them, dirt and bacteria pile up in a space you can't really clean,",
+   "caps": "*Underneath | dirt and *bacteria | pile *up | you can't *clean it"
+  },
+  {
+   "text": "which is why hospitals ask staff to keep their nails short.",
+   "caps": "Which is *why | *hospitals | keep nails *short"
+  },
+  {
+   "text": "Most nails would just snap off long before that,",
+   "caps": "Most nails | would *snap | long *before that"
+  },
+  {
+   "text": "but one man, Shridhar Chillal, let his grow for sixty-six years,",
+   "caps": "But one *man | *Shridhar Chillal | let them *grow | for *sixty-six | *years"
+  },
+  {
+   "text": "until they measured over nine meters combined.",
+   "caps": "Until they *measured | over *nine meters | *combined"
+  },
+  {
+   "text": "So yes, you could stop cutting them, but you'd probably stop using your hands too.",
+   "caps": "So *yes | you could *stop | but you'd *probably | stop using your *hands",
+   "gap": 0.2
+  }
+ ]
+}
