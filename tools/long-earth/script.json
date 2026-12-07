@@ -1,0 +1,886 @@
+{
+ "title": "What If the Earth Stopped Spinning? Second by Second",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Space.com, 'What would happen if Earth suddenly stopped spinning?' (equator ~1,000 mph; atmosphere and oceans keep moving; winds, surges): https://www.space.com/what-if-earth-stopped-spinning.html",
+  "Astronomy.com, 'What would happen if Earth stopped spinning?' (we only feel changes in speed; sudden stop throws everything east): https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+  "Esri ArcUser, Witold Fraczek 2010, 'What Would Happen If the Earth Stopped Spinning?' (oceans migrate to the poles, one equatorial megacontinent, two polar oceans; solid bulge relaxes far more slowly): https://www.esri.com/news/arcuser/0610/nospin.html",
+  "NASA Earth Fact Sheet (equatorial radius 6,378 km, polar 6,357 km; ~43 km diameter difference; orbital speed 29.8 km/s ~ 67,000 mph; escape velocity 11.2 km/s ~ 25,000 mph): https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+  "Centripetal effect at the equator ~0.034 m/s2 vs g 9.78 m/s2 (~0.3-0.35%)",
+  "NOAA SPC / NSSL: strongest measured tornado winds ~300 mph (1999 Bridge Creek-Moore, Doppler on Wheels ~301 mph); speed of sound ~767 mph at sea level",
+  "NOAA SciJinks / National Geographic: Coriolis effect and why hurricanes rotate",
+  "NASA / USGS: geodynamo in the liquid iron outer core; rotation (Coriolis) organizes core flow",
+  "NASA Science, Venus facts (rotates once every 243 Earth days; solar day ~117 Earth days; no intrinsic global magnetic field): https://science.nasa.gov/venus/facts",
+  "NASA / ESA: geostationary orbit 35,786 km, period equal to one sidereal day; GPS satellites in medium Earth orbit ~20,200 km",
+  "Stephenson, Morrison & Hohenkerk 2016, Proc. R. Soc. A (ancient eclipse records): day lengthens ~1.8 ms per century",
+  "de Winter et al. 2020, Paleoceanography and Paleoclimatology (rudist shell, 70 million years ago: 372 days a year, day ~23.5 hours)",
+  "NASA: the Moon recedes from Earth ~3.8 cm per year (lunar laser ranging)",
+  "NASA: the Sun will become a red giant in about 5 billion years"
+ ],
+ "lines": [
+  {
+   "text": "Right now, as you watch this, you are moving at up to a thousand miles an hour.",
+   "shot": [
+    "globe",
+    "spin",
+    "1,000 MPH"
+   ]
+  },
+  {
+   "text": "You can't feel it at all, but the whole planet is spinning, and it carries you along with it.",
+   "shot": [
+    "man",
+    "calm",
+    "SPINNING"
+   ]
+  },
+  {
+   "text": "So what would actually happen if the Earth stopped spinning?",
+   "shot": [
+    "globe",
+    "stop",
+    "WHAT IF IT STOPPED?"
+   ]
+  },
+  {
+   "text": "Not slowed down a little, but stopped, completely.",
+   "shot": [
+    "stat",
+    "0 MPH",
+    "COMPLETELY"
+   ]
+  },
+  {
+   "text": "Today we'll go through it step by step, from the very first second to the year after,",
+   "shot": [
+    "clock",
+    "STEP BY STEP"
+   ]
+  },
+  {
+   "text": "Some of what happens next is stranger than you might think.",
+   "shot": [
+    "man",
+    "wide",
+    "STRANGER"
+   ]
+  },
+  {
+   "text": "and stick around until the end, because there's a real reason our days are slowly getting longer.",
+   "shot": [
+    "stat",
+    "???",
+    "STAY TO THE END"
+   ]
+  },
+  {
+   "text": "Chapter one. The spin you can't feel.",
+   "shot": [
+    "chap",
+    "1",
+    "THE SPIN",
+    "YOU CAN'T FEEL"
+   ]
+  },
+  {
+   "text": "The Earth turns once every day, and because it's so big, the ground at the equator has to travel about forty thousand kilometers in that time.",
+   "shot": [
+    "globe",
+    "lat",
+    "40,000 KM A DAY"
+   ]
+  },
+  {
+   "text": "That works out to around one thousand and forty miles an hour.",
+   "shot": [
+    "speedo",
+    "1040",
+    "AT THE EQUATOR"
+   ]
+  },
+  {
+   "text": "Further north, the circles get smaller, so in New York or Madrid you're moving at about eight hundred miles an hour.",
+   "shot": [
+    "globe",
+    "lat2",
+    "~800 MPH"
+   ]
+  },
+  {
+   "text": "And if you stood right on the North Pole, you would just turn slowly on the spot.",
+   "shot": [
+    "globe",
+    "pole",
+    "THE POLE: ~0"
+   ]
+  },
+  {
+   "text": "On top of that, the whole planet is racing around the Sun at about sixty seven thousand miles an hour.",
+   "shot": [
+    "globe",
+    "orbit",
+    "67,000 MPH"
+   ]
+  },
+  {
+   "text": "So why don't we feel any of it?",
+   "shot": [
+    "man",
+    "think",
+    "WHY?"
+   ]
+  },
+  {
+   "text": "Well, your body can't sense speed, it can only sense changes in speed.",
+   "shot": [
+    "car",
+    "cruise",
+    "STEADY = NOTHING"
+   ]
+  },
+  {
+   "text": "Think of a smooth airplane flight, where you can pour a drink at five hundred miles an hour and not spill a drop.",
+   "shot": [
+    "plane",
+    "500 MPH"
+   ]
+  },
+  {
+   "text": "It's the same reason you can fall asleep on a train: while the speed stays the same, nothing pushes on you.",
+   "shot": [
+    "car",
+    "cruise",
+    "SAME SPEED"
+   ]
+  },
+  {
+   "text": "The ground, the air and the oceans all move together with you, at one steady speed, so everything feels perfectly still.",
+   "shot": [
+    "field",
+    "calm",
+    "ALL MOVING TOGETHER"
+   ]
+  },
+  {
+   "text": "The spin does do one sneaky thing, though.",
+   "shot": [
+    "stat",
+    "1 THING",
+    "YOU NEVER NOTICE"
+   ]
+  },
+  {
+   "text": "It flings you outward just a tiny bit, so at the equator you weigh about a third of a percent less than you would on a planet that doesn't turn.",
+   "shot": [
+    "scale",
+    "-0.3%",
+    "LIGHTER"
+   ]
+  },
+  {
+   "text": "Chapter two. The first second.",
+   "shot": [
+    "chap",
+    "2",
+    "THE FIRST",
+    "SECOND"
+   ]
+  },
+  {
+   "text": "Now imagine the solid Earth stops dead, in an instant.",
+   "shot": [
+    "globe",
+    "brake",
+    "STOP!"
+   ]
+  },
+  {
+   "text": "You know what happens to a passenger when a car slams on the brakes.",
+   "shot": [
+    "car",
+    "brake",
+    "SLAM"
+   ]
+  },
+  {
+   "text": "The car stops, but the passenger keeps going.",
+   "shot": [
+    "car",
+    "lurch",
+    "YOU KEEP GOING"
+   ]
+  },
+  {
+   "text": "On a planet that just stopped, you are that passenger, and so is everything that isn't bolted down.",
+   "shot": [
+    "field",
+    "fly",
+    "EVERYTHING FLIES"
+   ]
+  },
+  {
+   "text": "Near the equator, people, cars, rocks and animals would be thrown sideways, toward the east, at close to a thousand miles an hour.",
+   "shot": [
+    "field",
+    "fly",
+    "TOWARD THE EAST"
+   ]
+  },
+  {
+   "text": "That is faster than a jet airliner, and faster than a bullet from many handguns.",
+   "shot": [
+    "speedo",
+    "1000",
+    "FASTER THAN A JET"
+   ]
+  },
+  {
+   "text": "Even at the latitude of New York, you'd still be launched at around eight hundred miles an hour.",
+   "shot": [
+    "speedo",
+    "800",
+    "NEW YORK"
+   ]
+  },
+  {
+   "text": "Buildings are fixed to the ground, so they would stop with the planet, while everything inside them kept moving.",
+   "shot": [
+    "field",
+    "house",
+    "INSIDE KEEPS MOVING"
+   ]
+  },
+  {
+   "text": "But the ground isn't the only thing moving.",
+   "shot": [
+    "stat",
+    "THE AIR",
+    "KEEPS GOING TOO"
+   ]
+  },
+  {
+   "text": "The atmosphere would keep rushing east as well, which means a wind of hundreds of miles an hour would sweep across the planet.",
+   "shot": [
+    "field",
+    "wind",
+    "SUPERSONIC WIND"
+   ]
+  },
+  {
+   "text": "The strongest tornadoes ever measured reach around three hundred miles an hour.",
+   "shot": [
+    "speedo",
+    "300",
+    "STRONGEST TORNADO"
+   ]
+  },
+  {
+   "text": "Near the equator, this wind would be more than three times faster, faster even than the speed of sound.",
+   "shot": [
+    "speedo",
+    "1000s",
+    "FASTER THAN SOUND"
+   ]
+  },
+  {
+   "text": "It would flatten forests, rip buildings apart and scrape the land bare.",
+   "shot": [
+    "field",
+    "wind",
+    "FLATTENED"
+   ]
+  },
+  {
+   "text": "And the oceans would keep moving too.",
+   "shot": [
+    "coast",
+    "calm",
+    "THE OCEANS"
+   ]
+  },
+  {
+   "text": "Seas would surge east and crash onto the coasts as walls of water far bigger than any tsunami we've ever recorded.",
+   "shot": [
+    "coast",
+    "wave",
+    "MEGA TSUNAMIS"
+   ]
+  },
+  {
+   "text": "And all of that would happen in just the first few minutes.",
+   "shot": [
+    "clock",
+    "FIRST FEW MINUTES"
+   ]
+  },
+  {
+   "text": "So, would you get thrown off into space?",
+   "shot": [
+    "myth",
+    "THROWN INTO SPACE"
+   ]
+  },
+  {
+   "text": "No. To escape Earth's gravity you'd need about twenty five thousand miles an hour, and the spin only gives you about one thousand.",
+   "shot": [
+    "truth",
+    "NEED ~25,000 MPH"
+   ]
+  },
+  {
+   "text": "You'd fly sideways, not up, and gravity would bring you right back down.",
+   "shot": [
+    "field",
+    "arc",
+    "SIDEWAYS, NOT UP"
+   ]
+  },
+  {
+   "text": "Chapter three. The oceans move.",
+   "shot": [
+    "chap",
+    "3",
+    "THE OCEANS",
+    "MOVE"
+   ]
+  },
+  {
+   "text": "Let's be kind to ourselves and say the Earth slows down gently instead, over many years, so nobody is thrown anywhere.",
+   "shot": [
+    "globe",
+    "slow",
+    "SLOWLY, OVER YEARS"
+   ]
+  },
+  {
+   "text": "A slow stop is just as impossible to arrange, but it's a great way to see what the spin quietly does for us every single day.",
+   "shot": [
+    "man",
+    "point",
+    "WHAT SPIN DOES"
+   ]
+  },
+  {
+   "text": "Even then, our planet would change shape.",
+   "shot": [
+    "stat",
+    "NEW SHAPE",
+    "FOR THE PLANET"
+   ]
+  },
+  {
+   "text": "Right now, the spin makes the Earth bulge out at the middle.",
+   "shot": [
+    "water",
+    "0",
+    "THE BULGE"
+   ]
+  },
+  {
+   "text": "Measured through the equator, it's about forty three kilometers wider than it is from pole to pole.",
+   "shot": [
+    "water",
+    "0",
+    "+43 KM WIDER"
+   ]
+  },
+  {
+   "text": "And the oceans bulge even more easily than rock, because water flows.",
+   "shot": [
+    "water",
+    "0",
+    "WATER FLOWS"
+   ]
+  },
+  {
+   "text": "Today, the oceans cover about seventy one percent of the surface, spread out fairly evenly.",
+   "shot": [
+    "stat",
+    "71%",
+    "OCEAN TODAY"
+   ]
+  },
+  {
+   "text": "Without the spin holding it at the middle, the water would slowly drain away from the equator and pile up around the poles.",
+   "shot": [
+    "water",
+    "1",
+    "TO THE POLES"
+   ]
+  },
+  {
+   "text": "Map makers at the mapping company Esri actually simulated this.",
+   "shot": [
+    "map",
+    "0",
+    "THE SIMULATION"
+   ]
+  },
+  {
+   "text": "Their result was wild: one giant continent wrapped all the way around the middle of the planet,",
+   "shot": [
+    "map",
+    "1",
+    "ONE SUPERCONTINENT"
+   ]
+  },
+  {
+   "text": "and two huge oceans, one covering the north, and one covering the south.",
+   "shot": [
+    "map",
+    "2",
+    "TWO POLAR OCEANS"
+   ]
+  },
+  {
+   "text": "Places like Brazil, Africa and Indonesia would become dry high ground,",
+   "shot": [
+    "map",
+    "1",
+    "DRY LAND"
+   ]
+  },
+  {
+   "text": "while much of Europe, Canada and Russia would end up deep under the sea.",
+   "shot": [
+    "map",
+    "2",
+    "UNDERWATER"
+   ]
+  },
+  {
+   "text": "The solid rock would take far longer to settle, but the water would move first.",
+   "shot": [
+    "water",
+    "1",
+    "WATER FIRST"
+   ]
+  },
+  {
+   "text": "Chapter four. A day that lasts a year.",
+   "shot": [
+    "chap",
+    "4",
+    "A DAY THAT",
+    "LASTS A YEAR"
+   ]
+  },
+  {
+   "text": "Today, the Sun rises and sets because we spin around to face it, and then spin away from it.",
+   "shot": [
+    "daynight",
+    "spin",
+    "SUNRISE, SUNSET"
+   ]
+  },
+  {
+   "text": "If the Earth stopped turning, we would still travel around the Sun, but we'd always point the same way in space.",
+   "shot": [
+    "daynight",
+    "orbit",
+    "STILL ORBITING"
+   ]
+  },
+  {
+   "text": "That means the Sun would crawl across the sky only once a year.",
+   "shot": [
+    "daynight",
+    "orbit",
+    "ONCE A YEAR"
+   ]
+  },
+  {
+   "text": "Your side of the planet would get about six months of daylight in a row,",
+   "shot": [
+    "cal",
+    "6",
+    "MONTHS",
+    "OF DAYLIGHT"
+   ]
+  },
+  {
+   "text": "followed by about six months of night.",
+   "shot": [
+    "cal",
+    "6",
+    "MONTHS",
+    "OF NIGHT"
+   ]
+  },
+  {
+   "text": "We would still have a year, but a day and a year would basically become the same thing.",
+   "shot": [
+    "stat",
+    "1 DAY = 1 YEAR",
+    ""
+   ]
+  },
+  {
+   "text": "During that endless day, the ground would keep soaking up sunshine with no night to cool it off.",
+   "shot": [
+    "temp",
+    "hot",
+    "NO NIGHT TO COOL"
+   ]
+  },
+  {
+   "text": "Deserts would bake far beyond anything we've ever measured.",
+   "shot": [
+    "temp",
+    "hot",
+    "EXTREME HEAT"
+   ]
+  },
+  {
+   "text": "Meanwhile, on the dark side, half a year without sunlight would bring a deep freeze colder than an Antarctic winter.",
+   "shot": [
+    "temp",
+    "cold",
+    "DEEP FREEZE"
+   ]
+  },
+  {
+   "text": "Most plants need regular light to survive, so whole forests and farms would struggle to make it through the long night.",
+   "shot": [
+    "temp",
+    "plant",
+    "CROPS IN TROUBLE"
+   ]
+  },
+  {
+   "text": "The only comfortable places might be the thin twilight strips between the light and the dark, where the Sun hangs low on the horizon.",
+   "shot": [
+    "daynight",
+    "twilight",
+    "THE TWILIGHT ZONE"
+   ]
+  },
+  {
+   "text": "Astronomers think some planets around other stars live like this, with one side always facing their star.",
+   "shot": [
+    "daynight",
+    "exo",
+    "OTHER WORLDS"
+   ]
+  },
+  {
+   "text": "Chapter five. Weather without a spin.",
+   "shot": [
+    "chap",
+    "5",
+    "WEATHER",
+    "WITHOUT A SPIN"
+   ]
+  },
+  {
+   "text": "Have you ever wondered why hurricanes spin?",
+   "shot": [
+    "storm",
+    "spin",
+    "WHY DO THEY SPIN?"
+   ]
+  },
+  {
+   "text": "It's because of the Earth's rotation, which bends moving air through something called the Coriolis effect.",
+   "shot": [
+    "storm",
+    "spin",
+    "CORIOLIS EFFECT"
+   ]
+  },
+  {
+   "text": "Stop the planet, and that bending disappears.",
+   "shot": [
+    "storm",
+    "stop",
+    "NO MORE BENDING"
+   ]
+  },
+  {
+   "text": "Hurricanes as we know them, those giant spinning storms, could no longer form the same way.",
+   "shot": [
+    "storm",
+    "stop",
+    "NO SPIRALS"
+   ]
+  },
+  {
+   "text": "Instead, hot air would rise on the sunny side and flow across the planet toward the cold, dark side,",
+   "shot": [
+    "storm",
+    "flow",
+    "HOT TO COLD"
+   ]
+  },
+  {
+   "text": "then sink and creep back along the ground, in one enormous loop of wind.",
+   "shot": [
+    "storm",
+    "flow",
+    "ONE GIANT LOOP"
+   ]
+  },
+  {
+   "text": "Down on the ground, the wind would mostly blow from the dark side toward the sunny side.",
+   "shot": [
+    "storm",
+    "flow",
+    "COLD TO HOT"
+   ]
+  },
+  {
+   "text": "The steady weather patterns that farmers, sailors and pilots rely on would be replaced by something completely new.",
+   "shot": [
+    "warn",
+    "NEW WEATHER"
+   ]
+  },
+  {
+   "text": "Chapter six. Shields and satellites.",
+   "shot": [
+    "chap",
+    "6",
+    "SHIELDS AND",
+    "SATELLITES"
+   ]
+  },
+  {
+   "text": "Deep inside the Earth, there's an outer core of hot, liquid metal that is always churning.",
+   "shot": [
+    "magnet",
+    "core",
+    "LIQUID METAL CORE"
+   ]
+  },
+  {
+   "text": "That churning metal makes our magnetic field, the invisible shield that helps protect us from the Sun's particles.",
+   "shot": [
+    "magnet",
+    "field",
+    "MAGNETIC SHIELD"
+   ]
+  },
+  {
+   "text": "The planet's spin helps organize that flow, so many scientists think that without it, the field could become weaker and messier.",
+   "shot": [
+    "magnet",
+    "weak",
+    "WEAKER SHIELD?"
+   ]
+  },
+  {
+   "text": "A weaker shield could let more radiation from space reach the upper atmosphere, which is bad news for astronauts and electronics.",
+   "shot": [
+    "magnet",
+    "weak",
+    "MORE RADIATION"
+   ]
+  },
+  {
+   "text": "Here's a clue: Venus spins very slowly, and it has no global magnetic field of its own,",
+   "shot": [
+    "venus",
+    "SLOW SPIN",
+    "NO FIELD"
+   ]
+  },
+  {
+   "text": "although scientists are still working out exactly why.",
+   "shot": [
+    "stat",
+    "STILL A",
+    "MYSTERY"
+   ]
+  },
+  {
+   "text": "And what about satellites up in space?",
+   "shot": [
+    "sat",
+    "gps",
+    "SATELLITES?"
+   ]
+  },
+  {
+   "text": "Satellites aren't attached to the ground, so most of them, like the GPS satellites, would simply keep orbiting.",
+   "shot": [
+    "sat",
+    "gps",
+    "KEEP ORBITING"
+   ]
+  },
+  {
+   "text": "But TV and weather satellites that hover over one spot only do it because they circle at exactly the same rate that Earth spins.",
+   "shot": [
+    "sat",
+    "geo",
+    "MATCHING THE SPIN"
+   ]
+  },
+  {
+   "text": "If the ground stopped turning, those satellites would start drifting across the sky, and every dish on Earth would lose its signal.",
+   "shot": [
+    "sat",
+    "drift",
+    "SIGNAL LOST"
+   ]
+  },
+  {
+   "text": "Chapter seven. Could it really happen?",
+   "shot": [
+    "chap",
+    "7",
+    "COULD IT",
+    "REALLY HAPPEN?"
+   ]
+  },
+  {
+   "text": "Here's the good news. There is nothing out there that could stop our planet suddenly.",
+   "shot": [
+    "truth",
+    "NOTHING CAN STOP IT"
+   ]
+  },
+  {
+   "text": "But the Earth really is slowing down, very, very slowly.",
+   "shot": [
+    "globe",
+    "slow",
+    "SLOWING DOWN"
+   ]
+  },
+  {
+   "text": "The Moon's gravity pulls on our oceans and raises tides, and those tides act like a gentle brake on the spin.",
+   "shot": [
+    "moon",
+    "tide",
+    "TIDAL BRAKE"
+   ]
+  },
+  {
+   "text": "Studies of ancient eclipse records show the day gets longer by about one point eight milliseconds every century.",
+   "shot": [
+    "stat",
+    "+1.8 MS",
+    "PER CENTURY"
+   ]
+  },
+  {
+   "text": "Our clocks even need the occasional leap second to stay in step with the planet's slightly uneven spin.",
+   "shot": [
+    "clock",
+    "LEAP SECONDS"
+   ]
+  },
+  {
+   "text": "That sounds like nothing, but over millions of years it adds up.",
+   "shot": [
+    "clock",
+    "MILLIONS OF YEARS"
+   ]
+  },
+  {
+   "text": "Back when dinosaurs were alive, about seventy million years ago, a day was only about twenty three and a half hours long.",
+   "shot": [
+    "dino",
+    "23.5 HOURS"
+   ]
+  },
+  {
+   "text": "That means a year back then had about three hundred and seventy two days.",
+   "shot": [
+    "cal",
+    "372",
+    "DAYS",
+    "IN ONE YEAR"
+   ]
+  },
+  {
+   "text": "And as Earth slows down, the Moon drifts away from us by about three point eight centimeters every year.",
+   "shot": [
+    "moon",
+    "away",
+    "3.8 CM A YEAR"
+   ]
+  },
+  {
+   "text": "Will the Earth ever stop completely?",
+   "shot": [
+    "globe",
+    "stop",
+    "EVER?"
+   ]
+  },
+  {
+   "text": "No. The slowdown is so gradual that the Sun will reach the end of its life, about five billion years from now, long before Earth could ever come to a stop.",
+   "shot": [
+    "truth",
+    "NOT IN 5 BILLION YEARS"
+   ]
+  },
+  {
+   "text": "So let's recap.",
+   "shot": [
+    "stat",
+    "RECAP",
+    ""
+   ]
+  },
+  {
+   "text": "Right now, you're spinning at up to a thousand miles an hour, and you can't feel it because everything moves with you.",
+   "shot": [
+    "globe",
+    "spin",
+    "1,000 MPH"
+   ]
+  },
+  {
+   "text": "A sudden stop would throw everything sideways, with winds faster than sound and enormous tsunamis.",
+   "shot": [
+    "field",
+    "wind",
+    "SUDDEN STOP"
+   ]
+  },
+  {
+   "text": "A slow stop would pull the oceans to the poles, leave one giant continent around the middle, and turn every day into a whole year.",
+   "shot": [
+    "map",
+    "2",
+    "SLOW STOP"
+   ]
+  },
+  {
+   "text": "Storms would stop spinning, our magnetic shield might weaken, and many satellites would drift away.",
+   "shot": [
+    "storm",
+    "stop",
+    "STORMS, SHIELD, SATELLITES"
+   ]
+  },
+  {
+   "text": "Luckily, the Earth will keep turning for billions of years, just a little more slowly each century.",
+   "shot": [
+    "globe",
+    "spin",
+    "KEEP SPINNING"
+   ]
+  },
+  {
+   "text": "If you learned something new today, hit subscribe and turn on notifications.",
+   "shot": [
+    "sub"
+   ]
+  },
+  {
+   "text": "Subscribe to AlphaLogics for a new what-if every day, and tell me in the comments what we should explore next.",
+   "shot": [
+    "sub"
+   ]
+  }
+ ]
+}
