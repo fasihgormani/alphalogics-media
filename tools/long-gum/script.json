@@ -1,0 +1,685 @@
+{
+ "title": "What Happens If You Swallow Gum? Its Journey Through Your Body",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Mayo Clinic, Is it harmful to swallow gum? (gum base is not digested and passes through the digestive system)",
+  "Milov DE, Andres JM, Erhart NA, Bailey DJ. Chewing gum bezoars of the gastrointestinal tract. Pediatrics 1998;102(2):e22",
+  "Bauditz J, Norman K, Biering H, Lochs H, Pirlich M. Severe weight loss caused by chewing gum. BMJ 2008;336:96-97",
+  "Jensen TZ et al. A 5700 year-old human genome and oral microbiome from chewed birch pitch. Nature Communications 2019;10:5520",
+  "Dawes C, Macpherson LM. Effects of nine different chewing-gums and lozenges on salivary flow rate and pH. Caries Res 1992",
+  "American Dental Association, Chewing gum (sugar-free gum after meals and cavity prevention)",
+  "FDA, Paws Off Xylitol; It's Dangerous for Dogs",
+  "FDA 21 CFR 184.1835 (sorbitol: excess consumption may have a laxative effect)",
+  "Short V et al. Chewing gum for postoperative recovery of gastrointestinal function. Cochrane Database Syst Rev 2015",
+  "Deloose E, Tack J et al. The migrating motor complex: control mechanisms and its role in health and disease. Nat Rev Gastroenterol Hepatol 2012",
+  "Helander HF, Fandriks L. Surface area of the digestive tract, revisited. Scand J Gastroenterol 2014",
+  "NIDDK, Your Digestive System and How It Works; Symptoms and Causes of Gas (swallowed air, chewing gum)",
+  "Mayo Clinic, Digestion: How long does it take? (about two to five days from eating to elimination)",
+  "Smithsonian Magazine / Encyclopaedia Britannica, history of chewing gum (chicle, Maya, Thomas Adams 1870s)",
+  "Singapore Control of Manufacture Act / Regulation of Imports and Exports (chewing gum) 1992"
+ ],
+ "lines": [
+  {
+   "text": "Right now, somewhere in the world, someone is swallowing a piece of chewing gum by accident. Maybe you've done it yourself.",
+   "shot": [
+    "chew",
+    "chew",
+    "",
+    ""
+   ]
+  },
+  {
+   "text": "And for decades, kids have been warned that it will sit in their stomach for seven whole years.",
+   "shot": [
+    "cal",
+    "7",
+    "YEARS?"
+   ]
+  },
+  {
+   "text": "But what really happens to that little piece of gum once it disappears down your throat?",
+   "shot": [
+    "xr",
+    "gum0",
+    "WHERE DOES IT GO?"
+   ]
+  },
+  {
+   "text": "Today, we're following one swallowed piece of gum through your entire body, stop by stop,",
+   "shot": [
+    "gut",
+    "THE FULL JOURNEY"
+   ]
+  },
+  {
+   "text": "and by the end, you'll know whether the seven year myth is true, and the one situation where swallowed gum really can become a problem.",
+   "shot": [
+    "warn",
+    "WHEN IT'S DANGEROUS"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Let's start where every piece of gum starts: in your mouth.",
+   "shot": [
+    "chap",
+    "1",
+    "THE MOUTH",
+    "WHAT GUM IS"
+   ]
+  },
+  {
+   "text": "The moment you start chewing, your mouth switches into eating mode.",
+   "shot": [
+    "chew",
+    "chew",
+    "CHEW"
+   ]
+  },
+  {
+   "text": "Your salivary glands speed up, and in the first few minutes, chewing gum can make your mouth produce many times more saliva than when it's at rest.",
+   "shot": [
+    "xr",
+    "tongue",
+    "SALIVA UP"
+   ]
+  },
+  {
+   "text": "That's actually good news for your teeth, because extra saliva washes away food and neutralizes acids, which is why dentists say sugar-free gum after a meal can help prevent cavities.",
+   "shot": [
+    "truth",
+    "SUGAR-FREE GUM HELPS TEETH"
+   ]
+  },
+  {
+   "text": "Chewing also tells your brain that food is on the way, so your stomach can start making a little acid before anything has even arrived.",
+   "shot": [
+    "xr",
+    "stomach",
+    "ACID ON STANDBY"
+   ]
+  },
+  {
+   "text": "But here's the thing most people never think about: a piece of gum is really two things.",
+   "shot": [
+    "gumtwo",
+    "FLAVOR vs BASE"
+   ]
+  },
+  {
+   "text": "The sugar, sweeteners and flavors dissolve into your saliva, and you swallow them within the first few minutes, which is why the taste fades so fast.",
+   "shot": [
+    "stat",
+    "SWEET",
+    "DISSOLVES"
+   ]
+  },
+  {
+   "text": "What's left behind is the gum base, the stretchy, rubbery part that gives gum its chew.",
+   "shot": [
+    "gumtwo",
+    "GUM BASE"
+   ]
+  },
+  {
+   "text": "For a long time, that base came from chicle, a natural sap from the sapodilla tree in Central America, which the ancient Maya chewed centuries ago.",
+   "shot": [
+    "tree",
+    "CHICLE TREE SAP"
+   ]
+  },
+  {
+   "text": "Modern chewing gum took off in the eighteen seventies, when an American inventor named Thomas Adams began selling gum made from chicle in stores.",
+   "shot": [
+    "tree",
+    "1871: GUM GOES BIG"
+   ]
+  },
+  {
+   "text": "Today, most gum base is made from synthetic polymers, plastic like materials such as polyvinyl acetate and polyisobutylene,",
+   "shot": [
+    "gumtwo",
+    "SYNTHETIC POLYMERS"
+   ]
+  },
+  {
+   "text": "and they're chosen for one reason: they don't break down when you chew them for an hour.",
+   "shot": [
+    "stat",
+    "NO ENZYME",
+    "CAN BREAK IT DOWN"
+   ]
+  },
+  {
+   "text": "Keep that in mind, because it means your body has no enzyme that can digest them either.",
+   "shot": [
+    "truth",
+    "YOUR BODY CAN'T DIGEST IT"
+   ]
+  },
+  {
+   "text": "Now imagine you're laughing, or running, or talking, and suddenly, gulp. The gum is gone.",
+   "shot": [
+    "chew",
+    "shock",
+    "GULP!"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Chapter two, the throat.",
+   "shot": [
+    "chap",
+    "2",
+    "THE THROAT",
+    "DOWN THE PIPE"
+   ]
+  },
+  {
+   "text": "When you swallow, a little flap called the epiglottis folds down over your windpipe, so the gum goes the right way.",
+   "shot": [
+    "xr",
+    "gum1",
+    "SWALLOW"
+   ]
+  },
+  {
+   "text": "That's also why gum can be a choking hazard for very young children, who haven't learned to keep it in their mouth yet.",
+   "shot": [
+    "warn",
+    "CHOKING RISK"
+   ]
+  },
+  {
+   "text": "It drops into your esophagus, a muscular tube about ten inches long that connects your throat to your stomach.",
+   "shot": [
+    "xr",
+    "gum2",
+    "ESOPHAGUS"
+   ]
+  },
+  {
+   "text": "Your esophagus doesn't rely on gravity. Rings of muscle squeeze behind the gum in a wave called peristalsis,",
+   "shot": [
+    "squeeze",
+    "MUSCLE WAVES"
+   ]
+  },
+  {
+   "text": "pushing it down in just a few seconds. This works so well that you could swallow while standing on your head.",
+   "shot": [
+    "squeeze",
+    "A FEW SECONDS"
+   ]
+  },
+  {
+   "text": "At the bottom, a ring of muscle opens, the gum slips through, and the ring snaps shut behind it.",
+   "shot": [
+    "xr",
+    "gum3",
+    "INTO THE STOMACH"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Chapter three, the stomach, and this is where the myth says the gum gets stuck forever.",
+   "shot": [
+    "chap",
+    "3",
+    "THE STOMACH",
+    "ACID BATH"
+   ]
+  },
+  {
+   "text": "Your stomach is a stretchy, muscular bag filled with acid so strong it has a pH of around one point five to three point five. That's acidic enough to eat through some metals.",
+   "shot": [
+    "stom",
+    "ACID BATH"
+   ]
+  },
+  {
+   "text": "That acid, along with an enzyme called pepsin, breaks down proteins in your food, and your stomach walls churn everything into a thick soup.",
+   "shot": [
+    "stom",
+    "ACID UP"
+   ]
+  },
+  {
+   "text": "Your stomach protects itself from its own acid with a thick layer of mucus, and it keeps replacing the cells of its inner lining every few days.",
+   "shot": [
+    "xr",
+    "stomach",
+    "MUCUS SHIELD"
+   ]
+  },
+  {
+   "text": "A normal meal takes a few hours to leave your stomach completely.",
+   "shot": [
+    "clock",
+    "A FEW HOURS"
+   ]
+  },
+  {
+   "text": "But when the acid hits the gum base, almost nothing happens. The polymers that survived your teeth survive this too.",
+   "shot": [
+    "stom",
+    "STILL IN ONE PIECE"
+   ]
+  },
+  {
+   "text": "The rest of your meal slowly turns liquid and drains out through a small valve at the bottom called the pylorus.",
+   "shot": [
+    "xr",
+    "stomach",
+    "CHURN"
+   ]
+  },
+  {
+   "text": "Big solid things that can't be broken down, like a lump of gum, often get left behind for a while.",
+   "shot": [
+    "pylorus",
+    "TOO BIG?"
+   ]
+  },
+  {
+   "text": "So how does it ever leave? Between meals, every ninety minutes to two hours or so, your gut runs a cleanup cycle.",
+   "shot": [
+    "clock",
+    "EVERY 90-120 MIN"
+   ]
+  },
+  {
+   "text": "Scientists call it the migrating motor complex, and its strongest phase is nicknamed the housekeeper wave.",
+   "shot": [
+    "sweep",
+    "HOUSEKEEPER WAVE"
+   ]
+  },
+  {
+   "text": "A powerful squeeze sweeps from the stomach down through the intestines, pushing out anything left behind, including your gum.",
+   "shot": [
+    "sweep",
+    "SWEPT OUT"
+   ]
+  },
+  {
+   "text": "In fact, that rumbling stomach you hear when you're hungry is often this cleanup wave at work.",
+   "shot": [
+    "man",
+    "grin",
+    "THAT RUMBLE?"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Chapter four, the longest part of the trip.",
+   "shot": [
+    "chap",
+    "4",
+    "SMALL INTESTINE",
+    "20 FEET"
+   ]
+  },
+  {
+   "text": "The gum now enters your small intestine, a tightly coiled tube about twenty feet long, which is where most of your food gets absorbed.",
+   "shot": [
+    "gut",
+    "SMALL INTESTINE"
+   ]
+  },
+  {
+   "text": "Its walls are covered in millions of tiny, finger like folds called villi, which pull nutrients into your blood.",
+   "shot": [
+    "villi",
+    "MILLIONS OF VILLI"
+   ]
+  },
+  {
+   "text": "Counting all those folds, the inside surface of your gut covers an area about the size of half a badminton court.",
+   "shot": [
+    "stat",
+    "HALF",
+    "A BADMINTON COURT"
+   ]
+  },
+  {
+   "text": "But they can't do anything with gum base. There's nothing in it your body can use, so it just keeps moving.",
+   "shot": [
+    "villi",
+    "NOTHING TO ABSORB"
+   ]
+  },
+  {
+   "text": "It travels along with everything else, pushed by those same waves of muscle, a few hours in total.",
+   "shot": [
+    "gut",
+    "SLOW RIDE"
+   ]
+  },
+  {
+   "text": "And no, it doesn't stick to the walls. Your gut is coated in slippery mucus, and gum is far less sticky when it's wet and warm.",
+   "shot": [
+    "myth",
+    "GUM STICKS TO YOUR GUTS"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Chapter five, the large intestine.",
+   "shot": [
+    "chap",
+    "5",
+    "LARGE INTESTINE",
+    "THE EXIT"
+   ]
+  },
+  {
+   "text": "Next the gum reaches your colon, about five feet long, where water is pulled out of what's left to form stool.",
+   "shot": [
+    "colon",
+    "LARGE INTESTINE"
+   ]
+  },
+  {
+   "text": "This is the slowest part of the journey. What's left of your food can spend a day or more in here, as your body pulls back the water it needs.",
+   "shot": [
+    "clock",
+    "THE SLOWEST PART"
+   ]
+  },
+  {
+   "text": "Trillions of bacteria live here, and they feast on fiber your body couldn't digest. But even they can't make a meal of gum base.",
+   "shot": [
+    "germs",
+    "TRILLIONS OF BACTERIA"
+   ]
+  },
+  {
+   "text": "So the gum gets packed in with everything else, like a corn kernel or a seed, and it leaves your body the normal way.",
+   "shot": [
+    "colon",
+    "JUST PASSING THROUGH"
+   ]
+  },
+  {
+   "text": "Doctors even use this idea on purpose: to measure how fast someone's gut moves, they have them swallow tiny markers that can't be digested, then track them on x rays.",
+   "shot": [
+    "xr",
+    "gut",
+    "MARKERS ON X-RAY"
+   ]
+  },
+  {
+   "text": "For most people, the whole trip from mouth to toilet takes about two to five days.",
+   "shot": [
+    "cal",
+    "2-5",
+    "DAYS, NOT YEARS"
+   ]
+  },
+  {
+   "text": "So, the seven year myth? Completely false.",
+   "shot": [
+    "myth",
+    "STUCK FOR 7 YEARS"
+   ]
+  },
+  {
+   "text": "Doctors who have studied it say swallowed gum passes through, just like other things we eat but can't digest.",
+   "shot": [
+    "truth",
+    "IT LEAVES IN DAYS"
+   ]
+  },
+  {
+   "text": "Nobody knows exactly where the myth came from. It was probably just a clever way to stop kids from swallowing gum.",
+   "shot": [
+    "man",
+    "point",
+    "WHERE DID IT START?"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "But there is a catch, and this is the part almost nobody knows.",
+   "shot": [
+    "chap",
+    "6",
+    "THE DANGER",
+    "WHEN IT'S A PROBLEM"
+   ]
+  },
+  {
+   "text": "One piece is fine. But a lot of gum, swallowed again and again, can be a different story.",
+   "shot": [
+    "bezoar",
+    "ONE PIECE = FINE"
+   ]
+  },
+  {
+   "text": "In nineteen ninety eight, doctors in Florida described several children whose habit of swallowing gum caused real blockages.",
+   "shot": [
+    "stat",
+    "1998",
+    "DOCTORS REPORT"
+   ]
+  },
+  {
+   "text": "One four and a half year old boy had swallowed five to seven pieces of gum every single day.",
+   "shot": [
+    "bezoar",
+    "5-7 A DAY"
+   ]
+  },
+  {
+   "text": "Over time, the gum had clumped together into a hard mass called a bezoar, which blocked his gut and had to be removed by doctors.",
+   "shot": [
+    "bezoar",
+    "GUM BEZOAR"
+   ]
+  },
+  {
+   "text": "In another case, a little girl had a gum mass with four coins stuck inside it.",
+   "shot": [
+    "bezoar",
+    "COINS STUCK INSIDE"
+   ]
+  },
+  {
+   "text": "In each case, the problem wasn't one piece of gum. It was a habit, repeated day after day.",
+   "shot": [
+    "cal",
+    "EVERY",
+    "DAY"
+   ]
+  },
+  {
+   "text": "The danger is highest when someone swallows a lot of gum, especially along with other things that don't digest, and most of all in young children, whose guts are smaller.",
+   "shot": [
+    "warn",
+    "KIDS + LOTS OF GUM"
+   ]
+  },
+  {
+   "text": "So doctors' advice is simple: gum is for chewing, not swallowing, and little kids should only get gum once they understand that.",
+   "shot": [
+    "truth",
+    "GUM IS FOR CHEWING"
+   ]
+  },
+  {
+   "text": "And there's a surprise in sugar-free gum too: many brands are sweetened with sugar alcohols like sorbitol.",
+   "shot": [
+    "stat",
+    "SORBITOL",
+    "SUGAR-FREE SURPRISE"
+   ]
+  },
+  {
+   "text": "In large amounts, sorbitol pulls water into your gut and acts as a laxative.",
+   "shot": [
+    "man",
+    "shock",
+    "LAXATIVE EFFECT"
+   ]
+  },
+  {
+   "text": "In two thousand eight, doctors reported two people with severe diarrhea and major weight loss, who were getting about twenty grams of sorbitol a day, much of it from gum.",
+   "shot": [
+    "stat",
+    "20 G A DAY",
+    "OF SORBITOL"
+   ]
+  },
+  {
+   "text": "Once they cut it out, they got better.",
+   "shot": [
+    "truth",
+    "STOPPED THE GUM = BETTER"
+   ]
+  },
+  {
+   "text": "One more warning: another sweetener in many gums, xylitol, is fine for people, but even small amounts can be dangerous for dogs. Keep gum away from your pets.",
+   "shot": [
+    "dog",
+    "XYLITOL = DANGER FOR DOGS"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "Now, a few surprises to finish our journey.",
+   "shot": [
+    "chap",
+    "7",
+    "SURPRISES",
+    "GUM FACTS"
+   ]
+  },
+  {
+   "text": "People have chewed gum for thousands of years. In Denmark, scientists found a lump of chewed birch tar about five thousand seven hundred years old,",
+   "shot": [
+    "stat",
+    "5,700",
+    "YEARS OLD"
+   ]
+  },
+  {
+   "text": "and from the tooth marks and spit left in it, they recovered the full genome of the girl who chewed it.",
+   "shot": [
+    "dna",
+    "DNA FROM THE GUM"
+   ]
+  },
+  {
+   "text": "In Singapore, selling most chewing gum has been banned since nineteen ninety two, partly because of the cost of scraping used gum off streets and train doors.",
+   "shot": [
+    "stat",
+    "1992",
+    "SINGAPORE GUM BAN"
+   ]
+  },
+  {
+   "text": "And a piece of gum spat on the sidewalk can stay there for years, because the same polymers your body can't digest are hard for nature to break down too.",
+   "shot": [
+    "warn",
+    "LASTS FOR YEARS"
+   ]
+  },
+  {
+   "text": "Chewing gum all day can make you swallow extra air, which is one reason it can leave some people bloated and gassy.",
+   "shot": [
+    "bubbles",
+    "SWALLOWED AIR"
+   ]
+  },
+  {
+   "text": "And in hospitals, chewing gum after some stomach surgeries can help the gut wake up and start working again a little sooner, because chewing tricks your body into thinking food is coming.",
+   "shot": [
+    "truth",
+    "HELPS AFTER SURGERY"
+   ],
+   "gap": 0.75
+  },
+  {
+   "text": "So let's recap the whole trip.",
+   "shot": [
+    "chap",
+    "8",
+    "RECAP",
+    "THE WHOLE TRIP"
+   ]
+  },
+  {
+   "text": "In your mouth, the flavor and sugar dissolve in minutes, but the gum base stays whole.",
+   "shot": [
+    "chew",
+    "chew",
+    "FLAVOR GONE"
+   ]
+  },
+  {
+   "text": "It slides down your esophagus in seconds,",
+   "shot": [
+    "xr",
+    "gum2",
+    "SECONDS"
+   ]
+  },
+  {
+   "text": "survives your stomach acid, and waits for a housekeeper wave to sweep it out.",
+   "shot": [
+    "stom",
+    "ACID CAN'T TOUCH IT"
+   ]
+  },
+  {
+   "text": "It rides through twenty feet of small intestine, untouched,",
+   "shot": [
+    "gut",
+    "20 FEET OF GUT"
+   ]
+  },
+  {
+   "text": "sits in your colon for a day or so with everything else,",
+   "shot": [
+    "colon",
+    "A DAY OR SO"
+   ]
+  },
+  {
+   "text": "and leaves your body within a few days, not seven years.",
+   "shot": [
+    "cal",
+    "2-5",
+    "DAYS"
+   ]
+  },
+  {
+   "text": "One accidental piece is nothing to worry about. Swallowing lots of gum, every day, is a habit worth breaking.",
+   "shot": [
+    "warn",
+    "DON'T MAKE IT A HABIT"
+   ]
+  },
+  {
+   "text": "Your body is surprisingly good at getting rid of the things it can't use.",
+   "shot": [
+    "man",
+    "smile",
+    "YOUR BODY IS SMART"
+   ]
+  },
+  {
+   "text": "If you learned something new, subscribe to AlphaLogics for a new what if every day, and tell me in the comments: have you ever swallowed your gum?",
+   "shot": [
+    "sub",
+    ""
+   ]
+  }
+ ]
+}
