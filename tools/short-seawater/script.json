@@ -1,0 +1,67 @@
+{
+ "title": "What Happens If You Swallow Seawater?",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.24,
+ "music": "tension",
+ "sources": [
+  "NOAA Ocean Service, 'Can humans drink seawater?' (oceanservice.noaa.gov/facts/drinksw.html): kidneys can only make urine less salty than salt water, so you urinate more water than you drank and dehydrate; you get thirstier",
+  "USGS Water Science School, 'Why can't people drink seawater?': average ocean salinity about 35 parts per thousand (about 3.5% salt)",
+  "Live Science, 'Why can't we drink saltwater?': salt enters the blood, water moves out of cells by osmosis to dilute it and cells shrink",
+  "Human blood plasma is about 0.9% salt (normal saline 0.9% NaCl is isotonic with blood), so seawater is nearly four times saltier",
+  "AMNH OLogy, 'Why can't we drink seawater?': a mouthful while swimming is not harmful; drinking it when stranded speeds up dehydration"
+ ],
+ "lines": [
+  {
+   "text": "What happens if you swallow seawater?",
+   "caps": "What *happens | if you *swallow | *seawater?"
+  },
+  {
+   "text": "Well, one accidental gulp at the beach is totally fine.",
+   "caps": "One *accidental | *gulp | is totally *fine"
+  },
+  {
+   "text": "But drink a whole glass of it, and things get weird.",
+   "caps": "But drink a | whole *glass | things get *weird"
+  },
+  {
+   "text": "Seawater is about three and a half percent salt,",
+   "caps": "Seawater is | about *3.5% | *salt"
+  },
+  {
+   "text": "which makes it nearly four times saltier than your blood.",
+   "caps": "*Four times | *saltier | than your *blood"
+  },
+  {
+   "text": "So that salt soaks into your bloodstream,",
+   "caps": "That salt | soaks *into | your *bloodstream"
+  },
+  {
+   "text": "and water rushes out of your cells to dilute it, so the cells shrink.",
+   "caps": "*Water rushes | *out | of your *cells | the cells *shrink"
+  },
+  {
+   "text": "Then your kidneys try to flush all that salt out,",
+   "caps": "Your *kidneys | try to *flush | that salt *out"
+  },
+  {
+   "text": "but they can only make urine that's less salty than seawater,",
+   "caps": "But they can *only | make urine | *less salty"
+  },
+  {
+   "text": "so you end up peeing out more water than you drank.",
+   "caps": "You pee out | *more water | than you *drank"
+  },
+  {
+   "text": "Which means the more seawater you drink, the thirstier you get.",
+   "caps": "The *more | you *drink | the *thirstier | you *get"
+  },
+  {
+   "text": "So if you're ever stranded at sea, never drink the ocean.",
+   "caps": "If you're *stranded | at *sea | *never drink | the *ocean",
+   "gap": 0.2
+  }
+ ]
+}
