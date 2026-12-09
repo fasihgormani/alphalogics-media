@@ -1,0 +1,3 @@
+# Long 7: What 3 Hours of Scrolling Does to Your Brain and Body (Dec 9 2026)
+Drop shots.js over a copy of tools/long-inside-out (src/shots.js). New templates: phone (hands scrolling a feed, day/night), feed (infinite scroll), slot (slot machine, spin/win), bird (Skinner pigeon: every/random/stop), dopa (brain + dopamine firing monitor: predict/spike/dip/want), eye (blink/screen/dry/focus/20-20-20), neck (head tilt kg gauge 0/15/30/60), legs (seated x-ray leg artery, sit/drop), mela (melatonin release / blocked by screen). bars now scale to the numbers. Q.vessel(t, 0) = blood without caffeine molecules.
+Render: 4 parallel `capture.mjs video segN.mp4 a b` (~13 min), concat + data/mix.wav at crf 23 → 76 MB.

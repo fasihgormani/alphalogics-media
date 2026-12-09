@@ -1,0 +1,733 @@
+{
+ "title": "What 3 Hours of Scrolling Does to Your Brain and Body",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward. Science 1997;275:1593-1599 (dopamine reward prediction error)",
+  "Ferster CB, Skinner BF. Schedules of Reinforcement (1957): variable-ratio schedules produce high, persistent responding",
+  "Harvard SITN, Dopamine, Smartphones & You: A battle for your time (2018)",
+  "Aza Raskin, inventor of infinite scroll (2006); BBC News interview 2018 / Center for Humane Technology",
+  "Andrews S, Ellis DA, Shaw H, Piwek L. Beyond self-report: tools to compare estimated and real-world smartphone use. PLOS ONE 2015 (about 85 checks and 5 hours a day, about twice what people estimated; over half of uses under 30 s)",
+  "Gloria Mark, Attention Span (2023); UC Newsroom 2024: average attention on one screen 2.5 min (2004) vs 47 s (2020)",
+  "University of Utah Health (2026) and American Academy of Ophthalmology: about 15 blinks a minute, roughly half as often on screens; incomplete blinks; 20-20-20 rule; no permanent damage",
+  "Hansraj KK. Assessment of stresses in the cervical spine caused by posture and position of the head. Surg Technol Int 2014;25:277-9",
+  "Thosar SS et al. Effect of prolonged sitting and breaks in sitting time on endothelial function. Med Sci Sports Exerc 2015;47(4):843-9 (Indiana University)",
+  "Chang AM, Aeschbach D, Duffy JF, Czeisler CA. Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS 2015;112(4):1232-7",
+  "Berridge KC, Robinson TE. What is the role of dopamine in reward? Brain Res Rev 1998 (wanting vs liking; dopamine-depleted rats still show liking reactions to sugar)",
+  "Oxford University Press, Oxford Word of the Year 2024: brain rot",
+  "Hunt MG, Marx R, Lipson C, Young J. No more FOMO: limiting social media decreases loneliness and depression. J Soc Clin Psychol 2018;37(10):751-768"
+ ],
+ "lines": [
+  {
+   "text": "It's ten thirty at night. You pick up your phone to check one thing, just for a minute.",
+   "shot": [
+    "phone",
+    "feed",
+    "JUST ONE MINUTE"
+   ]
+  },
+  {
+   "text": "You watch a video, then another one, and then another,",
+   "shot": [
+    "clock",
+    "ONE MORE VIDEO"
+   ]
+  },
+  {
+   "text": "and when you finally look up, it's one thirty in the morning. Three whole hours, gone.",
+   "shot": [
+    "phone",
+    "night",
+    "1:30 AM"
+   ]
+  },
+  {
+   "text": "If that has ever happened to you, you are definitely not alone.",
+   "shot": [
+    "man",
+    "shock",
+    "WHERE DID IT GO?"
+   ]
+  },
+  {
+   "text": "Three hours on your phone feels like nothing while it's happening, but your brain and your body are keeping score the whole time.",
+   "shot": [
+    "phone",
+    "feed",
+    "YOUR BODY KEEPS SCORE"
+   ]
+  },
+  {
+   "text": "So what is actually going on inside your brain and your body during three straight hours of scrolling?",
+   "shot": [
+    "xr",
+    "brain",
+    "WHAT'S HAPPENING?"
+   ]
+  },
+  {
+   "text": "Today, we're going through it step by step, from the very first swipe to the moment you finally try to fall asleep,",
+   "shot": [
+    "clock",
+    "HOUR BY HOUR"
+   ]
+  },
+  {
+   "text": "and by the end, you'll see why one of the most popular things people say about dopamine is actually wrong.",
+   "shot": [
+    "myth",
+    "DOPAMINE = PLEASURE"
+   ]
+  },
+  {
+   "text": "Chapter one, the first swipe.",
+   "shot": [
+    "chap",
+    "1",
+    "THE FIRST SWIPE",
+    "MINUTE ONE"
+   ]
+  },
+  {
+   "text": "The moment your thumb flicks the screen, your brain quietly starts making a prediction.",
+   "shot": [
+    "phone",
+    "feed",
+    "SWIPE"
+   ]
+  },
+  {
+   "text": "Deep inside your brain, groups of nerve cells that release a chemical messenger called dopamine are constantly guessing what's about to happen next.",
+   "shot": [
+    "dopa",
+    "predict",
+    "PREDICTION"
+   ]
+  },
+  {
+   "text": "When something turns out better than expected, like a video that makes you laugh out loud, those cells fire a quick burst.",
+   "shot": [
+    "dopa",
+    "spike",
+    "BETTER THAN EXPECTED"
+   ]
+  },
+  {
+   "text": "And when something turns out worse than expected, their activity briefly dips.",
+   "shot": [
+    "dopa",
+    "dip",
+    "WORSE THAN EXPECTED"
+   ]
+  },
+  {
+   "text": "Scientists call this a reward prediction error, and it's one of the main ways your brain learns which actions are worth repeating.",
+   "shot": [
+    "truth",
+    "PREDICTION ERROR"
+   ]
+  },
+  {
+   "text": "It evolved to help our ancestors remember where the ripe fruit was, and which paths were worth walking again.",
+   "shot": [
+    "xr",
+    "brain",
+    "LEARNING LOOP"
+   ]
+  },
+  {
+   "text": "Now think about a feed. Funny, boring, boring, amazing, boring, interesting.",
+   "shot": [
+    "phone",
+    "feed",
+    "FUNNY. BORING. WOW."
+   ]
+  },
+  {
+   "text": "You never know what the next swipe is going to bring, and that uncertainty is the whole secret.",
+   "shot": [
+    "stat",
+    "?",
+    "WHAT'S NEXT?"
+   ]
+  },
+  {
+   "text": "Chapter two, the slot machine in your pocket.",
+   "shot": [
+    "chap",
+    "2",
+    "THE SLOT MACHINE",
+    "MINUTE TEN"
+   ]
+  },
+  {
+   "text": "Back in the nineteen fifties, the psychologist B. F. Skinner studied how animals respond to different patterns of reward.",
+   "shot": [
+    "bird",
+    "every",
+    "B. F. SKINNER, 1950s"
+   ]
+  },
+  {
+   "text": "When a pigeon got food every time it pecked a button, it pecked steadily, and it gave up fairly quickly once the food stopped.",
+   "shot": [
+    "bird",
+    "every",
+    "FOOD EVERY TIME"
+   ]
+  },
+  {
+   "text": "But when the food came at random, sometimes after two pecks and sometimes after twenty, the birds pecked faster,",
+   "shot": [
+    "bird",
+    "random",
+    "FOOD AT RANDOM"
+   ]
+  },
+  {
+   "text": "and they kept going far longer, even after the food stopped coming completely.",
+   "shot": [
+    "bird",
+    "stop",
+    "STILL PECKING"
+   ]
+  },
+  {
+   "text": "Scientists call this a variable reward schedule, and it's the same pattern that makes slot machines so hard to walk away from.",
+   "shot": [
+    "slot",
+    "win",
+    "VARIABLE REWARDS"
+   ]
+  },
+  {
+   "text": "Every swipe on your feed works a little bit like a pull on the lever. Most spins are nothing special, but every so often, you hit the jackpot.",
+   "shot": [
+    "phone",
+    "feed",
+    "EVERY SWIPE = A SPIN"
+   ]
+  },
+  {
+   "text": "And then there's a second trick: the feed never ends.",
+   "shot": [
+    "feed",
+    "NO BOTTOM"
+   ]
+  },
+  {
+   "text": "Infinite scroll was invented in two thousand six by a designer named Aza Raskin, who has since spoken out about how much time it takes from people.",
+   "shot": [
+    "feed",
+    "INFINITE SCROLL"
+   ]
+  },
+  {
+   "text": "Autoplay works the same way: the next video starts before you've even decided whether you want to watch it.",
+   "shot": [
+    "phone",
+    "feed",
+    "AUTOPLAY"
+   ]
+  },
+  {
+   "text": "A book has chapters, and a TV episode has an ending, but a feed gives your brain no natural place to stop.",
+   "shot": [
+    "warn",
+    "NO STOPPING CUES"
+   ]
+  },
+  {
+   "text": "So the decision to quit has to come from you, again and again, on every single swipe.",
+   "shot": [
+    "man",
+    "point",
+    "YOUR DECISION"
+   ]
+  },
+  {
+   "text": "Chapter three, the vanishing time.",
+   "shot": [
+    "chap",
+    "3",
+    "TIME VANISHES",
+    "MINUTE THIRTY"
+   ]
+  },
+  {
+   "text": "About half an hour in, if someone asked how long you'd been on your phone, you would probably guess wrong.",
+   "shot": [
+    "clock",
+    "HOW LONG?"
+   ]
+  },
+  {
+   "text": "Part of the reason is that when you're absorbed in something, your brain stops keeping careful track of time, and with no clock in sight and no end to the feed, nothing reminds you.",
+   "shot": [
+    "clock",
+    "TIME BLINDNESS"
+   ]
+  },
+  {
+   "text": "In one study, researchers tracked the real phone use of young adults and found they picked up their phones about eighty five times a day,",
+   "shot": [
+    "stat",
+    "85",
+    "CHECKS A DAY"
+   ]
+  },
+  {
+   "text": "and used them for about five hours in total, roughly twice as much as they thought.",
+   "shot": [
+    "bars",
+    "GUESS",
+    "2.5 H",
+    "REAL",
+    "5 H"
+   ]
+  },
+  {
+   "text": "More than half of those sessions lasted less than thirty seconds, tiny moments that add up without you ever noticing.",
+   "shot": [
+    "stat",
+    "30 SEC",
+    "MOST SESSIONS"
+   ]
+  },
+  {
+   "text": "Fast, short videos also get your attention used to jumping from one thing to the next.",
+   "shot": [
+    "xr",
+    "head",
+    "ATTENTION JUMPS"
+   ]
+  },
+  {
+   "text": "The researcher Gloria Mark found that in two thousand four, people focused on one screen for about two and a half minutes before switching.",
+   "shot": [
+    "bars",
+    "2004",
+    "2.5 MIN",
+    "2020",
+    "47 SEC"
+   ]
+  },
+  {
+   "text": "By twenty twenty, that average had dropped to just forty seven seconds.",
+   "shot": [
+    "stat",
+    "47 SEC",
+    "BY 2020"
+   ]
+  },
+  {
+   "text": "That doesn't prove phones alone caused the drop, but it shows how used to constant switching our brains have become.",
+   "shot": [
+    "warn",
+    "NOT PROOF"
+   ]
+  },
+  {
+   "text": "Chapter four. One hour in, and your eyes are starting to complain.",
+   "shot": [
+    "chap",
+    "4",
+    "YOUR EYES",
+    "HOUR ONE"
+   ]
+  },
+  {
+   "text": "Normally, you blink about fifteen times a minute, and every blink spreads a fresh, thin layer of tears across the front of your eyes.",
+   "shot": [
+    "eye",
+    "normal",
+    "15 BLINKS A MINUTE"
+   ]
+  },
+  {
+   "text": "But when you stare at a screen, studies find that you blink about half as often.",
+   "shot": [
+    "eye",
+    "screen",
+    "HALF AS MANY"
+   ]
+  },
+  {
+   "text": "Many of those blinks are only half closed, too, so the tear layer starts to evaporate.",
+   "shot": [
+    "eye",
+    "dry",
+    "TEARS DRY OUT"
+   ]
+  },
+  {
+   "text": "Your eyes feel dry, gritty and tired, and your vision might even get a little blurry. Doctors call this digital eye strain.",
+   "shot": [
+    "eye",
+    "dry",
+    "DIGITAL EYE STRAIN"
+   ]
+  },
+  {
+   "text": "At the same time, tiny muscles inside each eye have been squeezing for an hour to keep a screen just inches away in sharp focus.",
+   "shot": [
+    "eye",
+    "focus",
+    "FOCUS MUSCLES"
+   ]
+  },
+  {
+   "text": "The good news? According to the American Academy of Ophthalmology, screens don't cause permanent damage to your eyes. The strain fades with rest.",
+   "shot": [
+    "truth",
+    "NO PERMANENT DAMAGE"
+   ]
+  },
+  {
+   "text": "Their fix is the twenty twenty twenty rule: every twenty minutes, look at something twenty feet away, for twenty seconds.",
+   "shot": [
+    "eye",
+    "rule",
+    "20-20-20"
+   ]
+  },
+  {
+   "text": "Chapter five, the weight on your neck.",
+   "shot": [
+    "chap",
+    "5",
+    "YOUR NECK",
+    "HOUR ONE AND A HALF"
+   ]
+  },
+  {
+   "text": "An adult head weighs about five kilograms, roughly the same as a bowling ball, and your neck is built to balance it upright.",
+   "shot": [
+    "neck",
+    "0",
+    "5 KG"
+   ]
+  },
+  {
+   "text": "But tilt your head down to look at your phone, and the force on your neck climbs fast. At fifteen degrees, it's like twelve kilos.",
+   "shot": [
+    "neck",
+    "15",
+    "12 KG"
+   ]
+  },
+  {
+   "text": "At thirty degrees, it's like eighteen kilos.",
+   "shot": [
+    "neck",
+    "30",
+    "18 KG"
+   ]
+  },
+  {
+   "text": "And at sixty degrees, the classic phone slump, a spine surgeon calculated it's like hanging about twenty seven kilos from your neck.",
+   "shot": [
+    "neck",
+    "60",
+    "27 KG"
+   ]
+  },
+  {
+   "text": "That's about the weight of an eight year old child.",
+   "shot": [
+    "stat",
+    "27 KG",
+    "AN 8-YEAR-OLD"
+   ]
+  },
+  {
+   "text": "Hold that position for hours, and the muscles in your neck and upper back get tight and sore. Some doctors call it text neck.",
+   "shot": [
+    "man",
+    "tired",
+    "TEXT NECK"
+   ]
+  },
+  {
+   "text": "The easy fix? Bring the phone up to your eyes, instead of bringing your eyes down to the phone.",
+   "shot": [
+    "truth",
+    "LIFT THE PHONE"
+   ]
+  },
+  {
+   "text": "Chapter six. Two hours in, and something is happening in your legs.",
+   "shot": [
+    "chap",
+    "6",
+    "YOUR LEGS",
+    "HOUR TWO"
+   ]
+  },
+  {
+   "text": "You've barely moved. And when you sit still for a long time, blood flows more slowly through the big arteries in your legs.",
+   "shot": [
+    "legs",
+    "sit",
+    "SITTING STILL"
+   ]
+  },
+  {
+   "text": "In a study at Indiana University, healthy young men sat still for three hours,",
+   "shot": [
+    "blood",
+    "SLOWER FLOW"
+   ]
+  },
+  {
+   "text": "and the ability of a major leg artery to widen dropped by as much as fifty percent after just one hour.",
+   "shot": [
+    "legs",
+    "drop",
+    "UP TO 50% WORSE"
+   ]
+  },
+  {
+   "text": "But when they got up and walked for just five minutes, three times during those three hours, their arteries kept working normally.",
+   "shot": [
+    "run",
+    "5-MINUTE WALKS"
+   ]
+  },
+  {
+   "text": "Scientists think steady blood flow rubs gently along the artery walls, and that gentle rubbing helps keep them flexible. Sit still, and it fades.",
+   "shot": [
+    "blood",
+    "GENTLE FLOW"
+   ]
+  },
+  {
+   "text": "So if you are going to scroll, stand up and move around once in a while. Your blood vessels will thank you.",
+   "shot": [
+    "truth",
+    "MOVE EVERY HOUR"
+   ]
+  },
+  {
+   "text": "Chapter seven, the final hour, and the one that follows you into tomorrow.",
+   "shot": [
+    "chap",
+    "7",
+    "YOUR SLEEP",
+    "HOUR THREE"
+   ]
+  },
+  {
+   "text": "Your body clock runs on light. Bright light in the morning tells it the day has started, and darkness in the evening tells it the day is ending.",
+   "shot": [
+    "clock",
+    "BODY CLOCK"
+   ]
+  },
+  {
+   "text": "As the evening gets darker, your brain releases a hormone called melatonin, which tells your body it's time to sleep.",
+   "shot": [
+    "mela",
+    "night",
+    "MELATONIN"
+   ]
+  },
+  {
+   "text": "But bright light, especially the blue rich light from screens held close to your face, can hold that signal back.",
+   "shot": [
+    "mela",
+    "block",
+    "BRIGHT SCREEN"
+   ]
+  },
+  {
+   "text": "In a study at Brigham and Women's Hospital, people read on a light emitting tablet for four hours before bed, five nights in a row.",
+   "shot": [
+    "bed",
+    "4 HOURS ON A TABLET"
+   ]
+  },
+  {
+   "text": "Compared to reading a printed book, their melatonin was suppressed and delayed, and they took longer to fall asleep.",
+   "shot": [
+    "mela",
+    "block",
+    "LESS MELATONIN"
+   ]
+  },
+  {
+   "text": "They also got less REM sleep, the stage where most vivid dreaming happens,",
+   "shot": [
+    "bed",
+    "LESS REM SLEEP"
+   ]
+  },
+  {
+   "text": "and the next morning, they felt sleepier and took longer to wake up properly.",
+   "shot": [
+    "man",
+    "tired",
+    "GROGGY MORNING"
+   ]
+  },
+  {
+   "text": "And it's not just the light. An exciting or stressful feed keeps your brain switched on, right when it should be winding down.",
+   "shot": [
+    "dopa",
+    "spike",
+    "STILL WIRED"
+   ]
+  },
+  {
+   "text": "Now, remember that dopamine myth?",
+   "shot": [
+    "chap",
+    "8",
+    "THE MYTH",
+    "DOPAMINE"
+   ]
+  },
+  {
+   "text": "You've probably heard that dopamine is the brain's pleasure chemical, and that scrolling gives you a dopamine hit of pure happiness.",
+   "shot": [
+    "myth",
+    "DOPAMINE = PLEASURE"
+   ]
+  },
+  {
+   "text": "But neuroscientists, like Kent Berridge at the University of Michigan, have found that dopamine is much more about wanting than liking.",
+   "shot": [
+    "truth",
+    "DOPAMINE = WANTING"
+   ]
+  },
+  {
+   "text": "In experiments, rats whose dopamine was blocked still made happy little licking faces when they tasted sugar. They just stopped making the effort to go and get it.",
+   "shot": [
+    "dopa",
+    "want",
+    "RATS STILL LIKED SUGAR"
+   ]
+  },
+  {
+   "text": "It drives the urge to go and get the next thing, not the enjoyment of the thing itself.",
+   "shot": [
+    "dopa",
+    "want",
+    "WANTING, NOT LIKING"
+   ]
+  },
+  {
+   "text": "That's why you can keep scrolling for hours, even when you aren't really enjoying it anymore.",
+   "shot": [
+    "man",
+    "tired",
+    "NOT EVEN FUN"
+   ]
+  },
+  {
+   "text": "In fact, in two thousand twenty four, Oxford picked brain rot as its word of the year, because so many people felt that way about endless scrolling.",
+   "shot": [
+    "stat",
+    "BRAIN ROT",
+    "WORD OF THE YEAR"
+   ]
+  },
+  {
+   "text": "To be clear, scrolling does not literally rot your brain. But it can quietly take your time, your sleep and your focus.",
+   "shot": [
+    "warn",
+    "NOT LITERAL"
+   ]
+  },
+  {
+   "text": "And here's the hopeful part. In a study at the University of Pennsylvania, students cut social media to about thirty minutes a day for three weeks.",
+   "shot": [
+    "truth",
+    "30 MINUTES A DAY"
+   ]
+  },
+  {
+   "text": "Compared to students who used it as normal, they felt significantly less lonely and less depressed.",
+   "shot": [
+    "stat",
+    "3 WEEKS",
+    "LESS LONELY"
+   ]
+  },
+  {
+   "text": "So give your brain the stopping point that the feed never will. A timer, a phone charging in another room, or one simple rule, like no scrolling in bed.",
+   "shot": [
+    "truth",
+    "SET A STOP"
+   ]
+  },
+  {
+   "text": "So, here's three hours of scrolling, in thirty seconds.",
+   "shot": [
+    "chap",
+    "9",
+    "RECAP",
+    "3 HOURS"
+   ]
+  },
+  {
+   "text": "In the first minute, your dopamine system starts betting on the next swipe.",
+   "shot": [
+    "phone",
+    "feed",
+    "MINUTE ONE"
+   ]
+  },
+  {
+   "text": "Random rewards and a feed with no bottom make it really hard to stop.",
+   "shot": [
+    "slot",
+    "spin",
+    "MINUTE TEN"
+   ]
+  },
+  {
+   "text": "After an hour, you're blinking half as much and your eyes are drying out,",
+   "shot": [
+    "eye",
+    "dry",
+    "HOUR ONE"
+   ]
+  },
+  {
+   "text": "your neck is carrying the weight of a small child,",
+   "shot": [
+    "neck",
+    "60",
+    "HOUR ONE AND A HALF"
+   ]
+  },
+  {
+   "text": "the arteries in your legs aren't working as well,",
+   "shot": [
+    "legs",
+    "sit",
+    "HOUR TWO"
+   ]
+  },
+  {
+   "text": "and by hour three, your sleep signal is being pushed back.",
+   "shot": [
+    "mela",
+    "block",
+    "HOUR THREE"
+   ]
+  },
+  {
+   "text": "If you want a new what if every single day, subscribe to AlphaLogics. And maybe, put your phone down after this one.",
+   "shot": [
+    "sub"
+   ]
+  }
+ ]
+}

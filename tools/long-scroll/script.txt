@@ -1,0 +1,90 @@
+phone|feed|JUST ONE MINUTE >> It's ten thirty at night. You pick up your phone to check one thing, just for a minute.
+clock|ONE MORE VIDEO >> You watch a video, then another one, and then another,
+phone|night|1:30 AM >> and when you finally look up, it's one thirty in the morning. Three whole hours, gone.
+man|shock|WHERE DID IT GO? >> If that has ever happened to you, you are definitely not alone.
+phone|feed|YOUR BODY KEEPS SCORE >> Three hours on your phone feels like nothing while it's happening, but your brain and your body are keeping score the whole time.
+xr|brain|WHAT'S HAPPENING? >> So what is actually going on inside your brain and your body during three straight hours of scrolling?
+clock|HOUR BY HOUR >> Today, we're going through it step by step, from the very first swipe to the moment you finally try to fall asleep,
+myth|DOPAMINE = PLEASURE >> and by the end, you'll see why one of the most popular things people say about dopamine is actually wrong.
+chap|1|THE FIRST SWIPE|MINUTE ONE >> Chapter one, the first swipe.
+phone|feed|SWIPE >> The moment your thumb flicks the screen, your brain quietly starts making a prediction.
+dopa|predict|PREDICTION >> Deep inside your brain, groups of nerve cells that release a chemical messenger called dopamine are constantly guessing what's about to happen next.
+dopa|spike|BETTER THAN EXPECTED >> When something turns out better than expected, like a video that makes you laugh out loud, those cells fire a quick burst.
+dopa|dip|WORSE THAN EXPECTED >> And when something turns out worse than expected, their activity briefly dips.
+truth|PREDICTION ERROR >> Scientists call this a reward prediction error, and it's one of the main ways your brain learns which actions are worth repeating.
+xr|brain|LEARNING LOOP >> It evolved to help our ancestors remember where the ripe fruit was, and which paths were worth walking again.
+phone|feed|FUNNY. BORING. WOW. >> Now think about a feed. Funny, boring, boring, amazing, boring, interesting.
+stat|?|WHAT'S NEXT? >> You never know what the next swipe is going to bring, and that uncertainty is the whole secret.
+chap|2|THE SLOT MACHINE|MINUTE TEN >> Chapter two, the slot machine in your pocket.
+slot|spin|RANDOM REWARDS >> Back in the nineteen fifties, the psychologist B. F. Skinner studied how animals respond to different patterns of reward.
+slot|steady|EVERY TIME >> When a pigeon got food every time it pecked a button, it pecked steadily, and it gave up fairly quickly once the food stopped.
+slot|spin|AT RANDOM >> But when the food came at random, sometimes after two pecks and sometimes after twenty, the birds pecked faster,
+slot|win|KEEPS GOING >> and they kept going far longer, even after the food stopped coming completely.
+truth|VARIABLE REWARDS >> Scientists call this a variable reward schedule, and it's the same pattern that makes slot machines so hard to walk away from.
+phone|feed|EVERY SWIPE = A SPIN >> Every swipe on your feed works a little bit like a pull on the lever. Most spins are nothing special, but every so often, you hit the jackpot.
+feed|NO BOTTOM >> And then there's a second trick: the feed never ends.
+feed|INFINITE SCROLL >> Infinite scroll was invented in two thousand six by a designer named Aza Raskin, who has since spoken out about how much time it takes from people.
+phone|feed|AUTOPLAY >> Autoplay works the same way: the next video starts before you've even decided whether you want to watch it.
+warn|NO STOPPING CUES >> A book has chapters, and a TV episode has an ending, but a feed gives your brain no natural place to stop.
+man|point|YOUR DECISION >> So the decision to quit has to come from you, again and again, on every single swipe.
+chap|3|TIME VANISHES|MINUTE THIRTY >> Chapter three, the vanishing time.
+clock|HOW LONG? >> About half an hour in, if someone asked how long you'd been on your phone, you would probably guess wrong.
+clock|TIME BLINDNESS >> Part of the reason is that when you're absorbed in something, your brain stops keeping careful track of time, and with no clock in sight and no end to the feed, nothing reminds you.
+stat|85|CHECKS A DAY >> In one study, researchers tracked the real phone use of young adults and found they picked up their phones about eighty five times a day,
+bars|GUESS|2.5 H|REAL|5 H >> and used them for about five hours in total, roughly twice as much as they thought.
+stat|30 SEC|MOST SESSIONS >> More than half of those sessions lasted less than thirty seconds, tiny moments that add up without you ever noticing.
+xr|head|ATTENTION JUMPS >> Fast, short videos also get your attention used to jumping from one thing to the next.
+bars|2004|2.5 MIN|2020|47 SEC >> The researcher Gloria Mark found that in two thousand four, people focused on one screen for about two and a half minutes before switching.
+stat|47 SEC|BY 2020 >> By twenty twenty, that average had dropped to just forty seven seconds.
+warn|NOT PROOF >> That doesn't prove phones alone caused the drop, but it shows how used to constant switching our brains have become.
+chap|4|YOUR EYES|HOUR ONE >> Chapter four. One hour in, and your eyes are starting to complain.
+eye|normal|15 BLINKS A MINUTE >> Normally, you blink about fifteen times a minute, and every blink spreads a fresh, thin layer of tears across the front of your eyes.
+eye|screen|HALF AS MANY >> But when you stare at a screen, studies find that you blink about half as often.
+eye|dry|TEARS DRY OUT >> Many of those blinks are only half closed, too, so the tear layer starts to evaporate.
+eye|dry|DIGITAL EYE STRAIN >> Your eyes feel dry, gritty and tired, and your vision might even get a little blurry. Doctors call this digital eye strain.
+eye|focus|FOCUS MUSCLES >> At the same time, tiny muscles inside each eye have been squeezing for an hour to keep a screen just inches away in sharp focus.
+truth|NO PERMANENT DAMAGE >> The good news? According to the American Academy of Ophthalmology, screens don't cause permanent damage to your eyes. The strain fades with rest.
+eye|rule|20-20-20 >> Their fix is the twenty twenty twenty rule: every twenty minutes, look at something twenty feet away, for twenty seconds.
+chap|5|YOUR NECK|HOUR ONE AND A HALF >> Chapter five, the weight on your neck.
+neck|0|5 KG >> An adult head weighs about five kilograms, roughly the same as a bowling ball, and your neck is built to balance it upright.
+neck|15|12 KG >> But tilt your head down to look at your phone, and the force on your neck climbs fast. At fifteen degrees, it's like twelve kilos.
+neck|30|18 KG >> At thirty degrees, it's like eighteen kilos.
+neck|60|27 KG >> And at sixty degrees, the classic phone slump, a spine surgeon calculated it's like hanging about twenty seven kilos from your neck.
+stat|27 KG|AN 8-YEAR-OLD >> That's about the weight of an eight year old child.
+man|tired|TEXT NECK >> Hold that position for hours, and the muscles in your neck and upper back get tight and sore. Some doctors call it text neck.
+truth|LIFT THE PHONE >> The easy fix? Bring the phone up to your eyes, instead of bringing your eyes down to the phone.
+chap|6|YOUR LEGS|HOUR TWO >> Chapter six. Two hours in, and something is happening in your legs.
+legs|sit|SITTING STILL >> You've barely moved. And when you sit still for a long time, blood flows more slowly through the big arteries in your legs.
+blood|SLOWER FLOW >> In a study at Indiana University, healthy young men sat still for three hours,
+legs|drop|UP TO 50% WORSE >> and the ability of a major leg artery to widen dropped by as much as fifty percent after just one hour.
+run|5-MINUTE WALKS >> But when they got up and walked for just five minutes, three times during those three hours, their arteries kept working normally.
+blood|GENTLE FLOW >> Scientists think steady blood flow rubs gently along the artery walls, and that gentle rubbing helps keep them flexible. Sit still, and it fades.
+truth|MOVE EVERY HOUR >> So if you are going to scroll, stand up and move around once in a while. Your blood vessels will thank you.
+chap|7|YOUR SLEEP|HOUR THREE >> Chapter seven, the final hour, and the one that follows you into tomorrow.
+clock|BODY CLOCK >> Your body clock runs on light. Bright light in the morning tells it the day has started, and darkness in the evening tells it the day is ending.
+mela|night|MELATONIN >> As the evening gets darker, your brain releases a hormone called melatonin, which tells your body it's time to sleep.
+mela|block|BRIGHT SCREEN >> But bright light, especially the blue rich light from screens held close to your face, can hold that signal back.
+bed|4 HOURS ON A TABLET >> In a study at Brigham and Women's Hospital, people read on a light emitting tablet for four hours before bed, five nights in a row.
+mela|block|LESS MELATONIN >> Compared to reading a printed book, their melatonin was suppressed and delayed, and they took longer to fall asleep.
+bed|LESS REM SLEEP >> They also got less REM sleep, the stage where most vivid dreaming happens,
+man|tired|GROGGY MORNING >> and the next morning, they felt sleepier and took longer to wake up properly.
+dopa|spike|STILL WIRED >> And it's not just the light. An exciting or stressful feed keeps your brain switched on, right when it should be winding down.
+chap|8|THE MYTH|DOPAMINE >> Now, remember that dopamine myth?
+myth|DOPAMINE = PLEASURE >> You've probably heard that dopamine is the brain's pleasure chemical, and that scrolling gives you a dopamine hit of pure happiness.
+truth|DOPAMINE = WANTING >> But neuroscientists, like Kent Berridge at the University of Michigan, have found that dopamine is much more about wanting than liking.
+dopa|want|RATS STILL LIKED SUGAR >> In experiments, rats whose dopamine was blocked still made happy little licking faces when they tasted sugar. They just stopped making the effort to go and get it.
+dopa|want|WANTING, NOT LIKING >> It drives the urge to go and get the next thing, not the enjoyment of the thing itself.
+man|tired|NOT EVEN FUN >> That's why you can keep scrolling for hours, even when you aren't really enjoying it anymore.
+stat|BRAIN ROT|WORD OF THE YEAR >> In fact, in two thousand twenty four, Oxford picked brain rot as its word of the year, because so many people felt that way about endless scrolling.
+warn|NOT LITERAL >> To be clear, scrolling does not literally rot your brain. But it can quietly take your time, your sleep and your focus.
+truth|30 MINUTES A DAY >> And here's the hopeful part. In a study at the University of Pennsylvania, students cut social media to about thirty minutes a day for three weeks.
+stat|3 WEEKS|LESS LONELY >> Compared to students who used it as normal, they felt significantly less lonely and less depressed.
+truth|SET A STOP >> So give your brain the stopping point that the feed never will. A timer, a phone charging in another room, or one simple rule, like no scrolling in bed.
+chap|9|RECAP|3 HOURS >> So, here's three hours of scrolling, in thirty seconds.
+phone|feed|MINUTE ONE >> In the first minute, your dopamine system starts betting on the next swipe.
+slot|spin|MINUTE TEN >> Random rewards and a feed with no bottom make it really hard to stop.
+eye|dry|HOUR ONE >> After an hour, you're blinking half as much and your eyes are drying out,
+neck|60|HOUR ONE AND A HALF >> your neck is carrying the weight of a small child,
+legs|sit|HOUR TWO >> the arteries in your legs aren't working as well,
+mela|block|HOUR THREE >> and by hour three, your sleep signal is being pushed back.
+sub >> If you want a new what if every single day, subscribe to AlphaLogics. And maybe, put your phone down after this one.
