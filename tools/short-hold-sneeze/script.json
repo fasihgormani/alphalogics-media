@@ -1,0 +1,75 @@
+{
+  "title": "What Happens If You Hold In a Sneeze?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.24,
+  "music": "tension",
+  "sources": [
+    "Live Science (2023), 'In world's 1st known case, man tears windpipe from holding sneeze': man pinched his nose and closed his mouth while driving; 2 x 2 mm tear in his windpipe; healed on a CT scan five weeks later; with nose and mouth closed, upper-airway pressure can exceed a normal sneeze by more than 20 times (BMJ Case Reports)",
+    "The Courier (2023): the patient was treated at Ninewells Hospital, Dundee, Scotland",
+    "Cleveland Clinic, 'Don't stifle that sneeze, you could get hurt' and UAMS Health 'Can holding in a sneeze cause hearing damage': stifling a sneeze can force air into the middle ear through the Eustachian tube and can rupture an eardrum",
+    "NPR / BMJ Case Reports (2018): a man in Leicester ruptured the back of his throat by stifling a sneeze; doctors called such injuries rare",
+    "Sneezing expels irritants such as dust and germs from the nose (Cleveland Clinic); CDC advises sneezing into a tissue or your elbow"
+  ],
+  "lines": [
+    {
+      "text": "What happens if you hold in a sneeze?",
+      "caps": "What *happens | if you *hold in | a *sneeze?"
+    },
+    {
+      "text": "Well, a sneeze is your body's emergency blast,",
+      "caps": "A *sneeze is | your *body's | *emergency blast"
+    },
+    {
+      "text": "shooting dust and germs out of your nose and mouth.",
+      "caps": "Shooting *dust | and *germs | out of your *nose | and *mouth"
+    },
+    {
+      "text": "But if you pinch your nose and shut your mouth,",
+      "caps": "But *if | you *pinch | your *nose | and *shut | your *mouth"
+    },
+    {
+      "text": "all that air has nowhere to go,",
+      "caps": "All that *air | has *nowhere | to *go"
+    },
+    {
+      "text": "so the pressure in your airway can jump more than twenty times higher.",
+      "caps": "The *pressure | in your *airway | can *jump | more *than | *20 times | *higher"
+    },
+    {
+      "text": "That air gets forced up into your ears,",
+      "caps": "That *air | gets *forced | into your *ears"
+    },
+    {
+      "text": "where it can even burst an eardrum.",
+      "caps": "It can *even | *burst | an *eardrum"
+    },
+    {
+      "text": "And in twenty twenty-three, a man in Scotland held in a sneeze",
+      "caps": "And in *2023 | a *man | in *Scotland | held in a *sneeze"
+    },
+    {
+      "text": "and tore a tiny hole in his own windpipe.",
+      "caps": "And *tore | a tiny *hole | in his own *windpipe"
+    },
+    {
+      "text": "Luckily, it healed in about five weeks,",
+      "caps": "*Luckily | it *healed | in about *five | *weeks"
+    },
+    {
+      "text": "and injuries like this are really rare.",
+      "caps": "And *injuries | like *this | are really *rare"
+    },
+    {
+      "text": "So next time, just let it out, into your elbow,",
+      "caps": "So next *time | just *let it out | into your *elbow"
+    },
+    {
+      "text": "because the sneeze always wins.",
+      "caps": "*Because | the *sneeze | always *wins",
+      "gap": 0.2
+    }
+  ]
+}
