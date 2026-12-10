@@ -1,0 +1,992 @@
+{
+ "title": "What If You Never Cut Your Hair or Nails Again?",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Yaemsiri S, Hou N, Slining MM, He K. Growth rate of human fingernails and toenails in healthy American young adults. J Eur Acad Dermatol Venereol 2010;24(4):420-3 (fingernails 3.47 mm/month, toenails 1.62 mm/month)",
+  "American Academy of Dermatology: nail care / fingernail facts (nails made of keratin by the nail matrix; faster on dominant hand; slower with age)",
+  "American Academy of Dermatology: Hair loss - shedding 50 to 100 hairs a day is normal; scalp has about 100,000 hairs",
+  "Wikipedia / dermatology texts, Human hair growth: anagen 2-7 years, catagen ~2-3 weeks, telogen ~3 months; scalp hair ~1-1.25 cm per month; short anagen of eyebrows",
+  "CDC Guideline for Hand Hygiene in Health-Care Settings (2002): natural nail tips under 1/4 inch; subungual area harbors high bacterial counts",
+  "American Family Physician 2017;95(8):519, Acquired nail disorder in an older person (onychogryphosis / ram's horn nail)",
+  "Guinness World Records: Longest hair ever (female), Xie Qiuping, 5.627 m measured 8 May 2004, grown since 1973",
+  "Guinness World Records: Longest fingernails on a single hand ever, Shridhar Chillal, 909.6 cm, grown since 1952, cut 2018 (thumbnail 197.8 cm); NPR 13 July 2018",
+  "Guinness World Records: Longest fingernails ever (female), Lee Redmond, 8.65 m total (2008), lost in a 2009 car accident",
+  "Live Science / UAMS Health: hair and nails do not grow after death; skin dehydrates and retracts",
+  "Mayo Clinic: Does shaving make hair grow back thicker? No - shaved hair has a blunt tip",
+  "Britannica / Robbins, Chemical and Physical Behavior of Human Hair: a single hair can support about 100 g"
+ ],
+ "lines": [
+  {
+   "text": "Imagine you put away the scissors and the nail clippers, and you promise yourself you will never use them again.",
+   "shot": [
+    "man",
+    "n",
+    "NO MORE CUTTING"
+   ]
+  },
+  {
+   "text": "No haircuts, no trims, nothing, for the rest of your life.",
+   "shot": [
+    "hand",
+    "3",
+    "3",
+    "",
+    "NEVER AGAIN"
+   ]
+  },
+  {
+   "text": "What would actually happen to your hair and your nails?",
+   "shot": [
+    "hair",
+    "0.15",
+    "0.15",
+    "WHAT HAPPENS?"
+   ]
+  },
+  {
+   "text": "Would they just keep growing forever, or is there a limit hidden somewhere inside your body?",
+   "shot": [
+    "man",
+    "point",
+    "IS THERE A LIMIT?"
+   ]
+  },
+  {
+   "text": "And how long would it take before your own fingernails stopped you from buttoning a shirt?",
+   "shot": [
+    "hand",
+    "3",
+    "60",
+    "",
+    "BUTTONS?"
+   ]
+  },
+  {
+   "text": "Today we follow both of them, from the first week to the rest of your life, and one of them has a surprise waiting.",
+   "shot": [
+    "cal",
+    "DAY 1",
+    "NO CUTS"
+   ]
+  },
+  {
+   "text": "Let's start.",
+   "shot": [
+    "chap",
+    "1",
+    "WEEK ONE",
+    "HOW NAILS ARE MADE"
+   ]
+  },
+  {
+   "text": "In the first week, honestly, nobody notices anything.",
+   "shot": [
+    "man",
+    "n",
+    "WEEK ONE"
+   ]
+  },
+  {
+   "text": "Your fingernails grow just under one millimeter, which is roughly the thickness of a credit card.",
+   "shot": [
+    "stat",
+    "<1 MM",
+    "IN ONE WEEK"
+   ]
+  },
+  {
+   "text": "But under the surface, a lot is going on.",
+   "shot": [
+    "tip",
+    "make",
+    "UNDER THE SKIN"
+   ]
+  },
+  {
+   "text": "Each nail is built in a small factory called the nail matrix, hidden under the skin just behind your cuticle.",
+   "shot": [
+    "tip",
+    "matrix",
+    "NAIL MATRIX"
+   ]
+  },
+  {
+   "text": "The matrix keeps making new cells, which fill up with a tough protein called keratin,",
+   "shot": [
+    "tip",
+    "make",
+    "KERATIN"
+   ]
+  },
+  {
+   "text": "the same family of protein that makes your hair, and animal horns and hooves.",
+   "shot": [
+    "tip",
+    "make",
+    "SAME AS HORNS"
+   ]
+  },
+  {
+   "text": "Those cells flatten, harden, and die, and they get pushed forward as one smooth plate.",
+   "shot": [
+    "tip",
+    "push",
+    "DEAD CELLS"
+   ]
+  },
+  {
+   "text": "That is why cutting the white tip never hurts: the part you trim is already dead.",
+   "shot": [
+    "tip",
+    "dead",
+    "NO NERVES"
+   ]
+  },
+  {
+   "text": "The living part, with all the nerves and blood vessels, is the nail bed underneath.",
+   "shot": [
+    "tip",
+    "bed",
+    "NAIL BED"
+   ]
+  },
+  {
+   "text": "A whole fingernail takes about six months to replace itself from base to tip,",
+   "shot": [
+    "hand",
+    "3",
+    "8",
+    "",
+    "6 MONTHS"
+   ]
+  },
+  {
+   "text": "and a big toenail can take a year, or even a year and a half.",
+   "shot": [
+    "foot",
+    "grow",
+    "UP TO 18 MONTHS"
+   ]
+  },
+  {
+   "text": "Your hair works the same way.",
+   "shot": [
+    "cycle",
+    "grow",
+    "HAIR FOLLICLE"
+   ]
+  },
+  {
+   "text": "It grows from a follicle deep in your scalp, and the strand you can see is dead keratin too.",
+   "shot": [
+    "cycle",
+    "grow",
+    "DEAD KERATIN"
+   ]
+  },
+  {
+   "text": "Now, speed.",
+   "shot": [
+    "chap",
+    "2",
+    "ONE MONTH",
+    "THE SPEED RACE"
+   ]
+  },
+  {
+   "text": "A study of healthy young adults measured fingernails growing about three and a half millimeters a month,",
+   "shot": [
+    "bars",
+    "FINGER",
+    "3.5 MM",
+    "TOE",
+    "1.6 MM"
+   ]
+  },
+  {
+   "text": "while toenails crawl along at only about one and a half millimeters, less than half as fast.",
+   "shot": [
+    "foot",
+    "grow",
+    "SLOWER"
+   ]
+  },
+  {
+   "text": "Your hair beats them both, at a little over one centimeter every month.",
+   "shot": [
+    "bars",
+    "NAIL",
+    "3.5 MM",
+    "HAIR",
+    "12 MM"
+   ]
+  },
+  {
+   "text": "The cells at the root of a hair are among the fastest dividing cells in your whole body.",
+   "shot": [
+    "cycle",
+    "grow",
+    "FAST CELLS"
+   ]
+  },
+  {
+   "text": "Nails also grow a bit faster on your dominant hand, and they tend to slow down as you get older.",
+   "shot": [
+    "hand",
+    "3",
+    "5",
+    "",
+    "DOMINANT HAND"
+   ]
+  },
+  {
+   "text": "So after one month, your hair is a little longer, your nails have a visible white rim,",
+   "shot": [
+    "hand",
+    "5",
+    "10",
+    "",
+    "ONE MONTH"
+   ]
+  },
+  {
+   "text": "and you are probably already annoyed when you type.",
+   "shot": [
+    "hand",
+    "10",
+    "10",
+    "type",
+    "TAP TAP TAP"
+   ]
+  },
+  {
+   "text": "Your nails even keep a diary. A serious illness can briefly slow the matrix down,",
+   "shot": [
+    "tip",
+    "make",
+    "NAIL DIARY"
+   ]
+  },
+  {
+   "text": "leaving a groove across every nail that slowly moves toward the tip over the next few months.",
+   "shot": [
+    "hand",
+    "10",
+    "10",
+    "line",
+    "BEAU'S LINES"
+   ]
+  },
+  {
+   "text": "There's also something happening under those nails that you can't really see.",
+   "shot": [
+    "hand",
+    "10",
+    "14",
+    "germs",
+    "LOOK CLOSER"
+   ]
+  },
+  {
+   "text": "The gap between your nail and your fingertip is a perfect hiding place for dirt and bacteria,",
+   "shot": [
+    "hand",
+    "14",
+    "14",
+    "germs",
+    "BACTERIA"
+   ]
+  },
+  {
+   "text": "and the longer the nail, the bigger that hiding place gets and the harder it is to clean.",
+   "shot": [
+    "hand",
+    "14",
+    "20",
+    "germs",
+    "HARD TO CLEAN"
+   ]
+  },
+  {
+   "text": "That's why health guidelines for hospitals tell staff to keep natural nail tips shorter than about six millimeters.",
+   "shot": [
+    "warn",
+    "UNDER 6 MM"
+   ]
+  },
+  {
+   "text": "Hands carry germs to food, to your face, and to other people, and long nails carry more.",
+   "shot": [
+    "man",
+    "n",
+    "WASH YOUR HANDS"
+   ]
+  },
+  {
+   "text": "Now let's skip ahead.",
+   "shot": [
+    "chap",
+    "3",
+    "ONE YEAR",
+    "THINGS GET AWKWARD"
+   ]
+  },
+  {
+   "text": "After one full year without cutting, your fingernails stick out around four centimeters past your fingertips.",
+   "shot": [
+    "hand",
+    "20",
+    "40",
+    "",
+    "4 CM"
+   ]
+  },
+  {
+   "text": "That's about the length of a paper clip, on every single finger.",
+   "shot": [
+    "stat",
+    "4 CM",
+    "EVERY FINGER"
+   ]
+  },
+  {
+   "text": "Picking up a coin from the table becomes a puzzle, and typing turns into tapping with the very tips.",
+   "shot": [
+    "hand",
+    "40",
+    "40",
+    "type",
+    "CLACK CLACK"
+   ]
+  },
+  {
+   "text": "Buttons, zippers, contact lenses, even scratching an itch, all get harder.",
+   "shot": [
+    "man",
+    "shock",
+    "EVERYTHING IS HARDER"
+   ]
+  },
+  {
+   "text": "Meanwhile, your hair has grown about fifteen centimeters, roughly the length of a pencil.",
+   "shot": [
+    "hair",
+    "0.15",
+    "0.3",
+    "+15 CM"
+   ]
+  },
+  {
+   "text": "And here's the thing most people don't expect.",
+   "shot": [
+    "man",
+    "point",
+    "PLOT TWIST"
+   ]
+  },
+  {
+   "text": "Most long nails never get the chance to grow straight and strong.",
+   "shot": [
+    "hand",
+    "40",
+    "45",
+    "snap",
+    "SNAP"
+   ]
+  },
+  {
+   "text": "Keratin gets more brittle as it gets older and drier, so long nails split, peel and snap off on their own,",
+   "shot": [
+    "hand",
+    "45",
+    "45",
+    "snap",
+    "BRITTLE"
+   ]
+  },
+  {
+   "text": "which is a bit like nature doing the trimming for you.",
+   "shot": [
+    "man",
+    "grin",
+    "FREE TRIM"
+   ]
+  },
+  {
+   "text": "Your toes have it worse.",
+   "shot": [
+    "chap",
+    "4",
+    "YOUR TOES",
+    "THE HIDDEN PROBLEM"
+   ]
+  },
+  {
+   "text": "Toenails only grow about two centimeters a year, but they live inside shoes.",
+   "shot": [
+    "foot",
+    "shoe",
+    "INSIDE SHOES"
+   ]
+  },
+  {
+   "text": "Every step pushes the shoe against the tip of a long toenail,",
+   "shot": [
+    "foot",
+    "shoe",
+    "PRESSURE"
+   ]
+  },
+  {
+   "text": "which can bend it, crack it, or press its edges into the skin, and that can lead to painful ingrown toenails.",
+   "shot": [
+    "foot",
+    "ingrown",
+    "INGROWN"
+   ]
+  },
+  {
+   "text": "Toenails are thicker than fingernails, too, so once they start to curve, even strong clippers struggle.",
+   "shot": [
+    "foot",
+    "grow",
+    "THICK"
+   ]
+  },
+  {
+   "text": "Doctors also see a condition called onychogryphosis,",
+   "shot": [
+    "foot",
+    "ram",
+    "ONYCHOGRYPHOSIS"
+   ]
+  },
+  {
+   "text": "also known as ram's horn nail.",
+   "shot": [
+    "foot",
+    "ram",
+    "RAM'S HORN"
+   ]
+  },
+  {
+   "text": "It's when a toenail grows very thick and curves to one side, like the horn of a ram.",
+   "shot": [
+    "foot",
+    "ram",
+    "THICK AND CURVED"
+   ]
+  },
+  {
+   "text": "It often shows up in older people who can't easily reach their feet to trim them, sometimes after an injury or years of pressure from shoes.",
+   "shot": [
+    "man",
+    "tired",
+    "HARD TO REACH"
+   ]
+  },
+  {
+   "text": "A podiatrist can file it down, and with care it gets better.",
+   "shot": [
+    "truth",
+    "IT CAN BE TREATED"
+   ]
+  },
+  {
+   "text": "So, by now, could your hair just keep growing forever?",
+   "shot": [
+    "chap",
+    "5",
+    "THE LIMIT",
+    "YOUR HAIR'S SECRET"
+   ]
+  },
+  {
+   "text": "Here comes the surprise: for most people, the answer is no.",
+   "shot": [
+    "myth",
+    "HAIR GROWS FOREVER"
+   ]
+  },
+  {
+   "text": "Every single hair on your head runs on its own timer.",
+   "shot": [
+    "cycle",
+    "grow",
+    "ITS OWN TIMER"
+   ]
+  },
+  {
+   "text": "First comes the growing phase, called anagen, which usually lasts somewhere between two and seven years.",
+   "shot": [
+    "cycle",
+    "grow",
+    "ANAGEN: 2-7 YEARS"
+   ]
+  },
+  {
+   "text": "Then the follicle switches off for a few weeks,",
+   "shot": [
+    "cycle",
+    "stop",
+    "CATAGEN"
+   ]
+  },
+  {
+   "text": "rests for a few months, and finally the old hair falls out and a brand new one starts growing from the same follicle.",
+   "shot": [
+    "cycle",
+    "shed",
+    "TELOGEN"
+   ]
+  },
+  {
+   "text": "On top of that, brushing, washing, sunlight and friction wear the strand down a little every single day.",
+   "shot": [
+    "hair",
+    "0.3",
+    "0.3",
+    "WEAR AND TEAR"
+   ]
+  },
+  {
+   "text": "You lose somewhere between fifty and a hundred hairs a day this way, and that's completely normal,",
+   "shot": [
+    "stat",
+    "50-100",
+    "HAIRS A DAY"
+   ]
+  },
+  {
+   "text": "because you have about a hundred thousand of them on your scalp, each on a different schedule.",
+   "shot": [
+    "stat",
+    "100,000",
+    "HAIRS ON YOUR HEAD"
+   ]
+  },
+  {
+   "text": "Now do the math.",
+   "shot": [
+    "man",
+    "point",
+    "DO THE MATH"
+   ]
+  },
+  {
+   "text": "If your hair grows about fifteen centimeters a year, and each hair only grows for two to seven years,",
+   "shot": [
+    "bars",
+    "2 YEARS",
+    "30 CM",
+    "7 YEARS",
+    "105 CM"
+   ]
+  },
+  {
+   "text": "then your hair has a maximum length, somewhere between about thirty centimeters and one meter.",
+   "shot": [
+    "hair",
+    "0.3",
+    "0.9",
+    "MAX LENGTH"
+   ]
+  },
+  {
+   "text": "That is why some people can grow hair down to their waist, while others never get much past their shoulders, however long they wait.",
+   "shot": [
+    "hair",
+    "0.4",
+    "0.8",
+    "GENES DECIDE"
+   ]
+  },
+  {
+   "text": "Never cut it, and it doesn't reach the floor.",
+   "shot": [
+    "hair",
+    "0.9",
+    "0.9",
+    "STOPS HERE"
+   ]
+  },
+  {
+   "text": "It just reaches your own personal limit, and stays there while old hairs fall out and new ones replace them.",
+   "shot": [
+    "cycle",
+    "shed",
+    "YOUR LIMIT"
+   ]
+  },
+  {
+   "text": "It's the same reason your eyebrows never grow down over your eyes:",
+   "shot": [
+    "man",
+    "smirk",
+    "EYEBROWS?"
+   ]
+  },
+  {
+   "text": "their growing phase only lasts a few months, so they stop short all by themselves.",
+   "shot": [
+    "cycle",
+    "stop",
+    "A FEW MONTHS"
+   ]
+  },
+  {
+   "text": "But a few people have a very long growing phase.",
+   "shot": [
+    "chap",
+    "6",
+    "THE RECORDS",
+    "DECADES OF GROWTH"
+   ]
+  },
+  {
+   "text": "Xie Qiuping, from China, started growing her hair in nineteen seventy-three when she was thirteen.",
+   "shot": [
+    "cal",
+    "1973",
+    "XIE QIUPING"
+   ]
+  },
+  {
+   "text": "By two thousand four, it was measured at more than five and a half meters,",
+   "shot": [
+    "hair",
+    "0.9",
+    "5.6",
+    "5.6 METERS"
+   ]
+  },
+  {
+   "text": "longer than a giraffe is tall, and it set the world record for the longest hair.",
+   "shot": [
+    "hair",
+    "5.6",
+    "5.6",
+    "WORLD RECORD"
+   ]
+  },
+  {
+   "text": "A hair that long has been growing for over thirty years, which is far beyond what most follicles can do.",
+   "shot": [
+    "stat",
+    "30+ YEARS",
+    "ONE GROWING PHASE"
+   ]
+  },
+  {
+   "text": "And the hair itself is tough.",
+   "shot": [
+    "man",
+    "wide",
+    "SUPER STRONG"
+   ]
+  },
+  {
+   "text": "A single healthy strand can hold up about a hundred grams before it snaps,",
+   "shot": [
+    "stat",
+    "100 G",
+    "ONE HAIR"
+   ]
+  },
+  {
+   "text": "but the ends are the oldest part, so on very long hair they wear out and split, which is why it needs a lot of gentle care.",
+   "shot": [
+    "hair",
+    "0.9",
+    "0.9",
+    "SPLIT ENDS"
+   ]
+  },
+  {
+   "text": "Then there are the nails.",
+   "shot": [
+    "hand",
+    "45",
+    "120",
+    "curl",
+    "THE NAILS"
+   ]
+  },
+  {
+   "text": "Shridhar Chillal, from India, stopped cutting the nails on his left hand in nineteen fifty-two.",
+   "shot": [
+    "cal",
+    "1952",
+    "SHRIDHAR CHILLAL"
+   ]
+  },
+  {
+   "text": "He kept going for sixty-six years.",
+   "shot": [
+    "stat",
+    "66 YEARS",
+    "NO CUTTING"
+   ]
+  },
+  {
+   "text": "His nails didn't grow out straight like knives.",
+   "shot": [
+    "hand",
+    "120",
+    "300",
+    "curl",
+    "CURLING"
+   ]
+  },
+  {
+   "text": "They curled and twisted into long spirals, because the nail plate grows a little unevenly, and over decades those tiny differences add up.",
+   "shot": [
+    "hand",
+    "300",
+    "300",
+    "spiral",
+    "SPIRALS"
+   ]
+  },
+  {
+   "text": "When they were finally measured, the five nails together came to more than nine meters.",
+   "shot": [
+    "stat",
+    "9 METERS",
+    "ONE HAND"
+   ]
+  },
+  {
+   "text": "His thumbnail alone was almost two meters long.",
+   "shot": [
+    "hand",
+    "300",
+    "300",
+    "spiral",
+    "THUMB: ~2 M"
+   ]
+  },
+  {
+   "text": "He said he had to sleep carefully so he wouldn't break them, and the weight of the nails over all those years left his hand permanently bent.",
+   "shot": [
+    "man",
+    "tired",
+    "A HEAVY PRICE"
+   ]
+  },
+  {
+   "text": "In twenty eighteen, he finally had them cut, and they went on display in a museum.",
+   "shot": [
+    "cal",
+    "2018",
+    "FINALLY CUT"
+   ]
+  },
+  {
+   "text": "Another record holder, Lee Redmond from the United States, grew her nails for about thirty years,",
+   "shot": [
+    "hand",
+    "300",
+    "300",
+    "spiral",
+    "LEE REDMOND"
+   ]
+  },
+  {
+   "text": "to over eight and a half meters in total, until a car accident in two thousand nine broke them all.",
+   "shot": [
+    "stat",
+    "8.65 M",
+    "BOTH HANDS"
+   ]
+  },
+  {
+   "text": "So yes, nails really can keep growing for a whole lifetime,",
+   "shot": [
+    "truth",
+    "NAILS: NO LIMIT"
+   ]
+  },
+  {
+   "text": "but they need a lot of luck, and protection, to survive that long.",
+   "shot": [
+    "hand",
+    "300",
+    "300",
+    "snap",
+    "FRAGILE"
+   ]
+  },
+  {
+   "text": "Now let's bust two famous myths.",
+   "shot": [
+    "chap",
+    "7",
+    "MYTH BUSTING",
+    "TWO CLASSICS"
+   ]
+  },
+  {
+   "text": "Myth number one: your hair and nails keep growing after you die.",
+   "shot": [
+    "myth",
+    "GROWS AFTER DEATH"
+   ]
+  },
+  {
+   "text": "They don't. Growing needs living cells, energy and blood flow, and those stop.",
+   "shot": [
+    "tip",
+    "make",
+    "NEEDS LIVING CELLS"
+   ]
+  },
+  {
+   "text": "What really happens is that the skin dries out and pulls back a little,",
+   "shot": [
+    "tip",
+    "shrink",
+    "SKIN PULLS BACK"
+   ]
+  },
+  {
+   "text": "so the nails and hair look slightly longer, even though they haven't grown at all.",
+   "shot": [
+    "truth",
+    "ONLY LOOKS LONGER"
+   ]
+  },
+  {
+   "text": "Myth number two: cutting or shaving makes hair grow back faster or thicker.",
+   "shot": [
+    "myth",
+    "CUT = GROWS FASTER"
+   ]
+  },
+  {
+   "text": "Also no. The speed is set inside the follicle, and scissors never reach it.",
+   "shot": [
+    "cycle",
+    "grow",
+    "SET BY THE FOLLICLE"
+   ]
+  },
+  {
+   "text": "Shaved hair can feel coarser because it's cut with a blunt end instead of a natural tapered tip, but the hair itself hasn't changed.",
+   "shot": [
+    "truth",
+    "BLUNT TIP, SAME HAIR"
+   ]
+  },
+  {
+   "text": "And trims don't make your hair grow longer either. They just remove split ends so the length you have looks healthier.",
+   "shot": [
+    "hair",
+    "0.9",
+    "0.85",
+    "HEALTHY ENDS"
+   ]
+  },
+  {
+   "text": "So let's put it all together.",
+   "shot": [
+    "chap",
+    "8",
+    "RECAP",
+    "THE WHOLE STORY"
+   ]
+  },
+  {
+   "text": "If you never cut them again, your fingernails grow about four centimeters a year,",
+   "shot": [
+    "hand",
+    "3",
+    "40",
+    "",
+    "4 CM A YEAR"
+   ]
+  },
+  {
+   "text": "your toenails about two, and your hair about fifteen.",
+   "shot": [
+    "bars",
+    "TOE",
+    "2 CM",
+    "HAIR",
+    "15 CM"
+   ]
+  },
+  {
+   "text": "Your nails would get in the way of almost everything, collect bacteria, and most of the time just snap off.",
+   "shot": [
+    "hand",
+    "40",
+    "45",
+    "snap",
+    "SNAP"
+   ]
+  },
+  {
+   "text": "And you would probably spend a lot of time explaining yourself to every new person you meet.",
+   "shot": [
+    "man",
+    "shock",
+    "AWKWARD"
+   ]
+  },
+  {
+   "text": "Your toenails could push into your skin or curl like a ram's horn.",
+   "shot": [
+    "foot",
+    "ram",
+    "OUCH"
+   ]
+  },
+  {
+   "text": "Your hair, though, would stop at a natural limit set by its growing phase, for most people somewhere under a meter.",
+   "shot": [
+    "hair",
+    "0.9",
+    "0.9",
+    "NATURAL LIMIT"
+   ]
+  },
+  {
+   "text": "Only a rare few can grow it for decades, and only very careful people ever grew nails long enough to curl into spirals.",
+   "shot": [
+    "hand",
+    "300",
+    "300",
+    "spiral",
+    "VERY RARE"
+   ]
+  },
+  {
+   "text": "So the scissors are not your enemy. They are just doing what your body can't do on its own.",
+   "shot": [
+    "man",
+    "grin",
+    "KEEP THE SCISSORS"
+   ]
+  },
+  {
+   "text": "Which would you rather never cut again, your hair, or your nails? Tell me in the comments.",
+   "shot": [
+    "man",
+    "point",
+    "HAIR OR NAILS?"
+   ]
+  },
+  {
+   "text": "And if you enjoyed this, subscribe to AlphaLogics for a new what if every day. See you in the next one.",
+   "shot": [
+    "sub"
+   ]
+  }
+ ]
+}
