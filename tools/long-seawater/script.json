@@ -1,0 +1,953 @@
+{
+ "title": "What Happens If You Drink Seawater? Gulp by Gulp",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "NOAA National Ocean Service, 'Can humans drink seawater?' (kidneys can only make urine less salty than seawater; you must urinate more water than you drank) https://oceanservice.noaa.gov/facts/drinksw.html",
+  "USGS, 'Why is the ocean salty?' (about 35 parts per thousand; salt spread over land would be more than 500 feet / 166 m thick, about a 40-story building) https://www.usgs.gov/faqs/why-ocean-salty",
+  "USGS Water Science School, 'Why can't people drink seawater?' and 'Where is Earth's water?' (about 97% of Earth's water is in the oceans)",
+  "Normal saline / physiology texts: blood plasma salt about 0.9% NaCl; serum sodium 135-145 mmol/L; kidneys filter about 180 L of plasma a day (glomerular filtration)",
+  "Merck Manual Professional: Hypernatremia (brain cell shrinkage, vascular rupture and bleeding, confusion, seizures, coma)",
+  "Audubon Magazine, 'How do seabirds drink salt water?' (salt glands above the eyes, brine drips from nostrils; albatrosses, penguins, petrels; seals and dolphins rely on kidneys)",
+  "American Museum of Natural History, 'Surviving in salt water' (marine fish drink seawater and excrete salt through gill cells); Live Science on sea turtle salt-gland tears",
+  "Critchley M. Shipwreck-survivors: a medical study (1943); quoted in Natural History magazine 'Thirst' (seawater poisoning, after cold, the commonest cause of death in shipwrecked sailors)",
+  "Jones E, Qadir M, van Vliet MTH et al. The state of desalination and brine production: a global outlook. Sci Total Environ 2019 (about 15,906 plants, about 95 million cubic meters a day)",
+  "Magnesium sulfate (Epsom salt) as an osmotic laxative: NIH MedlinePlus; seawater contains magnesium and sulfate ions (NOAA)",
+  "US Coast Guard / military sea survival guidance: never drink seawater or mix it with fresh water; collect rain; solar stills"
+ ],
+ "lines": [
+  {
+   "text": "Imagine you are drifting on a tiny raft in the middle of the ocean, and the sun has been burning down on you all day.",
+   "shot": [
+    "sea",
+    "raft",
+    "DAY 2 AT SEA"
+   ]
+  },
+  {
+   "text": "Your mouth is dry, your head is pounding, and all around you, in every direction, there is water.",
+   "shot": [
+    "sea",
+    "wide",
+    "WATER EVERYWHERE"
+   ]
+  },
+  {
+   "text": "Billions and billions of liters of it, right there, close enough to touch.",
+   "shot": [
+    "sea",
+    "reach",
+    "SO CLOSE"
+   ]
+  },
+  {
+   "text": "So why not just scoop some up and drink it?",
+   "shot": [
+    "sea",
+    "scoop",
+    "JUST DRINK IT?"
+   ]
+  },
+  {
+   "text": "It seems like the obvious answer, but it might be the worst decision you could make.",
+   "shot": [
+    "man",
+    "shock",
+    "WORST IDEA"
+   ]
+  },
+  {
+   "text": "A sailor in an old poem put it perfectly: water, water, everywhere, nor any drop to drink.",
+   "shot": [
+    "myth0",
+    "WATER, WATER, EVERYWHERE",
+    "COLERIDGE, 1798"
+   ]
+  },
+  {
+   "text": "Today we follow one gulp of seawater, from your lips all the way to your brain, and find out why the ocean can kill you even while it surrounds you.",
+   "shot": [
+    "xr",
+    "body",
+    "ONE GULP"
+   ]
+  },
+  {
+   "text": "And stay to the end, because some animals drink it every single day, and they have a trick we don't.",
+   "shot": [
+    "bird",
+    "gull",
+    "THEIR SECRET?"
+   ]
+  },
+  {
+   "text": "Let's dive in.",
+   "shot": [
+    "chap",
+    "1",
+    "THE GLASS",
+    "WHAT'S IN IT?"
+   ]
+  },
+  {
+   "text": "First, let's look at what you're actually drinking.",
+   "shot": [
+    "glass",
+    "plain",
+    "ONE LITER"
+   ]
+  },
+  {
+   "text": "Seawater isn't just water with a pinch of salt.",
+   "shot": [
+    "glass",
+    "salt",
+    "NOT A PINCH"
+   ]
+  },
+  {
+   "text": "On average, every liter of ocean water carries about thirty five grams of dissolved salts.",
+   "shot": [
+    "stat",
+    "35 G",
+    "SALT PER LITER"
+   ]
+  },
+  {
+   "text": "That's roughly six teaspoons of salt stirred into a single bottle.",
+   "shot": [
+    "glass",
+    "spoons",
+    "6 TEASPOONS"
+   ]
+  },
+  {
+   "text": "If you tried to eat that much salt with a spoon, you would be gagging after the first bite.",
+   "shot": [
+    "man",
+    "sick",
+    "TOO MUCH"
+   ]
+  },
+  {
+   "text": "Where does it all come from? Rain slowly wears down rocks on land, and rivers carry tiny amounts of dissolved minerals into the sea, where they have been piling up for millions of years.",
+   "shot": [
+    "salt",
+    "rivers",
+    "FROM THE ROCKS"
+   ]
+  },
+  {
+   "text": "Scientists say the ocean is about three and a half percent salt, and most of that is ordinary table salt, sodium chloride.",
+   "shot": [
+    "bars",
+    "OCEAN",
+    "3.5%",
+    "BLOOD",
+    "0.9%"
+   ]
+  },
+  {
+   "text": "Now compare that to your own blood, which is only about zero point nine percent salt.",
+   "shot": [
+    "blood",
+    "YOUR BLOOD"
+   ]
+  },
+  {
+   "text": "So the ocean is almost four times saltier than the inside of your body.",
+   "shot": [
+    "stat",
+    "4X",
+    "SALTIER THAN BLOOD"
+   ]
+  },
+  {
+   "text": "And there is a lot of it.",
+   "shot": [
+    "sea",
+    "wide",
+    "97% OF EARTH'S WATER"
+   ]
+  },
+  {
+   "text": "About ninety seven percent of all the water on Earth is in the oceans, salty and undrinkable.",
+   "shot": [
+    "stat",
+    "97%",
+    "IS SALTY"
+   ]
+  },
+  {
+   "text": "If you pulled all that salt out and spread it evenly over the land, it would make a layer more than one hundred and sixty meters thick.",
+   "shot": [
+    "salt",
+    "166 M",
+    "SALT LAYER"
+   ]
+  },
+  {
+   "text": "That's taller than a forty story building.",
+   "shot": [
+    "salt",
+    "40",
+    "STORIES OF SALT"
+   ]
+  },
+  {
+   "text": "Even a small cup of seawater carries a salt load that your body treats as an emergency.",
+   "shot": [
+    "warn",
+    "SALT ALERT"
+   ]
+  },
+  {
+   "text": "So what happens when that first gulp goes down?",
+   "shot": [
+    "chap",
+    "2",
+    "THE GULP",
+    "MOUTH TO STOMACH"
+   ]
+  },
+  {
+   "text": "The first thing you notice is the taste.",
+   "shot": [
+    "man",
+    "shock",
+    "YUCK"
+   ]
+  },
+  {
+   "text": "It's sharp, bitter, and it burns a little at the back of your throat.",
+   "shot": [
+    "xr",
+    "tongue",
+    "BITTER"
+   ]
+  },
+  {
+   "text": "That bitterness isn't just the salt.",
+   "shot": [
+    "glass",
+    "mg",
+    "MAGNESIUM"
+   ]
+  },
+  {
+   "text": "Seawater also carries magnesium and sulfate, the same ingredients in Epsom salt, which doctors have used as a laxative for centuries.",
+   "shot": [
+    "glass",
+    "mg",
+    "EPSOM SALT"
+   ]
+  },
+  {
+   "text": "The water slides down into your stomach, and your stomach does not like it.",
+   "shot": [
+    "xr",
+    "stomach",
+    "STOMACH"
+   ]
+  },
+  {
+   "text": "A big dose of very salty water irritates the stomach lining, and it can quickly make you feel sick.",
+   "shot": [
+    "stom",
+    "QUEASY"
+   ]
+  },
+  {
+   "text": "In fact, warm salt water was once used on purpose to make people throw up.",
+   "shot": [
+    "man",
+    "sick",
+    "NAUSEA"
+   ]
+  },
+  {
+   "text": "And the magnesium can pull water into your gut, which can lead to diarrhea.",
+   "shot": [
+    "gut",
+    "WATER PULLED IN"
+   ]
+  },
+  {
+   "text": "Both of those, of course, cost you even more water.",
+   "shot": [
+    "glass",
+    "drain",
+    "MORE WATER LOST"
+   ]
+  },
+  {
+   "text": "But here's some good news, and a myth worth clearing up.",
+   "shot": [
+    "myth",
+    "ONE SIP WILL DEHYDRATE YOU"
+   ]
+  },
+  {
+   "text": "Swallowing a mouthful of seawater while swimming at the beach is not going to hurt you.",
+   "shot": [
+    "sea",
+    "beach",
+    "AT THE BEACH"
+   ]
+  },
+  {
+   "text": "Your body can easily handle that small amount of salt, using the fresh water you already have on board.",
+   "shot": [
+    "truth",
+    "A MOUTHFUL IS FINE"
+   ]
+  },
+  {
+   "text": "The danger only begins when seawater becomes the water you're drinking, gulp after gulp, to survive.",
+   "shot": [
+    "sea",
+    "scoop",
+    "GULP AFTER GULP"
+   ]
+  },
+  {
+   "text": "So let's follow that salt into your blood.",
+   "shot": [
+    "chap",
+    "3",
+    "THE BLOOD",
+    "SALT TAKES OVER"
+   ]
+  },
+  {
+   "text": "From your gut, the salt is absorbed into your bloodstream.",
+   "shot": [
+    "blood",
+    "SALT IN"
+   ]
+  },
+  {
+   "text": "Your body works hard to keep the salt in your blood inside a very narrow range.",
+   "shot": [
+    "gauge",
+    "ok",
+    "NARROW RANGE"
+   ]
+  },
+  {
+   "text": "Doctors measure it as sodium, and a healthy level sits between about one hundred thirty five and one hundred forty five millimoles per liter.",
+   "shot": [
+    "gauge",
+    "ok",
+    "135 TO 145"
+   ]
+  },
+  {
+   "text": "Now the sodium level starts climbing, and your blood gets saltier than your cells.",
+   "shot": [
+    "gauge",
+    "high",
+    "SODIUM RISING"
+   ]
+  },
+  {
+   "text": "This is where a simple law of physics takes over, called osmosis.",
+   "shot": [
+    "cell",
+    "normal",
+    "OSMOSIS"
+   ]
+  },
+  {
+   "text": "Water always moves across a cell's thin wall toward the saltier side, trying to even things out.",
+   "shot": [
+    "cell",
+    "flow",
+    "WATER MOVES"
+   ]
+  },
+  {
+   "text": "So your cells start giving up their own water to dilute the salty blood around them.",
+   "shot": [
+    "cell",
+    "shrink",
+    "CELLS SHRINK"
+   ]
+  },
+  {
+   "text": "Like grapes turning into raisins, your cells slowly begin to shrivel.",
+   "shot": [
+    "cell",
+    "raisin",
+    "GRAPE TO RAISIN"
+   ]
+  },
+  {
+   "text": "Shrunken cells do not work properly, and the ones that suffer most are in your brain.",
+   "shot": [
+    "cell",
+    "brain",
+    "BRAIN CELLS"
+   ]
+  },
+  {
+   "text": "Your brain senses the change and sounds the alarm.",
+   "shot": [
+    "xr",
+    "brain",
+    "BRAIN ALARM"
+   ]
+  },
+  {
+   "text": "It makes you thirsty, really thirsty, much thirstier than you were before you drank.",
+   "shot": [
+    "man",
+    "tired",
+    "EVEN THIRSTIER"
+   ]
+  },
+  {
+   "text": "That's the cruel trick of seawater.",
+   "shot": [
+    "warn",
+    "THE CRUEL TRICK"
+   ]
+  },
+  {
+   "text": "The more you drink, the thirstier you get.",
+   "shot": [
+    "loop",
+    "DRINK MORE, THIRST MORE"
+   ]
+  },
+  {
+   "text": "And to understand why, we need to meet the two organs trying to save you.",
+   "shot": [
+    "chap",
+    "4",
+    "THE KIDNEYS",
+    "AN IMPOSSIBLE JOB"
+   ]
+  },
+  {
+   "text": "Your kidneys are two bean shaped filters, each about the size of your fist.",
+   "shot": [
+    "kidney",
+    "show",
+    "KIDNEYS"
+   ]
+  },
+  {
+   "text": "Every day, they filter around one hundred and eighty liters of blood plasma, pulling out waste and extra salt.",
+   "shot": [
+    "kidney",
+    "filter",
+    "180 L A DAY"
+   ]
+  },
+  {
+   "text": "Normally they are brilliant at this.",
+   "shot": [
+    "kidney",
+    "filter",
+    "NORMAL DAY"
+   ]
+  },
+  {
+   "text": "But they have a limit.",
+   "shot": [
+    "kidney",
+    "limit",
+    "THE LIMIT"
+   ]
+  },
+  {
+   "text": "Human kidneys can only make urine that is less salty than seawater.",
+   "shot": [
+    "kidney",
+    "limit",
+    "PEE < SEAWATER"
+   ]
+  },
+  {
+   "text": "In real life, this means you would have to pee out more water than you drank, just to get rid of the salt.",
+   "shot": [
+    "kidney",
+    "flush",
+    "PEE MORE"
+   ]
+  },
+  {
+   "text": "Think about what that means.",
+   "shot": [
+    "man",
+    "point",
+    "THINK ABOUT IT"
+   ]
+  },
+  {
+   "text": "To get rid of all the salt in one glass of seawater, your kidneys need more water than that glass gave you.",
+   "shot": [
+    "glass",
+    "inout",
+    "MORE OUT THAN IN"
+   ]
+  },
+  {
+   "text": "So every gulp leaves you with less water than you had before.",
+   "shot": [
+    "glass",
+    "inout",
+    "NET LOSS"
+   ]
+  },
+  {
+   "text": "It's like trying to pay off a debt with a loan that charges more interest every time.",
+   "shot": [
+    "debt",
+    "WATER DEBT"
+   ]
+  },
+  {
+   "text": "Your body has to steal the missing water from somewhere, and it takes it from your cells and your blood.",
+   "shot": [
+    "cell",
+    "shrink",
+    "STOLEN WATER"
+   ]
+  },
+  {
+   "text": "Your kidneys, starved of water, can start to struggle too.",
+   "shot": [
+    "kidney",
+    "limit",
+    "STRUGGLING"
+   ]
+  },
+  {
+   "text": "So drinking seawater doesn't slow down dehydration.",
+   "shot": [
+    "myth",
+    "SEAWATER HYDRATES YOU"
+   ]
+  },
+  {
+   "text": "It actually speeds it up.",
+   "shot": [
+    "stat",
+    "FASTER",
+    "DEHYDRATION"
+   ]
+  },
+  {
+   "text": "In the heat of a raft, drinking seawater can leave you in worse shape than drinking nothing at all.",
+   "shot": [
+    "sea",
+    "raft",
+    "WORSE THAN NOTHING"
+   ]
+  },
+  {
+   "text": "Now let's see what happens if you keep going.",
+   "shot": [
+    "chap",
+    "5",
+    "THE SPIRAL",
+    "HOUR BY HOUR"
+   ]
+  },
+  {
+   "text": "In the first hours, the signs look like ordinary dehydration.",
+   "shot": [
+    "clock",
+    "FIRST HOURS"
+   ]
+  },
+  {
+   "text": "Dry mouth, headache, dark urine, and a heavy tired feeling.",
+   "shot": [
+    "man",
+    "tired",
+    "HEADACHE"
+   ]
+  },
+  {
+   "text": "Your skin loses its stretch, your eyes feel sunken, and you sweat less as your body clings to every drop.",
+   "shot": [
+    "man",
+    "tired",
+    "CLINGING ON"
+   ]
+  },
+  {
+   "text": "Your blood gets thicker as it loses water, so your heart has to beat faster to push it around.",
+   "shot": [
+    "heart",
+    "HEART RACING"
+   ]
+  },
+  {
+   "text": "Your blood pressure can start to drop, and standing up makes you dizzy.",
+   "shot": [
+    "man",
+    "dizzy",
+    "DIZZY"
+   ]
+  },
+  {
+   "text": "Then comes the most dangerous part.",
+   "shot": [
+    "warn",
+    "DANGER"
+   ]
+  },
+  {
+   "text": "Doctors call it hypernatremia, which simply means too much sodium in the blood.",
+   "shot": [
+    "stat",
+    "HYPER-",
+    "NATREMIA"
+   ]
+  },
+  {
+   "text": "Remember the shrinking cells? Your brain cells are shrinking too.",
+   "shot": [
+    "cell",
+    "brain",
+    "BRAIN CELLS"
+   ]
+  },
+  {
+   "text": "The brain sits inside a hard skull, and as it shrinks, tiny blood vessels connecting it to the skull can stretch and even tear.",
+   "shot": [
+    "xr",
+    "head",
+    "STRETCHING"
+   ]
+  },
+  {
+   "text": "People become confused, restless and irritable.",
+   "shot": [
+    "man",
+    "dizzy",
+    "CONFUSED"
+   ]
+  },
+  {
+   "text": "Survivors of shipwrecks described sailors who drank seawater becoming delirious, seeing things that weren't there.",
+   "shot": [
+    "sea",
+    "night",
+    "DELIRIUM"
+   ]
+  },
+  {
+   "text": "Some even jumped overboard, convinced they could see land or rescue.",
+   "shot": [
+    "sea",
+    "night",
+    "NOT REAL"
+   ]
+  },
+  {
+   "text": "Without fresh water, severe hypernatremia can lead to muscle twitching, seizures, coma, and eventually death.",
+   "shot": [
+    "warn",
+    "LIFE THREATENING"
+   ]
+  },
+  {
+   "text": "A British doctor who studied survival at sea during World War Two, Macdonald Critchley, wrote that seawater poisoning was, after the cold, the most common cause of death among shipwrecked sailors.",
+   "shot": [
+    "myth0",
+    "AFTER COLD, THE TOP KILLER",
+    "CRITCHLEY, WWII"
+   ]
+  },
+  {
+   "text": "Sailors who didn't drink it generally survived longer than those who did.",
+   "shot": [
+    "bars",
+    "NO SEAWATER",
+    "LONGER",
+    "SEAWATER",
+    "SHORTER"
+   ]
+  },
+  {
+   "text": "Which is why every survival manual gives the same rule.",
+   "shot": [
+    "truth",
+    "NEVER DRINK SEAWATER"
+   ]
+  },
+  {
+   "text": "Never drink seawater, not even mixed with fresh water to make it stretch further.",
+   "shot": [
+    "myth",
+    "MIX IT TO STRETCH IT"
+   ]
+  },
+  {
+   "text": "But some creatures live in the ocean their whole lives, so how do they do it?",
+   "shot": [
+    "chap",
+    "6",
+    "THE SURVIVORS",
+    "HOW ANIMALS DO IT"
+   ]
+  },
+  {
+   "text": "Seabirds like albatrosses, petrels and penguins drink salt water and stay healthy.",
+   "shot": [
+    "bird",
+    "gull",
+    "SEABIRDS"
+   ]
+  },
+  {
+   "text": "Their secret is a pair of salt glands sitting just above their eyes.",
+   "shot": [
+    "bird",
+    "gland",
+    "SALT GLANDS"
+   ]
+  },
+  {
+   "text": "These glands pull extra salt out of the blood, like a tiny second pair of kidneys.",
+   "shot": [
+    "bird",
+    "gland",
+    "SECOND KIDNEYS"
+   ]
+  },
+  {
+   "text": "The salt leaves as a strong brine that drips out of their nostrils and down the beak.",
+   "shot": [
+    "bird",
+    "drip",
+    "SALTY DRIP"
+   ]
+  },
+  {
+   "text": "If you've ever seen a seagull that looks like it has a runny nose, that's what's happening.",
+   "shot": [
+    "bird",
+    "drip",
+    "RUNNY NOSE"
+   ]
+  },
+  {
+   "text": "Sea turtles have a similar gland near their eyes, so it looks like they're crying salty tears.",
+   "shot": [
+    "bird",
+    "turtle",
+    "SALTY TEARS"
+   ]
+  },
+  {
+   "text": "Ocean fish are always losing water to the salty sea, so they drink it constantly.",
+   "shot": [
+    "bird",
+    "fish",
+    "FISH DRINK"
+   ]
+  },
+  {
+   "text": "Special cells in their gills then pump the extra salt back out into the ocean.",
+   "shot": [
+    "bird",
+    "fish",
+    "GILLS PUMP SALT"
+   ]
+  },
+  {
+   "text": "Seals and dolphins don't have salt glands at all.",
+   "shot": [
+    "bird",
+    "seal",
+    "SEALS"
+   ]
+  },
+  {
+   "text": "Instead they have extremely powerful kidneys, and they get much of their water from the fish they eat.",
+   "shot": [
+    "kidney",
+    "seal",
+    "WATER FROM FOOD"
+   ]
+  },
+  {
+   "text": "Humans never developed any of these tricks, because our ancestors lived near rivers, lakes and springs.",
+   "shot": [
+    "man",
+    "n",
+    "NO SALT GLANDS"
+   ]
+  },
+  {
+   "text": "So we have to use our brains instead.",
+   "shot": [
+    "chap",
+    "7",
+    "THE FIX",
+    "HOW WE BEAT IT"
+   ]
+  },
+  {
+   "text": "Today, people around the world turn seawater into drinking water using desalination.",
+   "shot": [
+    "desal",
+    "plant",
+    "DESALINATION"
+   ]
+  },
+  {
+   "text": "The most common method is reverse osmosis.",
+   "shot": [
+    "desal",
+    "ro",
+    "REVERSE OSMOSIS"
+   ]
+  },
+  {
+   "text": "High pressure forces seawater through a membrane with holes so tiny that water molecules squeeze through, but the salt gets left behind.",
+   "shot": [
+    "desal",
+    "ro",
+    "SALT BLOCKED"
+   ]
+  },
+  {
+   "text": "There are now around sixteen thousand desalination plants on Earth, making roughly ninety five million cubic meters of fresh water every day.",
+   "shot": [
+    "stat",
+    "16,000",
+    "PLANTS WORLDWIDE"
+   ]
+  },
+  {
+   "text": "Countries like Saudi Arabia, Israel and the United Arab Emirates rely on desalination for a big part of their drinking water.",
+   "shot": [
+    "desal",
+    "plant",
+    "DRY COUNTRIES"
+   ]
+  },
+  {
+   "text": "It takes a lot of energy, though, and the leftover super salty brine has to be handled carefully so it does not harm sea life.",
+   "shot": [
+    "desal",
+    "brine",
+    "BRINE"
+   ]
+  },
+  {
+   "text": "And if you're ever stranded, there's a low tech version too.",
+   "shot": [
+    "desal",
+    "still",
+    "SOLAR STILL"
+   ]
+  },
+  {
+   "text": "A solar still uses the sun's heat to evaporate water, leaving the salt behind, and catches the fresh droplets on a plastic sheet.",
+   "shot": [
+    "desal",
+    "still",
+    "SUN DOES THE WORK"
+   ]
+  },
+  {
+   "text": "Survival experts also say to collect rain, ration your water, stay in the shade, and above all, never drink straight from the sea.",
+   "shot": [
+    "sea",
+    "rain",
+    "CATCH THE RAIN"
+   ]
+  },
+  {
+   "text": "So let's recap.",
+   "shot": [
+    "chap",
+    "8",
+    "RECAP",
+    "ONE GULP"
+   ]
+  },
+  {
+   "text": "Seawater is about three and a half percent salt, almost four times saltier than your blood.",
+   "shot": [
+    "bars",
+    "OCEAN",
+    "3.5%",
+    "BLOOD",
+    "0.9%"
+   ]
+  },
+  {
+   "text": "It upsets your stomach, and it pulls water out of your cells by osmosis.",
+   "shot": [
+    "cell",
+    "shrink",
+    "CELLS SHRINK"
+   ]
+  },
+  {
+   "text": "Your kidneys can't make urine salty enough to flush it out, so you lose more water than you drank.",
+   "shot": [
+    "kidney",
+    "limit",
+    "NET LOSS"
+   ]
+  },
+  {
+   "text": "And as the sodium climbs, your brain shrinks, leading to confusion, seizures, and worse.",
+   "shot": [
+    "xr",
+    "brain",
+    "BRAIN DANGER"
+   ]
+  },
+  {
+   "text": "Fish and seabirds survive it with gills and salt glands, but we never got those tools.",
+   "shot": [
+    "bird",
+    "gull",
+    "NOT US"
+   ]
+  },
+  {
+   "text": "A mouthful at the beach is fine, but drinking it to survive is one of the worst things you can do.",
+   "shot": [
+    "sea",
+    "raft",
+    "NEVER DRINK IT"
+   ]
+  },
+  {
+   "text": "The ocean gives us life, oxygen, and food, but its water was never meant for us to drink.",
+   "shot": [
+    "sea",
+    "wide",
+    "WATER EVERYWHERE"
+   ]
+  },
+  {
+   "text": "If you learned something new today, subscribe to AlphaLogics for a new what if every day.",
+   "shot": [
+    "sub"
+   ]
+  },
+  {
+   "text": "And tell me in the comments, which what if should we explore next?",
+   "shot": [
+    "sub"
+   ]
+  }
+ ]
+}
