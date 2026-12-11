@@ -1,0 +1,74 @@
+{
+  "title": "What Happens If You Never Blink?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "American Optometric Association, 'The benefits of blinking' (aoa.org): normal blink rate about 15-20 times a minute; it drops during screen use; blinking spreads tears to keep the eye moist and clean",
+    "Healthline, 'How many times do you blink a day' (healthline.com/health/how-many-times-do-you-blink-a-day): adults blink about 15-20 times a minute; blinking spreads the tear film",
+    "Live Science, 'Why do we blink?' (livescience.com/32189-why-do-we-blink.html): blinking lubricates and cleans the eye",
+    "The cornea has no blood vessels and gets most of its oxygen from the air dissolved in the tear film (e.g. NCBI StatPearls / Bonanno, 'Effects of contact lens-induced hypoxia', PMC3577009 context)",
+    "Tear break-up time: in a healthy eye the tear film stays intact for about 10 seconds or more before dry spots form (Wikipedia 'Tear break-up time'; Univ. of Iowa EyeRounds TBUT)",
+    "Exposure keratopathy: when the eye cannot close, the cornea dries out, causing pain, blurred vision and a higher risk of infection (corneal ulcer) (PMC5033501; EyeWiki)",
+    "Reflex tearing: an irritated, dry eye triggers watery reflex tears",
+    "Patel et al. 1991, 'Effect of visual display unit use on blink rate and tear stability' (PubMed 1766652): blink rate fell from about 18 to about 4 per minute during screen use; Portello 2013 (PubMed 24413278) also found fewer blinks reading on a screen"
+  ],
+  "lines": [
+    {
+      "text": "What happens if you just never blink again?",
+      "caps": "What if *you | *never | *blink again?"
+    },
+    {
+      "text": "Well, right now you blink about fifteen to twenty times a minute,",
+      "caps": "Right *now | you *blink | *15 to 20 | times a *minute"
+    },
+    {
+      "text": "and every single blink is like a tiny windshield wiper,",
+      "caps": "Every *blink | is like a *tiny | *windshield wiper"
+    },
+    {
+      "text": "spreading a thin film of tears across your eye.",
+      "caps": "Spreading a *film | of *tears"
+    },
+    {
+      "text": "That matters, because the clear front of your eye, the cornea, has no blood vessels,",
+      "caps": "That *matters | the *cornea | has *no | blood *vessels"
+    },
+    {
+      "text": "so it drinks its oxygen straight from the air, through those tears.",
+      "caps": "It drinks *oxygen | from the *air | through the *tears"
+    },
+    {
+      "text": "Stop blinking, and in about ten seconds that film starts breaking apart.",
+      "caps": "Stop *blinking | in about *10 seconds | it starts *breaking"
+    },
+    {
+      "text": "Your eyes sting, burn, and flood with tears to fight back.",
+      "caps": "Your eyes *sting | *burn | *flood with tears"
+    },
+    {
+      "text": "Keep them open for hours, and the cornea dries out,",
+      "caps": "Open for *hours | the *cornea | *dries out"
+    },
+    {
+      "text": "your vision goes blurry, and germs get an easy way in.",
+      "caps": "Vision goes *blurry | *germs | get *in"
+    },
+    {
+      "text": "But you're probably half doing it right now,",
+      "caps": "*But you're | *half doing it | right *now"
+    },
+    {
+      "text": "because staring at a screen can cut your blinking by more than half.",
+      "caps": "*Screens | cut your *blinking | by *half"
+    },
+    {
+      "text": "So go on. Blink.",
+      "caps": "So go *on | *Blink.",
+      "gap": 0.2
+    }
+  ]
+}
