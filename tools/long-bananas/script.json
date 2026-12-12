@@ -1,0 +1,857 @@
+{
+ "title": "What If You Ate Only Bananas for a Week? Day by Day",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "USDA FoodData Central, Bananas, raw (1 medium, 118 g: 105 kcal, 1.3 g protein, 0.39 g fat, 27 g carbs, 3.1 g fiber, 14.4 g sugars, 422 mg potassium, 5.9 mg calcium, 0.31 mg iron, 1.2 mg sodium, 0 mcg vitamin B12) https://fdc.nal.usda.gov/",
+  "NIH Office of Dietary Supplements, Potassium fact sheet (AI 3,400 mg men / 2,600 mg women; food potassium not shown to harm healthy people with normal kidney function; excess eliminated in urine; kidney disease and certain medicines raise risk) https://ods.od.nih.gov/factsheets/potassium-consumer/",
+  "University of Groningen radiation protection A-Z, 'Banana equivalent dose' (about 0.1 microsievert; body excretes excess potassium) https://www.rug.nl/education/courses/other-education/radiation-protection/a-z/a-z-data/banana-equivalent-dose",
+  "Nieman DC et al. (2012) Bananas as an energy source during exercise: a metabolomics approach. PLoS ONE 7(5): e37479 (75 km cycling trial, half banana every 15 min vs 6% carbohydrate drink, same performance) https://doi.org/10.1371/journal.pone.0037479",
+  "Dietary Guidelines for Americans 2020-2025 (fiber 14 g per 1,000 kcal, about 28-34 g/day; calcium about 1,000 mg/day for adults); National Academies DRI: protein RDA 0.8 g/kg (56 g for 70 kg)",
+  "American Society for Microbiology, 'Clone Wars: How Fusarium Fungi Control the Banana Industry' (2021) (Gros Michel commercially extinct by Panama disease in the 1950s; Cavendish clones; TR4 in Asia, Africa, Australia, South America; no effective treatment, survives in soil for years) https://asm.org/articles/2021/june/clone-wars-how-fusarium-fungi-control-the-banana-i",
+  "Rolls BJ, Rolls ET et al. (1981) Sensory specific satiety in man. Physiology & Behavior 27:137-142",
+  "Encyclopaedia Britannica, 'Banana' (the plant is a giant herbaceous plant; the fruit is botanically a berry); Harvard T.H. Chan School of Public Health, 'Bananas' (ripening converts starch to sugars; green bananas contain resistant starch)",
+  "Raichle & Gusnard (2002) PNAS: the brain uses about 20% of the body's energy; glucose is its main fuel",
+  "US EPA, Radiation sources and doses (a cross-country flight gives roughly 35 microsieverts)"
+ ],
+ "lines": [
+  {
+   "text": "Imagine waking up tomorrow and finding out that, for the next seven days, the only thing you are allowed to eat is bananas.",
+   "shot": [
+    "ban",
+    "bunch",
+    "7 DAYS"
+   ]
+  },
+  {
+   "text": "Breakfast, bananas. Lunch, bananas. Dinner, a big plate of bananas.",
+   "shot": [
+    "ban",
+    "plate",
+    "ONLY BANANAS"
+   ]
+  },
+  {
+   "text": "It sounds like a joke, but people actually try diets like this, and the banana is one of the healthiest snacks on the planet.",
+   "shot": [
+    "man",
+    "grin",
+    "HEALTHY, RIGHT?"
+   ]
+  },
+  {
+   "text": "So what really happens inside your body, day by day, when bananas are all you have?",
+   "shot": [
+    "xr",
+    "body",
+    "DAY BY DAY"
+   ]
+  },
+  {
+   "text": "By the end of this video, you will know which part of you gets louder, which part runs low, and why the banana itself might be in more danger than you are.",
+   "shot": [
+    "man",
+    "point",
+    "STAY TO THE END"
+   ]
+  },
+  {
+   "text": "Let's start with some simple math.",
+   "shot": [
+    "chap",
+    "1",
+    "THE MATH",
+    "DAY ONE"
+   ]
+  },
+  {
+   "text": "One medium banana has about one hundred and five calories.",
+   "shot": [
+    "ban",
+    "one",
+    "105 CALORIES"
+   ]
+  },
+  {
+   "text": "A typical adult needs somewhere around two thousand calories a day just to keep going.",
+   "shot": [
+    "stat",
+    "2,000",
+    "CALORIES A DAY"
+   ]
+  },
+  {
+   "text": "So to get through a single day, you would need to eat about twenty bananas.",
+   "shot": [
+    "ban",
+    "pile",
+    "20",
+    "BANANAS A DAY"
+   ]
+  },
+  {
+   "text": "That is a banana roughly every forty five minutes from the moment you wake up.",
+   "shot": [
+    "clock",
+    "EVERY 45 MIN"
+   ]
+  },
+  {
+   "text": "Over a whole week, that adds up to around one hundred and forty bananas, or roughly sixteen kilograms of fruit.",
+   "shot": [
+    "stat",
+    "140",
+    "BANANAS IN A WEEK"
+   ]
+  },
+  {
+   "text": "Just peeling them all would take you a good part of an afternoon, and your trash can would be overflowing with skins.",
+   "shot": [
+    "ban",
+    "peels",
+    "140 PEELS"
+   ]
+  },
+  {
+   "text": "And on day one, honestly, you might feel great.",
+   "shot": [
+    "man",
+    "wide",
+    "DAY ONE: GREAT"
+   ]
+  },
+  {
+   "text": "Twenty bananas deliver around two hundred milligrams of vitamin C, more than double what you need, plus a big dose of vitamin B six.",
+   "shot": [
+    "bars",
+    "NEED",
+    "90 MG",
+    "YOU GET",
+    "206 MG"
+   ]
+  },
+  {
+   "text": "Bananas are sweet, soft, easy to digest, and they come in their own wrapper.",
+   "shot": [
+    "ban",
+    "peel",
+    "NATURE'S SNACK"
+   ]
+  },
+  {
+   "text": "But the first thing your body notices is not the taste, it is the sugar.",
+   "shot": [
+    "ban",
+    "sugar",
+    "THE SUGAR"
+   ]
+  },
+  {
+   "text": "Each medium banana carries about fourteen grams of sugar, mostly glucose, fructose and sucrose.",
+   "shot": [
+    "ban",
+    "sugar",
+    "14 G EACH"
+   ]
+  },
+  {
+   "text": "Twenty of them gives you nearly three hundred grams of sugar in a single day.",
+   "shot": [
+    "stat",
+    "~290 G",
+    "SUGAR PER DAY"
+   ]
+  },
+  {
+   "text": "Now, this is not the same as eating three hundred grams of candy, because the sugar comes packed with water and fiber, which slows it down.",
+   "shot": [
+    "bars",
+    "CANDY",
+    "FAST",
+    "BANANA",
+    "SLOWER"
+   ]
+  },
+  {
+   "text": "How fast it hits your blood depends a lot on how ripe the banana is.",
+   "shot": [
+    "ban",
+    "ripe",
+    "RIPENESS MATTERS"
+   ]
+  },
+  {
+   "text": "A green banana is mostly starch, and as it ripens, enzymes turn most of that starch into sugar.",
+   "shot": [
+    "ban",
+    "ripe",
+    "STARCH TO SUGAR"
+   ]
+  },
+  {
+   "text": "That is why a spotty brown banana tastes so much sweeter than a green one.",
+   "shot": [
+    "ban",
+    "spotty",
+    "SWEETER"
+   ]
+  },
+  {
+   "text": "Your pancreas answers each meal by releasing insulin, the hormone that moves sugar out of your blood and into your cells.",
+   "shot": [
+    "xr",
+    "stomach",
+    "INSULIN"
+   ]
+  },
+  {
+   "text": "Eat a very ripe banana on an empty stomach, and you may feel a quick lift, followed a while later by a small dip that leaves you reaching for the next one.",
+   "shot": [
+    "ban",
+    "sugar",
+    "LIFT, THEN DIP"
+   ]
+  },
+  {
+   "text": "For your brain, this is actually good news.",
+   "shot": [
+    "xr",
+    "brain",
+    "BRAIN FUEL"
+   ]
+  },
+  {
+   "text": "Your brain burns around a fifth of your body's energy, and glucose is its favorite fuel.",
+   "shot": [
+    "stat",
+    "20%",
+    "OF YOUR ENERGY"
+   ]
+  },
+  {
+   "text": "In fact, scientists once tested bananas on trained cyclists during a seventy five kilometer race.",
+   "shot": [
+    "run",
+    "75 KM RACE"
+   ]
+  },
+  {
+   "text": "Riders who ate half a banana every fifteen minutes performed just as well as riders drinking a sports drink.",
+   "shot": [
+    "bars",
+    "BANANA",
+    "SAME",
+    "SPORTS DRINK",
+    "SAME"
+   ]
+  },
+  {
+   "text": "So for quick energy, the banana is a champion.",
+   "shot": [
+    "truth",
+    "Bananas are great fast fuel"
+   ]
+  },
+  {
+   "text": "Day two is when your gut starts to have opinions.",
+   "shot": [
+    "chap",
+    "2",
+    "THE FIBER FLOOD",
+    "DAY TWO"
+   ]
+  },
+  {
+   "text": "A medium banana has about three grams of fiber.",
+   "shot": [
+    "ban",
+    "one",
+    "3 G FIBER"
+   ]
+  },
+  {
+   "text": "Twenty bananas means more than sixty grams of fiber a day, roughly double what most health guidelines suggest.",
+   "shot": [
+    "bars",
+    "YOU NEED",
+    "30 G",
+    "YOU GET",
+    "62 G"
+   ]
+  },
+  {
+   "text": "Fiber is the part of a plant that your own body cannot digest, so it travels all the way down to your large intestine.",
+   "shot": [
+    "gut",
+    "FIBER TRAVELS DOWN"
+   ]
+  },
+  {
+   "text": "Down there, trillions of bacteria are waiting, and they absolutely love it.",
+   "shot": [
+    "ban",
+    "microbes",
+    "GUT BACTERIA"
+   ]
+  },
+  {
+   "text": "They ferment the fiber and produce useful compounds called short chain fatty acids, which feed the cells lining your colon.",
+   "shot": [
+    "ban",
+    "microbes",
+    "GOOD STUFF"
+   ]
+  },
+  {
+   "text": "But fermentation also makes gas, and lots of it.",
+   "shot": [
+    "man",
+    "sick",
+    "BLOATED"
+   ]
+  },
+  {
+   "text": "If your normal diet is low in fiber, a sudden jump like this can bring bloating, cramps and a lot of trips to the bathroom.",
+   "shot": [
+    "warn",
+    "Bloating and cramps"
+   ]
+  },
+  {
+   "text": "Greener bananas also contain resistant starch, which dodges digestion and feeds those same bacteria even more.",
+   "shot": [
+    "ban",
+    "green",
+    "RESISTANT STARCH"
+   ]
+  },
+  {
+   "text": "Over a few days, your gut bacteria actually start to shift, as the species that love banana fiber multiply.",
+   "shot": [
+    "ban",
+    "microbes",
+    "BACTERIA SHIFT"
+   ]
+  },
+  {
+   "text": "So your gut gets busier, noisier, and very, very regular.",
+   "shot": [
+    "xr",
+    "gut",
+    "VERY REGULAR"
+   ]
+  },
+  {
+   "text": "By day three, you may start to wonder about a famous banana fact.",
+   "shot": [
+    "chap",
+    "3",
+    "THE POTASSIUM PANIC",
+    "DAY THREE"
+   ]
+  },
+  {
+   "text": "Bananas are packed with potassium, about four hundred and twenty milligrams in each one.",
+   "shot": [
+    "ban",
+    "k",
+    "422 MG POTASSIUM"
+   ]
+  },
+  {
+   "text": "Twenty bananas gives you around eight thousand four hundred milligrams a day.",
+   "shot": [
+    "bars",
+    "ADULT NEEDS",
+    "3,400 MG",
+    "YOU GET",
+    "8,400 MG"
+   ]
+  },
+  {
+   "text": "That is more than double the amount health agencies recommend for adults.",
+   "shot": [
+    "stat",
+    "2\u00d7 +",
+    "THE RECOMMENDATION"
+   ]
+  },
+  {
+   "text": "And you may have heard that too much potassium can stop your heart.",
+   "shot": [
+    "myth",
+    "Bananas can stop your heart"
+   ]
+  },
+  {
+   "text": "It is true that very high potassium levels in the blood can disturb your heartbeat.",
+   "shot": [
+    "heart",
+    "HEART RHYTHM"
+   ]
+  },
+  {
+   "text": "In hospitals, doctors watch for muscle weakness and an irregular pulse in patients whose kidneys cannot get rid of it.",
+   "shot": [
+    "xr",
+    "heart",
+    "IRREGULAR PULSE"
+   ]
+  },
+  {
+   "text": "But here is the surprise: if your kidneys are healthy, they simply flush the extra potassium out in your urine.",
+   "shot": [
+    "kidney",
+    "kflush",
+    "KIDNEYS FLUSH IT"
+   ]
+  },
+  {
+   "text": "According to the National Institutes of Health, potassium from food has not been shown to harm healthy people with normal kidney function.",
+   "shot": [
+    "truth",
+    "Food potassium is safe for healthy kidneys"
+   ]
+  },
+  {
+   "text": "The real warning is for people with kidney disease or on certain medicines, who do need to watch their potassium carefully.",
+   "shot": [
+    "warn",
+    "Kidney disease? Ask a doctor"
+   ]
+  },
+  {
+   "text": "And then there is the other famous banana fact: bananas are radioactive.",
+   "shot": [
+    "ban",
+    "geiger",
+    "RADIOACTIVE?"
+   ]
+  },
+  {
+   "text": "This one is actually true.",
+   "shot": [
+    "man",
+    "shock",
+    "IT'S TRUE"
+   ]
+  },
+  {
+   "text": "A tiny fraction of all potassium is a natural radioactive form called potassium forty.",
+   "shot": [
+    "ban",
+    "geiger",
+    "POTASSIUM-40"
+   ]
+  },
+  {
+   "text": "Eating one banana gives you a dose of about one tenth of a microsievert, so small that scientists jokingly use it as a unit called the banana equivalent dose.",
+   "shot": [
+    "stat",
+    "0.1 \u00b5Sv",
+    "ONE BANANA DOSE"
+   ]
+  },
+  {
+   "text": "And because your body keeps its potassium level steady and pees out the extra, the radioactive potassium does not build up either.",
+   "shot": [
+    "kidney",
+    "kflush",
+    "NO BUILD-UP"
+   ]
+  },
+  {
+   "text": "A cross country flight exposes you to far more radiation than a whole week of bananas.",
+   "shot": [
+    "ban",
+    "plane",
+    "FLIGHT WINS"
+   ]
+  },
+  {
+   "text": "By days four and five, the bigger problem is not what bananas have. It is what they are missing.",
+   "shot": [
+    "chap",
+    "4",
+    "WHAT'S MISSING",
+    "DAYS FOUR AND FIVE"
+   ]
+  },
+  {
+   "text": "Start with protein.",
+   "shot": [
+    "ban",
+    "one",
+    "PROTEIN?"
+   ]
+  },
+  {
+   "text": "Each banana has just over one gram, so twenty bananas give you about twenty six grams a day.",
+   "shot": [
+    "bars",
+    "YOU NEED",
+    "56 G",
+    "YOU GET",
+    "26 G"
+   ]
+  },
+  {
+   "text": "An average seventy kilogram adult needs around fifty six, so you are getting less than half.",
+   "shot": [
+    "stat",
+    "< HALF",
+    "YOUR PROTEIN"
+   ]
+  },
+  {
+   "text": "Your body keeps rebuilding muscle, skin, enzymes and immune cells every single day, and it needs protein to do that.",
+   "shot": [
+    "xr",
+    "body",
+    "CONSTANT REPAIR"
+   ]
+  },
+  {
+   "text": "Run short, and it starts borrowing amino acids from its own muscle tissue.",
+   "shot": [
+    "man",
+    "tired",
+    "MUSCLE BORROWED"
+   ]
+  },
+  {
+   "text": "One week will not make you waste away, but you may feel weaker and hungrier than you expected.",
+   "shot": [
+    "man",
+    "tired",
+    "WEAKER, HUNGRIER"
+   ]
+  },
+  {
+   "text": "Then there is fat.",
+   "shot": [
+    "ban",
+    "one",
+    "FAT?"
+   ]
+  },
+  {
+   "text": "Twenty bananas give you only about eight grams of fat, and your body needs some fat to absorb vitamins A, D, E and K.",
+   "shot": [
+    "bars",
+    "TYPICAL DAY",
+    "~70 G",
+    "BANANA DAY",
+    "8 G"
+   ]
+  },
+  {
+   "text": "Calcium is low too, only about one hundred and twenty milligrams, when most adults need around one thousand.",
+   "shot": [
+    "bars",
+    "YOU NEED",
+    "1,000 MG",
+    "YOU GET",
+    "~120 MG"
+   ]
+  },
+  {
+   "text": "Bananas also contain almost no vitamin B twelve, very little iron and barely any sodium.",
+   "shot": [
+    "ban",
+    "missing",
+    "ALMOST ZERO"
+   ]
+  },
+  {
+   "text": "Iron is a big one, because your red blood cells use it to carry oxygen, and twenty bananas give only about six milligrams, well below what many women need.",
+   "shot": [
+    "blood",
+    "IRON: LOW"
+   ]
+  },
+  {
+   "text": "The good news is that your body keeps reserves of many of these, so for one week, healthy people mostly run on their savings.",
+   "shot": [
+    "truth",
+    "Your body has reserves"
+   ]
+  },
+  {
+   "text": "Your bones have a calcium bank, your liver stores vitamin B twelve for years, and your kidneys hold on tightly to sodium when it runs low.",
+   "shot": [
+    "kidney",
+    "filter",
+    "THE BODY'S SAVINGS"
+   ]
+  },
+  {
+   "text": "But if you sweat a lot, for example during hard exercise in the heat, that tiny sodium intake could leave you dizzy and drained.",
+   "shot": [
+    "man",
+    "dizzy",
+    "LOW SODIUM"
+   ]
+  },
+  {
+   "text": "And here is a sneaky one: bananas are bulky.",
+   "shot": [
+    "ban",
+    "pile",
+    "20",
+    "SO MUCH FOOD"
+   ]
+  },
+  {
+   "text": "Twenty of them weigh more than two kilograms, and your stomach has to stretch to fit all that fruit, which leaves you feeling stuffed one hour and hungry again the next.",
+   "shot": [
+    "xr",
+    "stomach",
+    "STRETCHED"
+   ]
+  },
+  {
+   "text": "By day six, the strangest change might be happening in your head.",
+   "shot": [
+    "chap",
+    "5",
+    "BANANA FATIGUE",
+    "DAY SIX"
+   ]
+  },
+  {
+   "text": "Scientists call it sensory specific satiety.",
+   "shot": [
+    "stat",
+    "SATIETY",
+    "SENSORY-SPECIFIC"
+   ]
+  },
+  {
+   "text": "The more you eat of one single food, the less pleasant that food becomes, even while other foods still look delicious.",
+   "shot": [
+    "ban",
+    "fade",
+    "LESS TASTY"
+   ]
+  },
+  {
+   "text": "It is the reason you can feel totally full after dinner and still find room for dessert.",
+   "shot": [
+    "ban",
+    "dessert",
+    "ROOM FOR DESSERT"
+   ]
+  },
+  {
+   "text": "Your brain uses this trick to push you toward variety, because variety is how humans get all the nutrients they need.",
+   "shot": [
+    "xr",
+    "brain",
+    "VARIETY = NUTRIENTS"
+   ]
+  },
+  {
+   "text": "So by day six, the twentieth banana of the day can feel like a real chore, and cravings for salty, fatty food get loud.",
+   "shot": [
+    "man",
+    "sick",
+    "CRAVINGS"
+   ]
+  },
+  {
+   "text": "Even the smell of a banana can start to put you off, and that is your brain doing its job.",
+   "shot": [
+    "man",
+    "sick",
+    "NOT ANOTHER ONE"
+   ]
+  },
+  {
+   "text": "Many people quit right here, simply because they cannot face another banana.",
+   "shot": [
+    "ban",
+    "pile",
+    "20",
+    "NOT AGAIN"
+   ]
+  },
+  {
+   "text": "If you do make it to day seven, you will probably have lost a little weight, mostly because it is so hard to eat enough bananas.",
+   "shot": [
+    "cal",
+    "7",
+    "FINAL DAY"
+   ]
+  },
+  {
+   "text": "Some of that is water, and some may be muscle, which is not the kind of weight loss you want.",
+   "shot": [
+    "man",
+    "tired",
+    "NOT FAT LOSS"
+   ]
+  },
+  {
+   "text": "And the moment you go back to normal food, much of that weight usually comes straight back.",
+   "shot": [
+    "man",
+    "n",
+    "IT COMES BACK"
+   ]
+  },
+  {
+   "text": "But here is the twist: the banana might be in more danger than you.",
+   "shot": [
+    "chap",
+    "6",
+    "THE BANANA'S SECRET",
+    "THE TWIST"
+   ]
+  },
+  {
+   "text": "Botanically, a banana is a berry, and the banana plant is not really a tree at all, but a giant herb.",
+   "shot": [
+    "ban",
+    "plant",
+    "A GIANT HERB"
+   ]
+  },
+  {
+   "text": "Almost all bananas sold in supermarkets around the world are one variety, called the Cavendish.",
+   "shot": [
+    "ban",
+    "clone",
+    "CAVENDISH"
+   ]
+  },
+  {
+   "text": "They have no real seeds, so growers plant cuttings, which makes nearly every Cavendish plant a genetic clone of the others.",
+   "shot": [
+    "ban",
+    "clone",
+    "ALL CLONES"
+   ]
+  },
+  {
+   "text": "That is a big problem when a disease shows up.",
+   "shot": [
+    "warn",
+    "One disease could hit them all"
+   ]
+  },
+  {
+   "text": "In the nineteen fifties, a soil fungus called Panama disease wiped out the banana everyone used to eat, the Gros Michel.",
+   "shot": [
+    "ban",
+    "wilt",
+    "1950S: WIPED OUT"
+   ]
+  },
+  {
+   "text": "Today a new strain, called Tropical Race Four, attacks the Cavendish, and it has spread across Asia, Africa, Australia and South America.",
+   "shot": [
+    "ban",
+    "wilt",
+    "TROPICAL RACE 4"
+   ]
+  },
+  {
+   "text": "There is no cure, and the fungus can survive in the soil for years, so scientists are racing to breed or engineer bananas that can resist it.",
+   "shot": [
+    "ban",
+    "lab",
+    "RACE FOR A CURE"
+   ]
+  },
+  {
+   "text": "Researchers are testing wild banana relatives, new hybrids and even gene edited plants, hoping to find one that tastes good and survives.",
+   "shot": [
+    "ban",
+    "lab",
+    "NEW BANANAS"
+   ]
+  },
+  {
+   "text": "So enjoy them while you can, just not all twenty a day.",
+   "shot": [
+    "ban",
+    "bunch",
+    "ENJOY THEM"
+   ]
+  },
+  {
+   "text": "Let's recap your banana week.",
+   "shot": [
+    "chap",
+    "7",
+    "THE RECAP",
+    "SEVEN DAYS"
+   ]
+  },
+  {
+   "text": "Day one, quick energy and plenty of sugar.",
+   "shot": [
+    "ban",
+    "sugar",
+    "DAY 1: ENERGY"
+   ]
+  },
+  {
+   "text": "Days two and three, a fiber flood that makes your gut bacteria very happy and you a little bloated.",
+   "shot": [
+    "gut",
+    "DAYS 2-3: FIBER"
+   ]
+  },
+  {
+   "text": "The potassium and the radiation sound scary, but healthy kidneys handle both.",
+   "shot": [
+    "kidney",
+    "kflush",
+    "SAFE KIDNEYS"
+   ]
+  },
+  {
+   "text": "The real issue is what is missing: protein, fat, calcium and vitamin B twelve.",
+   "shot": [
+    "ban",
+    "missing",
+    "WHAT'S MISSING"
+   ]
+  },
+  {
+   "text": "And by the end of the week, your own brain is begging you for something else.",
+   "shot": [
+    "xr",
+    "brain",
+    "BEGGING FOR VARIETY"
+   ]
+  },
+  {
+   "text": "Bananas are a fantastic part of a diet, they just make a terrible whole diet.",
+   "shot": [
+    "truth",
+    "Great food, terrible whole diet"
+   ]
+  },
+  {
+   "text": "So what would you last longer on, bananas or something else? Tell me in the comments.",
+   "shot": [
+    "man",
+    "point",
+    "COMMENT BELOW"
+   ]
+  },
+  {
+   "text": "And if you want a new what if every single day, subscribe to AlphaLogics.",
+   "shot": [
+    "sub"
+   ]
+  }
+ ]
+}
