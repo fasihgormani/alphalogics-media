@@ -1,0 +1,51 @@
+{
+ "title": "What Happens If You Eat Too Much Salt in One Day?",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.24,
+ "music": "tension",
+ "sources": [
+  "WHO fact sheet 'Sodium reduction' (who.int/news-room/fact-sheets/detail/salt-reduction): adults should eat less than 5 g of salt a day; the global average is about 10.8 g; too much sodium raises blood pressure and the risk of heart disease and stroke",
+  "USDA FoodData Central: one pack of instant ramen has roughly 1,500-1,900 mg sodium (about 4-5 g salt), a whole frozen pizza roughly 2,000-3,000 mg sodium (5-7.5 g salt), a bag of chips a few hundred mg more, so together easily 10 g of salt",
+  "StatPearls (NCBI), 'Physiology, Osmoreceptors': osmoreceptors in the hypothalamus sense rising blood sodium/osmolality and trigger thirst and ADH release so the body keeps water",
+  "Houston Methodist, 'What happens if you eat too much salt?' (2022): short term, salt makes you thirsty, makes the body hold extra water (bloating, puffiness) and can raise blood pressure temporarily",
+  "Healthline, 'What happens if you eat too much salt?': water retention shows as swelling/puffiness in hands, feet and face; the kidneys excrete the excess sodium in urine; occasional high-salt meals are not a big concern for healthy people but a long-term high-salt diet raises blood pressure and strains the heart"
+ ],
+ "lines": [
+  {
+   "text": "What happens if you eat way too much salt in one day?",
+   "caps": "What *happens | if you eat | way too much | *salt?"
+  },
+  {
+   "text": "Well, chips, instant noodles and a pizza can easily add up to ten grams of salt, double the daily limit.",
+   "caps": "*Chips | instant *noodles | and a *pizza | *ten grams | of salt | *double | the daily *limit"
+  },
+  {
+   "text": "That salt soaks into your blood, so your brain switches on a strong thirst.",
+   "caps": "That salt | soaks into | your *blood | your *brain | switches on | a strong *thirst"
+  },
+  {
+   "text": "Your body also holds on to extra water to dilute it, so your blood pressure goes up for a while.",
+   "caps": "Your body | *holds on | to extra *water | your blood | *pressure | goes *up"
+  },
+  {
+   "text": "That trapped water is why your face and fingers look puffy the next morning.",
+   "caps": "That *trapped | water | is why | your *face | and fingers | look *puffy"
+  },
+  {
+   "text": "Then your kidneys work overtime, flushing the extra salt out in your urine.",
+   "caps": "Your *kidneys | work *overtime | *flushing | the extra | salt *out"
+  },
+  {
+   "text": "One salty day won't hurt a healthy body, but a salty diet every day keeps that pressure high and strains your heart.",
+   "caps": "One salty *day | won't *hurt | a healthy body | but *every | *day | keeps that | *pressure | *high | and strains | your *heart"
+  },
+  {
+   "text": "So next time you crave chips, grab a glass of water too.",
+   "caps": "Next time | you crave *chips | grab a glass | of *water | *too",
+   "gap": 0.2
+  }
+ ]
+}
