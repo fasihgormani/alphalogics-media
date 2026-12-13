@@ -1,0 +1,769 @@
+{
+ "title": "What Happens If You Hold In a Sneeze? Second by Second",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Yang et al. (2018) Spontaneous perforation of the pharynx after sneeze while blocking nose and mouth (34-year-old man, Leicester Royal Infirmary; subcutaneous emphysema, pneumomediastinum; nil by mouth, tube feeding ~7 days). BMJ Case Reports. Reported by NPR https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/",
+  "Mistry et al. (2023) Tracheal perforation after suppressing a sneeze (Dundee; 2x2 mm tear between C3 and C4, surgical emphysema, conservative treatment, healed on CT at 5 weeks; pressure in upper airway may exceed a normal sneeze more than 20 times). BMJ Case Reports, Dec 2023. Reported by Live Science https://www.livescience.com/health/in-worlds-1st-known-case-man-tears-windpipe-from-holding-sneeze",
+  "Tang JW et al. (2013) Qualitative real-time schlieren and shadowgraph imaging of human exhaled airflows (sneeze max ~4.5 m/s). PLoS ONE 8(6): e21392; Popular Science 'How forceful is a sneeze?' https://www.popsci.com/science/article/2013-08/fyi-how-forceful-sneeze/",
+  "Bourouiba L, Dehandschoewercker E, Bush JWM (2014) Violent expiratory events: on coughing and sneezing. J Fluid Mech 745:537-563 (Scientific American summary https://www.scientificamerican.com/article/sneezes-travel-even-farther-than-we-thought/); Bourouiba L (2020) Turbulent gas clouds and respiratory pathogen emissions. JAMA 323(18):1837-1838 (cloud up to 7-8 m)",
+  "Cleveland Clinic, 'Does your heart stop when you sneeze?' (no; rhythm briefly changes) https://health.clevelandclinic.org/does-your-heart-stop-when-you-sneeze/",
+  "Cleveland Clinic / Scientific American, photic sneeze reflex (about 10-35% of people, often inherited) https://health.clevelandclinic.org/why-does-the-sun-cause-me-to-sneeze",
+  "Songu M, Cingi C (2009) Sneeze reflex: facts and fiction. Ther Adv Respir Dis 3(3):131-141 (trigeminal afferents, brainstem sneeze centre, phases of the reflex, eyelid closure, REM sleep suppression)",
+  "Guinness World Records, Longest sneezing fit: Donna Griffiths (UK), 976 days from 13 January 1981",
+  "CDC, Coughing and sneezing hygiene (cover with a tissue or upper sleeve/elbow, wash hands) https://www.cdc.gov/hygiene/about/coughing-and-sneezing.html"
+ ],
+ "lines": [
+  {
+   "text": "You feel it coming. Your eyes water, your nose tingles, and your chest takes a deep, shaky breath.",
+   "shot": [
+    "sn",
+    "tickle",
+    "AH... AH..."
+   ]
+  },
+  {
+   "text": "But you are in a quiet meeting, or a library, or a cinema, so you do what millions of people do every day.",
+   "shot": [
+    "man",
+    "shock",
+    "NOT NOW!"
+   ]
+  },
+  {
+   "text": "You pinch your nose, clamp your mouth shut, and swallow the sneeze.",
+   "shot": [
+    "sn",
+    "pinch",
+    "HOLD IT IN"
+   ]
+  },
+  {
+   "text": "It feels polite, and it feels harmless.",
+   "shot": [
+    "man",
+    "smirk",
+    "NO BIG DEAL?"
+   ]
+  },
+  {
+   "text": "But in that split second, a blast of air that was built to leave your body has nowhere to go.",
+   "shot": [
+    "sn",
+    "press",
+    "NOWHERE TO GO"
+   ]
+  },
+  {
+   "text": "Doctors have seen it tear a hole in a man's throat, and rip the windpipe of another.",
+   "shot": [
+    "sn",
+    "throat",
+    "REAL CASES"
+   ]
+  },
+  {
+   "text": "So today, we follow a single sneeze, step by step, and find out exactly what happens when you hold it in.",
+   "shot": [
+    "stat",
+    "1 SNEEZE",
+    "STEP BY STEP"
+   ]
+  },
+  {
+   "text": "And by the end, you will know why a soft puff of air, moving no faster than a bicycle, can still be strong enough to do real damage.",
+   "shot": [
+    "man",
+    "wide",
+    "REAL DAMAGE?"
+   ]
+  },
+  {
+   "text": "Chapter one, the trigger.",
+   "shot": [
+    "chap",
+    "1",
+    "THE TRIGGER",
+    "WHY WE SNEEZE"
+   ]
+  },
+  {
+   "text": "A sneeze is not something you decide to do.",
+   "shot": [
+    "man",
+    "point",
+    "A REFLEX"
+   ]
+  },
+  {
+   "text": "It starts when something tiny lands on the lining inside your nose, like dust, pollen, pepper, pet hair, or a virus.",
+   "shot": [
+    "sn",
+    "nose",
+    "IRRITANTS IN"
+   ]
+  },
+  {
+   "text": "That lining is packed with nerve endings from a big nerve in your face, called the trigeminal nerve.",
+   "shot": [
+    "sn",
+    "nerve",
+    "TRIGEMINAL NERVE"
+   ]
+  },
+  {
+   "text": "When those nerve endings get irritated, they fire a signal straight to your brainstem, the oldest, most automatic part of your brain.",
+   "shot": [
+    "sn",
+    "brainstem",
+    "BRAINSTEM"
+   ]
+  },
+  {
+   "text": "Deep in there sits a cluster of cells that scientists call the sneeze centre.",
+   "shot": [
+    "sn",
+    "center",
+    "SNEEZE CENTRE"
+   ]
+  },
+  {
+   "text": "Once it decides that a sneeze is happening, it runs a program that dozens of muscles follow, all in the right order, without asking you.",
+   "shot": [
+    "sn",
+    "chain",
+    "AUTOPILOT"
+   ]
+  },
+  {
+   "text": "First, you breathe in deeply, which is that famous, slow ah, ah, ah.",
+   "shot": [
+    "sn",
+    "inhale",
+    "BIG BREATH IN"
+   ]
+  },
+  {
+   "text": "Then the opening at the top of your windpipe snaps shut, and the muscles of your chest and belly squeeze hard against it.",
+   "shot": [
+    "sn",
+    "glottis",
+    "LOCKED TIGHT"
+   ]
+  },
+  {
+   "text": "Pressure builds up in your lungs, like a shaken bottle with the cap still on.",
+   "shot": [
+    "sn",
+    "bottle",
+    "PRESSURE BUILDS"
+   ]
+  },
+  {
+   "text": "Your eyes close on their own, your tongue rises to the roof of your mouth, and then the lock bursts open.",
+   "shot": [
+    "man",
+    "tired",
+    "EYES CLOSE"
+   ]
+  },
+  {
+   "text": "Air rushes up and out, through your nose and your mouth, carrying the irritant away with it.",
+   "shot": [
+    "sn",
+    "burst",
+    "ACHOO!"
+   ]
+  },
+  {
+   "text": "The whole thing takes less than a second, and its only job is to clean out your nose.",
+   "shot": [
+    "clock",
+    "UNDER 1 SECOND"
+   ]
+  },
+  {
+   "text": "And if the first blast does not clear the problem, your body simply loads up and fires again, which is why sneezes so often come in twos and threes.",
+   "shot": [
+    "sn",
+    "burst",
+    "AND AGAIN!"
+   ]
+  },
+  {
+   "text": "Chapter two, how powerful is a sneeze?",
+   "shot": [
+    "chap",
+    "2",
+    "THE BLAST",
+    "HOW POWERFUL?"
+   ]
+  },
+  {
+   "text": "You might have heard that a sneeze leaves your face at one hundred miles per hour, faster than a car on the motorway.",
+   "shot": [
+    "myth",
+    "100 MPH SNEEZE"
+   ]
+  },
+  {
+   "text": "That number gets repeated everywhere, but it was an old estimate, worked out from the size of droplets, and nobody had measured it directly.",
+   "shot": [
+    "sn",
+    "oldbook",
+    "AN OLD GUESS"
+   ]
+  },
+  {
+   "text": "When researchers finally filmed sneezes with high speed cameras in two thousand thirteen, the fastest air came out at about four and a half metres per second.",
+   "shot": [
+    "sn",
+    "camera",
+    "HIGH SPEED CAMERA"
+   ]
+  },
+  {
+   "text": "That is roughly ten miles per hour, about as fast as a cough.",
+   "shot": [
+    "bars",
+    "MYTH",
+    "100 MPH",
+    "REAL",
+    "10 MPH"
+   ]
+  },
+  {
+   "text": "But speed is not the whole story.",
+   "shot": [
+    "man",
+    "point",
+    "BUT WAIT"
+   ]
+  },
+  {
+   "text": "A sneeze pushes out a warm, wet cloud of gas, and that cloud carries tiny droplets much further than their own weight would let them fly.",
+   "shot": [
+    "sn",
+    "cloud",
+    "A GAS CLOUD"
+   ]
+  },
+  {
+   "text": "In high speed video, those droplets look like a spray of glitter, fanning out of the nose and mouth and drifting across the room.",
+   "shot": [
+    "sn",
+    "germs",
+    "SPRAY OF DROPLETS"
+   ]
+  },
+  {
+   "text": "Scientists at M I T found that small droplets can ride that cloud for metres, and later measurements suggested up to seven or eight metres in still indoor air.",
+   "shot": [
+    "sn",
+    "ruler",
+    "UP TO ~8 M"
+   ]
+  },
+  {
+   "text": "Some estimates say one big sneeze can release tens of thousands of droplets, and if you are sick, many of them can carry germs.",
+   "shot": [
+    "sn",
+    "germs",
+    "THOUSANDS OF DROPLETS"
+   ]
+  },
+  {
+   "text": "So the urge to stop a sneeze in public makes sense. You are trying to be kind to the people around you.",
+   "shot": [
+    "man",
+    "grin",
+    "BEING POLITE"
+   ]
+  },
+  {
+   "text": "The question is how you do it.",
+   "shot": [
+    "man",
+    "point",
+    "BUT HOW?"
+   ]
+  },
+  {
+   "text": "Chapter three, the hold.",
+   "shot": [
+    "chap",
+    "3",
+    "THE HOLD",
+    "PINCH AND CLAMP"
+   ]
+  },
+  {
+   "text": "Let's say you pinch your nostrils and press your lips together at the exact moment the sneeze fires.",
+   "shot": [
+    "sn",
+    "pinch",
+    "NOSE + MOUTH SHUT"
+   ]
+  },
+  {
+   "text": "Your brainstem does not know you have changed the plan. The muscles still squeeze, and the lock at the top of your windpipe still bursts open.",
+   "shot": [
+    "sn",
+    "glottis",
+    "STILL SQUEEZING"
+   ]
+  },
+  {
+   "text": "But now the air hits a dead end.",
+   "shot": [
+    "sn",
+    "deadend",
+    "DEAD END"
+   ]
+  },
+  {
+   "text": "Think of it like putting your thumb over the end of a garden hose while the tap is still running at full power.",
+   "shot": [
+    "sn",
+    "hose",
+    "LIKE A GARDEN HOSE"
+   ]
+  },
+  {
+   "text": "Some people try to hold their breath or squeeze their throat instead, but the force of the sneeze has not gone away. It has only been bottled up.",
+   "shot": [
+    "sn",
+    "bottle",
+    "BOTTLED UP"
+   ]
+  },
+  {
+   "text": "In a normal sneeze, that pressure escapes in a fraction of a second.",
+   "shot": [
+    "sn",
+    "burst",
+    "NORMAL: IT ESCAPES"
+   ]
+  },
+  {
+   "text": "In a blocked sneeze, it gets trapped inside your head and neck, and doctors estimate the pressure in your upper airway can climb to more than twenty times higher than a normal sneeze.",
+   "shot": [
+    "sn",
+    "press",
+    "20x PRESSURE"
+   ]
+  },
+  {
+   "text": "That pressure is going to look for the weakest way out.",
+   "shot": [
+    "warn",
+    "WEAKEST POINT"
+   ]
+  },
+  {
+   "text": "And your head has several weak points.",
+   "shot": [
+    "sn",
+    "map",
+    "WEAK POINTS"
+   ]
+  },
+  {
+   "text": "Chapter four, where the pressure goes.",
+   "shot": [
+    "chap",
+    "4",
+    "THE ESCAPE",
+    "WHERE IT GOES"
+   ]
+  },
+  {
+   "text": "The first is your ears.",
+   "shot": [
+    "sn",
+    "ear",
+    "YOUR EARS"
+   ]
+  },
+  {
+   "text": "Each ear is connected to the back of your throat by a narrow tube, the Eustachian tube, which is why your ears pop on an aeroplane.",
+   "shot": [
+    "sn",
+    "ear",
+    "EUSTACHIAN TUBE"
+   ]
+  },
+  {
+   "text": "A trapped sneeze can force air up that tube and into your middle ear, and push hard against your eardrum from the inside.",
+   "shot": [
+    "sn",
+    "eardrum",
+    "PUSHED OUT"
+   ]
+  },
+  {
+   "text": "Most of the time you just feel a pop or some fullness, but doctors warn that in rare cases it can damage the eardrum or the tiny bones behind it.",
+   "shot": [
+    "sn",
+    "eardrum2",
+    "RARE DAMAGE"
+   ]
+  },
+  {
+   "text": "The second escape route is the soft tissue in your throat.",
+   "shot": [
+    "sn",
+    "neck",
+    "YOUR THROAT"
+   ]
+  },
+  {
+   "text": "The back of your throat is lined with soft, thin tissue, and around it are layers that normally hold no air at all. If that lining gives way, air can sneak into your neck.",
+   "shot": [
+    "sn",
+    "tear",
+    "THIN LINING"
+   ]
+  },
+  {
+   "text": "And then there are your blood vessels.",
+   "shot": [
+    "blood",
+    "BLOOD VESSELS"
+   ]
+  },
+  {
+   "text": "The sudden spike in pressure inside your chest also pushes on the vessels in your neck and head.",
+   "shot": [
+    "sn",
+    "vessels",
+    "PRESSURE SPIKE"
+   ]
+  },
+  {
+   "text": "In someone who already has a weak spot in a blood vessel in the brain, doctors say a big strain like this could, very rarely, be dangerous.",
+   "shot": [
+    "sn",
+    "aneurysm",
+    "VERY RARE"
+   ]
+  },
+  {
+   "text": "For almost everyone, none of this happens, and a held sneeze passes with nothing worse than watery eyes.",
+   "shot": [
+    "truth",
+    "USUALLY HARMLESS"
+   ]
+  },
+  {
+   "text": "But almost everyone is not everyone.",
+   "shot": [
+    "man",
+    "shock",
+    "NOT ALWAYS"
+   ]
+  },
+  {
+   "text": "Chapter five, the real cases.",
+   "shot": [
+    "chap",
+    "5",
+    "REAL CASES",
+    "IT HAPPENED"
+   ]
+  },
+  {
+   "text": "In two thousand eighteen, doctors in Leicester, England, wrote about a healthy thirty four year old man who stopped a strong sneeze by pinching his nose and holding his mouth closed.",
+   "shot": [
+    "sn",
+    "case1",
+    "LEICESTER, 2018"
+   ]
+  },
+  {
+   "text": "He felt a popping feeling in his neck, and soon his neck was swollen, and it hurt to swallow.",
+   "shot": [
+    "sn",
+    "neckpop",
+    "POP!"
+   ]
+  },
+  {
+   "text": "When doctors pressed on his skin, they could hear a faint crackling.",
+   "shot": [
+    "sn",
+    "crackle",
+    "CRACKLING"
+   ]
+  },
+  {
+   "text": "Scans showed that the force had torn the back of his throat, and air had leaked into the tissues of his neck and down into his chest.",
+   "shot": [
+    "sn",
+    "tear",
+    "TORN THROAT"
+   ]
+  },
+  {
+   "text": "He spent about a week in hospital, fed through a tube while his throat healed, and he recovered fully.",
+   "shot": [
+    "bed",
+    "IN HOSPITAL"
+   ]
+  },
+  {
+   "text": "Then, in late two thousand twenty three, doctors in Dundee, Scotland, reported something nobody had seen before.",
+   "shot": [
+    "sn",
+    "case2",
+    "DUNDEE, 2023"
+   ]
+  },
+  {
+   "text": "A man was driving with hay fever when he felt a sneeze coming, so he pinched his nose and closed his mouth.",
+   "shot": [
+    "sn",
+    "car",
+    "DRIVING"
+   ]
+  },
+  {
+   "text": "The pressure tore a small hole in his windpipe, about two millimetres wide, between the bones of his neck.",
+   "shot": [
+    "sn",
+    "windpipe",
+    "2 MM HOLE"
+   ]
+  },
+  {
+   "text": "His neck swelled up on both sides, and air had collected in his chest, around his lungs.",
+   "shot": [
+    "sn",
+    "windpipe2",
+    "AIR LEAKS"
+   ]
+  },
+  {
+   "text": "Luckily, he needed no surgery. Five weeks later, a scan showed the hole had completely healed.",
+   "shot": [
+    "truth",
+    "HEALED IN 5 WEEKS"
+   ]
+  },
+  {
+   "text": "Both men were young and otherwise healthy, which is exactly why their doctors wanted the rest of us to hear about it.",
+   "shot": [
+    "man",
+    "shock",
+    "HEALTHY MEN"
+   ]
+  },
+  {
+   "text": "Both cases are extremely rare, but the doctors gave the same advice: do not block both your nose and your mouth at the same time.",
+   "shot": [
+    "warn",
+    "DON'T BLOCK BOTH"
+   ]
+  },
+  {
+   "text": "Chapter six, sneeze myths.",
+   "shot": [
+    "chap",
+    "6",
+    "MYTHS",
+    "TRUE OR FALSE?"
+   ]
+  },
+  {
+   "text": "Myth number one: your heart stops when you sneeze.",
+   "shot": [
+    "myth",
+    "HEART STOPS"
+   ]
+  },
+  {
+   "text": "It does not. The pressure change in your chest can briefly change your heart's rhythm, but it keeps beating the whole time.",
+   "shot": [
+    "heart",
+    "STILL BEATING"
+   ]
+  },
+  {
+   "text": "Myth number two: if you sneeze with your eyes open, your eyes will pop out.",
+   "shot": [
+    "myth",
+    "EYES POP OUT"
+   ]
+  },
+  {
+   "text": "Your eyes close by reflex, but that is not what holds them in. Your eyes are held in place by muscles and tissue, and sneeze pressure does not push them out.",
+   "shot": [
+    "sn",
+    "eye",
+    "EYES ARE SAFE"
+   ]
+  },
+  {
+   "text": "Here is a strange one that is true. For somewhere between one in ten and one in three people, stepping into bright sunlight can trigger a sneeze.",
+   "shot": [
+    "sn",
+    "sun",
+    "SUNLIGHT SNEEZE"
+   ]
+  },
+  {
+   "text": "It is called the photic sneeze reflex, and it often runs in families.",
+   "shot": [
+    "stat",
+    "10-35%",
+    "LIGHT SNEEZERS"
+   ]
+  },
+  {
+   "text": "Some people also sneeze when they pluck their eyebrows, because the same trigeminal nerve that serves your nose also covers your forehead and brows.",
+   "shot": [
+    "sn",
+    "nerve",
+    "EYEBROW SNEEZE"
+   ]
+  },
+  {
+   "text": "And you almost never sneeze in your sleep, because the parts of your body that trigger a sneeze go quiet while you sleep.",
+   "shot": [
+    "sn",
+    "sleep",
+    "NO SLEEP SNEEZES"
+   ]
+  },
+  {
+   "text": "The world record belongs to Donna Griffiths, a girl from England who started sneezing in January nineteen eighty one, and did not stop for nine hundred seventy six days.",
+   "shot": [
+    "cal",
+    "976",
+    "DAYS IN A ROW"
+   ]
+  },
+  {
+   "text": "Chapter seven, what to do instead.",
+   "shot": [
+    "chap",
+    "7",
+    "DO THIS",
+    "SNEEZE SAFELY"
+   ]
+  },
+  {
+   "text": "So what should you do when a sneeze hits at the worst possible moment?",
+   "shot": [
+    "man",
+    "point",
+    "SO WHAT NOW?"
+   ]
+  },
+  {
+   "text": "Let it out, but catch it.",
+   "shot": [
+    "sn",
+    "tissue",
+    "LET IT OUT"
+   ]
+  },
+  {
+   "text": "Sneeze into a tissue, then throw it away and wash your hands.",
+   "shot": [
+    "sn",
+    "tissue2",
+    "TISSUE"
+   ]
+  },
+  {
+   "text": "No tissue? Sneeze into the inside of your elbow, which keeps most droplets off your hands and away from other people.",
+   "shot": [
+    "sn",
+    "elbow",
+    "USE YOUR ELBOW"
+   ]
+  },
+  {
+   "text": "If you really want to be quiet, keep your mouth slightly open so the air has a way out.",
+   "shot": [
+    "sn",
+    "quiet",
+    "KEEP A WAY OUT"
+   ]
+  },
+  {
+   "text": "And if you feel one building early, move away from the dust, the pepper or the strong smell, or gently blow your nose, and you can sometimes stop it before it starts.",
+   "shot": [
+    "sn",
+    "nose",
+    "STOP IT EARLY"
+   ]
+  },
+  {
+   "text": "A small, soft sneeze is far safer than a sneeze with nowhere to go.",
+   "shot": [
+    "truth",
+    "SAFE + QUIET"
+   ]
+  },
+  {
+   "text": "Let's recap.",
+   "shot": [
+    "stat",
+    "RECAP",
+    "WHAT WE LEARNED"
+   ]
+  },
+  {
+   "text": "A sneeze is an automatic reflex run by your brainstem, built to blast irritants out of your nose.",
+   "shot": [
+    "sn",
+    "center",
+    "AUTOMATIC"
+   ]
+  },
+  {
+   "text": "It leaves your face at around ten miles per hour, not one hundred, but its cloud can carry droplets for metres.",
+   "shot": [
+    "sn",
+    "ruler",
+    "10 MPH, METRES FAR"
+   ]
+  },
+  {
+   "text": "Holding it in by blocking your nose and mouth traps that pressure, which can push into your ears, your throat, and very rarely, tear tissue.",
+   "shot": [
+    "sn",
+    "map",
+    "TRAPPED PRESSURE"
+   ]
+  },
+  {
+   "text": "So the next time a sneeze sneaks up on you, don't fight it. Just grab a tissue, or your elbow, and let it go.",
+   "shot": [
+    "sn",
+    "elbow",
+    "LET IT GO"
+   ]
+  },
+  {
+   "text": "Because the safest sneeze is the one that is allowed to leave.",
+   "shot": [
+    "sn",
+    "burst",
+    "LET IT LEAVE"
+   ]
+  },
+  {
+   "text": "If you learned something today, subscribe to AlphaLogics for a new what if every single day, and tell us in the comments which video we should make next.",
+   "shot": [
+    "sub"
+   ]
+  }
+ ]
+}
