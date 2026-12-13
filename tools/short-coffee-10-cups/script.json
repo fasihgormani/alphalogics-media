@@ -1,0 +1,33 @@
+{
+ "title": "What Happens If You Drink 10 Cups of Coffee in One Day?",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.24,
+ "music": "tension",
+ "sources": [
+  "Harvard T.H. Chan School of Public Health, The Nutrition Source, 'Caffeine' (nutritionsource.hsph.harvard.edu/caffeine/): an 8 oz cup of brewed coffee has about 95 mg caffeine (so ten cups is about 950 mg); caffeine is absorbed within about 45 minutes; it binds to adenosine receptors in the brain and blocks adenosine; it can stay in the blood 1.5 to 9.5 hours; around 1 gram causes restlessness, irritability, vomiting and tremors",
+  "U.S. FDA, 'Spilling the Beans: How Much Caffeine Is Too Much?' (fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much): 400 mg a day is not generally associated with negative effects in healthy adults; too much causes fast heart rate, palpitations, jitters, anxiety, upset stomach, nausea, insomnia; toxic effects such as seizures can occur with rapid consumption of about 1,200 mg",
+  "Adenosine builds up while awake and promotes sleepiness; caffeine is an adenosine receptor antagonist (Harvard Nutrition Source, above)",
+  "Caffeine is a mild diuretic and stimulates the gut, so large amounts increase trips to the bathroom (Mayo Clinic, 'Caffeine: How much is too much?', lists frequent urination among side effects of more than 400 mg/day)"
+ ],
+ "lines": [
+  { "text": "What happens if you drink ten cups of coffee in one day?",
+    "caps": "What *happens | if you drink | *ten cups | of *coffee?" },
+  { "text": "Well, ten cups is almost a thousand milligrams of caffeine, more than double the daily limit of four hundred.",
+    "caps": "Ten cups is | almost a | *thousand | milligrams | of *caffeine | more than | *double | the daily *limit | of *four hundred" },
+  { "text": "Caffeine reaches your brain within the hour, where it blocks adenosine, the chemical that makes you feel sleepy.",
+    "caps": "Caffeine | reaches your *brain | within the *hour | where it *blocks | *adenosine | the chemical | that makes you | feel *sleepy" },
+  { "text": "So at first you feel super awake, but soon your heart starts racing and your hands begin to shake.",
+    "caps": "At first | you feel | super *awake | but *soon | your *heart | starts *racing | and your *hands | begin to *shake" },
+  { "text": "Your stomach gets upset, you feel nervous for no reason, and you keep running to the bathroom.",
+    "caps": "Your *stomach | gets *upset | you feel | *nervous | for no reason | you keep *running | to the *bathroom" },
+  { "text": "And caffeine lingers in your blood for hours, so you'll be staring at the ceiling at midnight.",
+    "caps": "Caffeine *lingers | in your blood | for *hours | so you'll be | *staring | at the ceiling | at *midnight" },
+  { "text": "Spread over a whole day, it's rarely dangerous for a healthy adult, but chugged all at once, that much caffeine can even cause seizures.",
+    "caps": "Spread over | a whole *day | it's *rarely | dangerous | for a healthy | *adult | but *chugged | all at *once | that much | caffeine | can even | cause *seizures" },
+  { "text": "So maybe make cup number three your last one.",
+    "caps": "So maybe | make cup | number *three | your *last one", "gap": 0.2 }
+ ]
+}

@@ -1,0 +1,3 @@
+Deep Dive 3D Short "10 cups of coffee in one day" (2026-12-13). Copy shots.js into a fresh new_video.sh deep-dive project.
+Reusable: mug() ceramic mug with coffee + handle (10 colours lined on the island, pop-in counter), holdMug() in the hand with tremble, studio() two tall coffee glasses (limit vs today), all-x-ray body with brain (from short-scroll-brain) + insides + kidneys in one figure, gold caffeine dots streaming into the brain, brain sleepy blue to awake gold, 2D clock(), night kitchen via exposure 0.32 / warm -0.25.
+Cloud render: 4 parallel 12 s segments ~3.5 min, then concat + mux data/mix.wav.
