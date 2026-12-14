@@ -1,0 +1,35 @@
+{
+ "title": "What Happens If You Only Sleep 4 Hours a Night for a Week?",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.24,
+ "music": "tension",
+ "sources": [
+  "UChicago Medicine news (Oct 1999) on Spiegel, Leproult & Van Cauter, The Lancet 1999, 'Impact of sleep debt on metabolic and endocrine function': healthy young men slept 4 hours (1 a.m. to 5 a.m.) for six nights; at the height of sleep debt they took 40 percent longer than normal to regulate blood sugar after a high-carbohydrate meal (uchicagomedicine.org/forefront/news/1999/october/lack-of-sleep-alters-hormones-metabolism-simulates-effects-of-aging)",
+  "UChicago Medicine news (Dec 2004) on Spiegel et al., Annals of Internal Medicine 2004: after two nights of 4 hours in bed, leptin (the fullness hormone) fell 18%, ghrelin (the hunger hormone) rose 28%, appetite rose 24%, with cravings for sweets, salty and starchy foods (uchicagomedicine.org/forefront/news/2004/december/sleep-loss-boosts-appetite-may-encourage-weight-gain)",
+  "UChicago Medicine (2023) summarising Spiegel et al., JAMA 2002 (4-hour sleep restriction, then influenza vaccination): restricted sleepers had about half the antibody levels of controls 10 days after the shot (uchicagomedicine.org/forefront/research-and-discoveries-articles/2023/march/not-getting-enough-sleep-could-blunt-antibody-response-to-vaccination...)",
+  "NINR/NIH 'Reduced sleep consequences' summarising Van Dongen et al., Sleep 2003: after 14 nights of 4 to 6 hours, significant cognitive deficits, 'yet these subjects reported feeling only slightly sleepy and were unaware of how impaired they were' (ninr.nih.gov/sites/default/files/docs/reduced-sleep-consequences.pdf)",
+  "NINDS 'Brain Basics: Understanding Sleep': REM (dream) sleep periods get longer as the night goes on, so most REM sleep is in the later part of the night; sleep supports memory and emotional processing",
+  "CDC / American Academy of Sleep Medicine: adults need 7 or more hours of sleep a night"
+ ],
+ "lines": [
+  { "text": "What happens if you only sleep four hours a night for a whole week?",
+    "caps": "What *happens | if you only | sleep *four hours | a *night | for a whole *week?" },
+  { "text": "Well, most of your dream sleep comes late in the night, so you lose most of it, and your mood and memory take the first hit.",
+    "caps": "Most of your | *dream sleep | comes *late | in the night | so you *lose | most of it | and your *mood | and *memory | take the first *hit" },
+  { "text": "After just two nights, your hunger hormones flip, the hungry signal goes up, the full signal goes down, and you start craving junk food.",
+    "caps": "After just | *two nights | your *hunger | hormones *flip | the hungry signal | goes *up | the full signal | goes *down | and you start | *craving | junk *food" },
+  { "text": "By the end of the week, your body takes forty percent longer to clear sugar from your blood,",
+    "caps": "By the *end | of the week | your body takes | *forty percent | *longer | to clear *sugar | from your *blood" },
+  { "text": "and in one study, people who got a flu shot after nights like this made only about half the usual antibodies.",
+    "caps": "and in one *study | people who got | a *flu shot | after nights | like this | made only | about *half | the usual | *antibodies" },
+  { "text": "But the scary part is, your brain keeps getting slower every day, while you feel like you're only a little sleepy.",
+    "caps": "But the *scary part | your *brain | keeps getting | *slower | every *day | while you feel | only a *little | *sleepy" },
+  { "text": "You're not fine. Your brain just stops noticing how tired it is.",
+    "caps": "You're *not fine | Your brain | just stops | *noticing | how *tired | it is" },
+  { "text": "So tonight, get your seven hours.",
+    "caps": "So *tonight | get your | *seven hours", "gap": 0.2 }
+ ]
+}
