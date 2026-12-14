@@ -1,0 +1,1135 @@
+{
+ "title": "What If You Fell Into a Black Hole? Step by Step",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "NASA Science, New NASA Black Hole Visualization Takes Viewers Beyond the Brink (2024): Sgr A*-like 4.3 million solar masses, horizon ~25 million km across, spaghettification 12.8 s after crossing, astronaut returns 36 minutes younger after a 6-hour orbit near the horizon, stellar black holes up to ~30 solar masses",
+  "NASA Science, What Happens When Something Gets Too Close to a Black Hole? (tidal forces, spaghettification, accretion disks glowing in X-rays, objects appear to slow and freeze near the horizon)",
+  "NPR / Event Horizon Telescope, May 12 2022: first image of Sagittarius A*, ~4 million solar masses, ~27,000 light-years, like seeing a donut on the Moon",
+  "Space.com / El-Badry et al. 2022 MNRAS: Gaia BH1, closest known black hole, ~1,560 light-years, ~10 solar masses",
+  "NASA Imagine the Universe: replacing the Sun with a same-mass black hole leaves gravity felt at Earth unchanged",
+  "Schwarzschild radius r = 2GM/c^2 (~2.95 km per solar mass): Sun ~6 km across, Earth ~1.8 cm across, 10 solar masses ~60 km across; tidal acceleration 2GML/r^3 (deadly hundreds of km from a 10-solar-mass hole; ~0.001 m/s^2 at Sgr A* horizon)",
+  "Schwarzschild 1916, first exact solution of Einstein's field equations",
+  "Hawking 1974, Nature: black hole explosions?; evaporation time of a solar-mass black hole ~10^67 years (Discover Magazine; Ohio State lecture notes)",
+  "NASA/Swift tidal disruption events: stars torn apart by black holes produce flares",
+  "Photon sphere at 1.5 Schwarzschild radii (standard general relativity texts)"
+ ],
+ "lines": [
+  {
+   "text": "What if you fell into a black hole?",
+   "shot": [
+    "bh",
+    "far",
+    "THE POINT OF NO RETURN"
+   ]
+  },
+  {
+   "text": "Not just near one, but all the way in, past the edge where even light gives up.",
+   "shot": [
+    "astro",
+    "float",
+    "ONE WAY TRIP"
+   ]
+  },
+  {
+   "text": "In the next ten minutes, we'll follow you step by step,",
+   "shot": [
+    "clock",
+    "10 MINUTES"
+   ]
+  },
+  {
+   "text": "from the first strange glimpse, to the moment your body is pulled into a noodle,",
+   "shot": [
+    "astro",
+    "stretch",
+    "SPAGHETTI?"
+   ]
+  },
+  {
+   "text": "and then to the part that physics still can't fully explain.",
+   "shot": [
+    "bh",
+    "inside",
+    "THE MYSTERY"
+   ]
+  },
+  {
+   "text": "And by the end, you'll know why some black holes would kill you instantly, while others would let you drift inside without feeling a thing.",
+   "shot": [
+    "cmpbh",
+    "SMALL VS GIANT"
+   ]
+  },
+  {
+   "text": "Let's start with what a black hole actually is.",
+   "shot": [
+    "chap",
+    "1",
+    "WHAT IS IT?",
+    "THE BASICS"
+   ]
+  },
+  {
+   "text": "A black hole is not a hole at all.",
+   "shot": [
+    "myth",
+    "A HOLE IN SPACE"
+   ]
+  },
+  {
+   "text": "The idea goes back more than a century.",
+   "shot": [
+    "cal",
+    "1916",
+    "EINSTEIN'S IDEA"
+   ]
+  },
+  {
+   "text": "In nineteen sixteen, just after Einstein published his theory of gravity,",
+   "shot": [
+    "stat",
+    "1916",
+    "GENERAL RELATIVITY"
+   ]
+  },
+  {
+   "text": "a German physicist named Karl Schwarzschild found that it allowed for exactly this kind of object,",
+   "shot": [
+    "truth",
+    "SCHWARZSCHILD"
+   ]
+  },
+  {
+   "text": "though for decades, many scientists doubted they could really exist.",
+   "shot": [
+    "myth",
+    "THEY'RE NOT REAL"
+   ]
+  },
+  {
+   "text": "Today we've watched stars orbit them, heard them collide, and even photographed them.",
+   "shot": [
+    "bh",
+    "shadow",
+    "NOW WE'RE SURE"
+   ]
+  },
+  {
+   "text": "It's a huge amount of mass squeezed into an incredibly small space,",
+   "shot": [
+    "star",
+    "crush",
+    "SQUEEZED"
+   ]
+  },
+  {
+   "text": "so small that its gravity becomes impossibly strong.",
+   "shot": [
+    "stat",
+    "\u221e?",
+    "GRAVITY WINS"
+   ]
+  },
+  {
+   "text": "Most of them are born when a giant star runs out of fuel,",
+   "shot": [
+    "star",
+    "big",
+    "A GIANT STAR"
+   ]
+  },
+  {
+   "text": "and its core collapses under its own weight in a split second.",
+   "shot": [
+    "star",
+    "collapse",
+    "COLLAPSE"
+   ]
+  },
+  {
+   "text": "Around that crushed core is an invisible boundary called the event horizon.",
+   "shot": [
+    "bh",
+    "horizon",
+    "EVENT HORIZON"
+   ]
+  },
+  {
+   "text": "To escape from it, you'd need to move faster than light,",
+   "shot": [
+    "light",
+    "bend",
+    "FASTER THAN LIGHT?"
+   ]
+  },
+  {
+   "text": "which is about three hundred thousand kilometers every second,",
+   "shot": [
+    "stat",
+    "300,000 KM/S",
+    "SPEED OF LIGHT"
+   ]
+  },
+  {
+   "text": "and nothing in the universe can do that.",
+   "shot": [
+    "warn",
+    "NOTHING ESCAPES"
+   ]
+  },
+  {
+   "text": "That's why it looks black. No light ever comes back out.",
+   "shot": [
+    "bh",
+    "big",
+    "PURE BLACK"
+   ]
+  },
+  {
+   "text": "To get a feel for how extreme this is,",
+   "shot": [
+    "sizes",
+    "sun0",
+    "OUR SUN"
+   ]
+  },
+  {
+   "text": "imagine crushing our entire Sun into a ball only about six kilometers wide,",
+   "shot": [
+    "sizes",
+    "sun",
+    "6 KM WIDE"
+   ]
+  },
+  {
+   "text": "roughly the size of a small town.",
+   "shot": [
+    "stat",
+    "6 KM",
+    "A SMALL TOWN"
+   ]
+  },
+  {
+   "text": "Squeeze the whole Earth the same way, and it would fit in your hand, smaller than a marble.",
+   "shot": [
+    "sizes",
+    "earth",
+    "SMALLER THAN A MARBLE"
+   ]
+  },
+  {
+   "text": "Now, before you jump, you need to pick your black hole.",
+   "shot": [
+    "chap",
+    "2",
+    "PICK ONE",
+    "SMALL OR GIANT"
+   ]
+  },
+  {
+   "text": "Because they come in very different sizes, and the size decides how you die.",
+   "shot": [
+    "cmpbh",
+    "SIZE MATTERS"
+   ]
+  },
+  {
+   "text": "The closest one we know of is called Gaia B H one.",
+   "shot": [
+    "bh",
+    "far",
+    "GAIA BH1"
+   ]
+  },
+  {
+   "text": "It's about one thousand five hundred sixty light years away,",
+   "shot": [
+    "stat",
+    "1,560",
+    "LIGHT YEARS AWAY"
+   ]
+  },
+  {
+   "text": "and it has about ten times the mass of our Sun.",
+   "shot": [
+    "stat",
+    "10 SUNS",
+    "STELLAR BLACK HOLE"
+   ]
+  },
+  {
+   "text": "Its event horizon would be only about sixty kilometers across.",
+   "shot": [
+    "sizes",
+    "city",
+    "~60 KM ACROSS"
+   ]
+  },
+  {
+   "text": "Then there are the giants.",
+   "shot": [
+    "galaxy",
+    "ZOOM OUT"
+   ]
+  },
+  {
+   "text": "At the center of our own galaxy sits Sagittarius A star,",
+   "shot": [
+    "galaxy",
+    "SAGITTARIUS A*"
+   ]
+  },
+  {
+   "text": "about twenty seven thousand light years from us.",
+   "shot": [
+    "stat",
+    "27,000",
+    "LIGHT YEARS AWAY"
+   ]
+  },
+  {
+   "text": "It has the mass of about four million Suns,",
+   "shot": [
+    "stat",
+    "4 MILLION",
+    "SUNS OF MASS"
+   ]
+  },
+  {
+   "text": "and NASA puts its event horizon at about twenty five million kilometers across.",
+   "shot": [
+    "stat",
+    "25 MILLION KM",
+    "EVENT HORIZON"
+   ]
+  },
+  {
+   "text": "In twenty twenty two, astronomers even released the first image of it,",
+   "shot": [
+    "bh",
+    "shadow",
+    "FIRST PHOTO, 2022"
+   ]
+  },
+  {
+   "text": "a glowing ring of hot gas around a dark shadow,",
+   "shot": [
+    "bh",
+    "shadow",
+    "THE SHADOW"
+   ]
+  },
+  {
+   "text": "and spotting it from Earth was compared to seeing a donut on the surface of the Moon.",
+   "shot": [
+    "planet",
+    "moon",
+    "A DONUT ON THE MOON"
+   ]
+  },
+  {
+   "text": "So which one should you fall into? Let's try both.",
+   "shot": [
+    "cmpbh",
+    "LET'S TRY BOTH"
+   ]
+  },
+  {
+   "text": "First, the approach.",
+   "shot": [
+    "chap",
+    "3",
+    "THE APPROACH",
+    "GETTING CLOSE"
+   ]
+  },
+  {
+   "text": "As you drift closer, the first thing you notice is that the sky starts to look wrong.",
+   "shot": [
+    "astro",
+    "look",
+    "SOMETHING'S OFF"
+   ]
+  },
+  {
+   "text": "The black hole's gravity bends light around it like a lens.",
+   "shot": [
+    "bh",
+    "lens",
+    "GRAVITY LENS"
+   ]
+  },
+  {
+   "text": "Stars behind it smear into arcs and rings,",
+   "shot": [
+    "bh",
+    "lens",
+    "STARS BEND"
+   ]
+  },
+  {
+   "text": "and the black patch in front of you looks bigger than it really is.",
+   "shot": [
+    "bh",
+    "big",
+    "BIGGER THAN IT IS"
+   ]
+  },
+  {
+   "text": "Get even closer, and light itself can be bent into a circle.",
+   "shot": [
+    "light",
+    "orbit",
+    "LIGHT IN ORBIT"
+   ]
+  },
+  {
+   "text": "At about one and a half times the size of the event horizon, there's a zone called the photon sphere,",
+   "shot": [
+    "bh",
+    "photon",
+    "PHOTON SPHERE"
+   ]
+  },
+  {
+   "text": "where light can circle the black hole like a moon circles a planet.",
+   "shot": [
+    "bh",
+    "photon",
+    "LIGHT GOES AROUND"
+   ]
+  },
+  {
+   "text": "In theory, if you could hover there and look straight ahead, light from the back of your own head could come all the way around into your eyes.",
+   "shot": [
+    "astro",
+    "look",
+    "SEE YOUR OWN HEAD"
+   ]
+  },
+  {
+   "text": "But the real danger at this stage isn't gravity at all.",
+   "shot": [
+    "warn",
+    "THE FIRST DANGER"
+   ]
+  },
+  {
+   "text": "Many black holes are wrapped in a spinning disk of gas,",
+   "shot": [
+    "bh",
+    "disk",
+    "ACCRETION DISK"
+   ]
+  },
+  {
+   "text": "rubbing and heating up as it spirals inward,",
+   "shot": [
+    "bh",
+    "disk",
+    "SUPER HOT GAS"
+   ]
+  },
+  {
+   "text": "until it glows with X rays.",
+   "shot": [
+    "bh",
+    "xray",
+    "X RAYS"
+   ]
+  },
+  {
+   "text": "If your black hole is feeding like that, the radiation would cook you long before you got close.",
+   "shot": [
+    "astro",
+    "shock",
+    "RADIATION"
+   ]
+  },
+  {
+   "text": "So for this trip, let's pick a quiet black hole with no disk at all.",
+   "shot": [
+    "bh",
+    "quiet",
+    "A QUIET ONE"
+   ]
+  },
+  {
+   "text": "Now something stranger starts to happen. Time itself changes.",
+   "shot": [
+    "clocks",
+    "TIME SLOWS DOWN"
+   ]
+  },
+  {
+   "text": "The closer you get, the slower your clock runs compared to clocks far away.",
+   "shot": [
+    "clocks",
+    "SLOWER CLOCK"
+   ]
+  },
+  {
+   "text": "In one NASA simulation, an astronaut who orbits close to a giant black hole for a few hours",
+   "shot": [
+    "astro",
+    "float",
+    "A NASA SIMULATION"
+   ]
+  },
+  {
+   "text": "comes back thirty six minutes younger than the crew who stayed farther out.",
+   "shot": [
+    "stat",
+    "36 MIN",
+    "YOUNGER"
+   ]
+  },
+  {
+   "text": "You don't feel any of this. To you, your watch ticks normally.",
+   "shot": [
+    "clock",
+    "FEELS NORMAL"
+   ]
+  },
+  {
+   "text": "It's only when you compare clocks that the difference shows up.",
+   "shot": [
+    "clocks",
+    "COMPARE CLOCKS"
+   ]
+  },
+  {
+   "text": "Now, let's jump into the small black hole first.",
+   "shot": [
+    "chap",
+    "4",
+    "THE SMALL ONE",
+    "10 SUNS"
+   ]
+  },
+  {
+   "text": "Here, the problem is not how strong gravity is, but how fast it changes.",
+   "shot": [
+    "tide",
+    "GRAVITY CHANGES"
+   ]
+  },
+  {
+   "text": "Say you fall feet first.",
+   "shot": [
+    "astro",
+    "fall",
+    "FEET FIRST"
+   ]
+  },
+  {
+   "text": "Your feet are a little closer to the black hole than your head,",
+   "shot": [
+    "tide",
+    "FEET VS HEAD"
+   ]
+  },
+  {
+   "text": "so they get pulled harder.",
+   "shot": [
+    "tide",
+    "PULLED HARDER"
+   ]
+  },
+  {
+   "text": "On Earth, that difference is tiny.",
+   "shot": [
+    "planet",
+    "earth",
+    "ON EARTH: TINY"
+   ]
+  },
+  {
+   "text": "Near a small black hole, it's enormous.",
+   "shot": [
+    "tide",
+    "ENORMOUS"
+   ]
+  },
+  {
+   "text": "Your body gets stretched from head to toe, and squeezed from the sides,",
+   "shot": [
+    "astro",
+    "stretch",
+    "STRETCHED"
+   ]
+  },
+  {
+   "text": "like toothpaste being pushed out of a tube.",
+   "shot": [
+    "astro",
+    "stretch",
+    "LIKE TOOTHPASTE"
+   ]
+  },
+  {
+   "text": "Scientists really call this spaghettification.",
+   "shot": [
+    "stat",
+    "SPAGHETTI",
+    "-FICATION"
+   ]
+  },
+  {
+   "text": "Around a ten Sun black hole, the stretching turns deadly when you're still hundreds of kilometers away,",
+   "shot": [
+    "stat",
+    "100s OF KM",
+    "DEADLY DISTANCE"
+   ]
+  },
+  {
+   "text": "long before you even reach the edge.",
+   "shot": [
+    "bh",
+    "horizon",
+    "STILL OUTSIDE"
+   ]
+  },
+  {
+   "text": "So you'd never actually see the inside.",
+   "shot": [
+    "redx",
+    "NO TOUR INSIDE"
+   ]
+  },
+  {
+   "text": "You'd become a thin stream of atoms circling the hole,",
+   "shot": [
+    "bh",
+    "stream",
+    "A STREAM OF ATOMS"
+   ]
+  },
+  {
+   "text": "just more material for the black hole to swallow.",
+   "shot": [
+    "bh",
+    "far",
+    "SWALLOWED"
+   ]
+  },
+  {
+   "text": "And because you'd be falling so fast, the whole thing would be over in a tiny fraction of a second.",
+   "shot": [
+    "clock",
+    "A SPLIT SECOND"
+   ]
+  },
+  {
+   "text": "This has actually been seen happening to stars.",
+   "shot": [
+    "star",
+    "big",
+    "IT HAPPENS TO STARS"
+   ]
+  },
+  {
+   "text": "When a star wanders too close to a black hole, it gets stretched and torn apart, and part of it is swallowed,",
+   "shot": [
+    "star",
+    "tear",
+    "STAR TORN APART"
+   ]
+  },
+  {
+   "text": "producing a bright flare that telescopes can spot from millions of light years away.",
+   "shot": [
+    "bh",
+    "xray",
+    "A COSMIC FLARE"
+   ]
+  },
+  {
+   "text": "Not a great trip. So let's try again with the giant.",
+   "shot": [
+    "chap",
+    "5",
+    "THE GIANT",
+    "4 MILLION SUNS"
+   ]
+  },
+  {
+   "text": "This is where things get surprising.",
+   "shot": [
+    "truth",
+    "BIGGER IS GENTLER"
+   ]
+  },
+  {
+   "text": "Because a giant black hole is so wide,",
+   "shot": [
+    "cmpbh",
+    "SO WIDE"
+   ]
+  },
+  {
+   "text": "the difference in pull between your head and your feet stays small, even at the edge.",
+   "shot": [
+    "tide",
+    "TINY DIFFERENCE"
+   ]
+  },
+  {
+   "text": "At the event horizon of Sagittarius A star, that stretch is thousands of times weaker than the gravity you feel standing on Earth.",
+   "shot": [
+    "planet",
+    "earth",
+    "GENTLER THAN EARTH"
+   ]
+  },
+  {
+   "text": "So you could float across the point of no return without feeling a thing.",
+   "shot": [
+    "astro",
+    "calm",
+    "NO BUMP"
+   ]
+  },
+  {
+   "text": "There is no wall, no flash, and no sign saying you've crossed it.",
+   "shot": [
+    "bh",
+    "horizon",
+    "NO WALL"
+   ]
+  },
+  {
+   "text": "You could look at your hands, check your watch, even take a breath,",
+   "shot": [
+    "astro",
+    "calm",
+    "ALL NORMAL"
+   ]
+  },
+  {
+   "text": "and everything would seem perfectly normal for a little while.",
+   "shot": [
+    "clock",
+    "FOR NOW"
+   ]
+  },
+  {
+   "text": "Behind you, the light from the outside universe would still pour in,",
+   "shot": [
+    "bh",
+    "lens",
+    "LIGHT STILL ARRIVES"
+   ]
+  },
+  {
+   "text": "so you could still see the stars, squeezed into a bright patch of sky.",
+   "shot": [
+    "astro",
+    "look",
+    "LOOK BACK"
+   ]
+  },
+  {
+   "text": "But no message you send, no light, no radio signal, could ever get back out to anyone.",
+   "shot": [
+    "redx",
+    "NO SIGNAL OUT"
+   ]
+  },
+  {
+   "text": "But now, look at it from the outside.",
+   "shot": [
+    "chap",
+    "6",
+    "THE OUTSIDE VIEW",
+    "YOUR FRIEND"
+   ]
+  },
+  {
+   "text": "Imagine a friend watching you from a safe spaceship far away.",
+   "shot": [
+    "astro",
+    "wave",
+    "YOUR FRIEND"
+   ]
+  },
+  {
+   "text": "To them, you seem to slow down as you get close to the edge.",
+   "shot": [
+    "clocks",
+    "SLOWING DOWN"
+   ]
+  },
+  {
+   "text": "Your movements stretch out, your waving hand moves slower and slower,",
+   "shot": [
+    "astro",
+    "frozen",
+    "SLOWER"
+   ]
+  },
+  {
+   "text": "and your light shifts toward red and grows dimmer.",
+   "shot": [
+    "astro",
+    "red",
+    "REDDER, DIMMER"
+   ]
+  },
+  {
+   "text": "That's because the light leaving you has to climb out of the black hole's gravity,",
+   "shot": [
+    "light",
+    "climb",
+    "LIGHT CLIMBS OUT"
+   ]
+  },
+  {
+   "text": "and it loses energy on the way, stretching into longer and longer waves,",
+   "shot": [
+    "stat",
+    "RED",
+    "LONGER WAVES"
+   ]
+  },
+  {
+   "text": "from visible light to infrared, and then to waves no eye could ever see.",
+   "shot": [
+    "astro",
+    "red",
+    "INVISIBLE"
+   ]
+  },
+  {
+   "text": "To your friend, you never quite seem to cross.",
+   "shot": [
+    "astro",
+    "red",
+    "FROZEN AT THE EDGE"
+   ]
+  },
+  {
+   "text": "You just fade away at the edge until you disappear.",
+   "shot": [
+    "astro",
+    "fade",
+    "FADED OUT"
+   ]
+  },
+  {
+   "text": "But for you, there's no pause at all. You go straight in.",
+   "shot": [
+    "astro",
+    "calm",
+    "STRAIGHT IN"
+   ]
+  },
+  {
+   "text": "Both of those views are correct. That's how strange time becomes here.",
+   "shot": [
+    "truth",
+    "BOTH ARE TRUE"
+   ]
+  },
+  {
+   "text": "Now you're inside.",
+   "shot": [
+    "chap",
+    "7",
+    "INSIDE",
+    "NO WAY BACK"
+   ]
+  },
+  {
+   "text": "Inside the event horizon, space and time swap roles in a weird way.",
+   "shot": [
+    "bh",
+    "inside",
+    "SPACE AND TIME FLIP"
+   ]
+  },
+  {
+   "text": "Moving toward the center is no longer a direction you can avoid,",
+   "shot": [
+    "bh",
+    "inside",
+    "ONE DIRECTION"
+   ]
+  },
+  {
+   "text": "it's like the future. You can't turn around and go back to yesterday.",
+   "shot": [
+    "cal",
+    "INSIDE",
+    "NO WAY BACK"
+   ]
+  },
+  {
+   "text": "Every path you could take, even at the speed of light, leads further in.",
+   "shot": [
+    "bh",
+    "inside",
+    "EVERY PATH LEADS IN"
+   ]
+  },
+  {
+   "text": "Firing your rockets wouldn't help. It would actually bring the end sooner.",
+   "shot": [
+    "astro",
+    "shock",
+    "ROCKETS? NOPE"
+   ]
+  },
+  {
+   "text": "In NASA's simulation of a giant black hole,",
+   "shot": [
+    "astro",
+    "calm",
+    "NASA SIMULATION"
+   ]
+  },
+  {
+   "text": "spaghettification arrives about twelve point eight seconds after crossing the edge.",
+   "shot": [
+    "stat",
+    "12.8 SEC",
+    "UNTIL STRETCHED"
+   ]
+  },
+  {
+   "text": "Eventually, the tidal force grows without limit,",
+   "shot": [
+    "tide",
+    "NO LIMIT"
+   ]
+  },
+  {
+   "text": "and you're pulled toward the very center, called the singularity.",
+   "shot": [
+    "bh",
+    "core",
+    "THE SINGULARITY"
+   ]
+  },
+  {
+   "text": "And here's the honest truth. Nobody knows what happens there.",
+   "shot": [
+    "stat",
+    "???",
+    "NOBODY KNOWS"
+   ]
+  },
+  {
+   "text": "Our best theory of gravity predicts infinite density,",
+   "shot": [
+    "stat",
+    "\u221e",
+    "INFINITE?"
+   ]
+  },
+  {
+   "text": "which usually means the theory itself has broken down.",
+   "shot": [
+    "warn",
+    "THEORY BREAKS"
+   ]
+  },
+  {
+   "text": "Solving that puzzle is one of the biggest open problems in all of physics.",
+   "shot": [
+    "truth",
+    "UNSOLVED"
+   ]
+  },
+  {
+   "text": "Some physicists think a future theory of quantum gravity will replace the singularity with something stranger,",
+   "shot": [
+    "stat",
+    "???",
+    "QUANTUM GRAVITY"
+   ]
+  },
+  {
+   "text": "but for now, the center of a black hole is the one place where our science goes completely silent.",
+   "shot": [
+    "bh",
+    "core",
+    "SCIENCE GOES SILENT"
+   ]
+  },
+  {
+   "text": "Before we wrap up, let's bust a few myths.",
+   "shot": [
+    "chap",
+    "8",
+    "MYTHS",
+    "BUSTED"
+   ]
+  },
+  {
+   "text": "Myth number one. Black holes suck everything in like a cosmic vacuum cleaner.",
+   "shot": [
+    "myth",
+    "COSMIC VACUUM"
+   ]
+  },
+  {
+   "text": "They don't. From far away, a black hole pulls just like any other object with the same mass.",
+   "shot": [
+    "truth",
+    "SAME MASS, SAME PULL"
+   ]
+  },
+  {
+   "text": "If our Sun were replaced by a black hole with the same mass, Earth's orbit wouldn't change.",
+   "shot": [
+    "sizes",
+    "orbit",
+    "SAME ORBIT"
+   ]
+  },
+  {
+   "text": "We'd freeze without sunlight, but we wouldn't fall in.",
+   "shot": [
+    "planet",
+    "cold",
+    "NO SUNLIGHT"
+   ]
+  },
+  {
+   "text": "Myth number three. A black hole could swallow Earth any day now.",
+   "shot": [
+    "myth",
+    "EARTH IS NEXT"
+   ]
+  },
+  {
+   "text": "The nearest known one is more than a thousand light years away,",
+   "shot": [
+    "stat",
+    "1,560",
+    "LIGHT YEARS"
+   ]
+  },
+  {
+   "text": "and it's far too distant to have any effect on us at all.",
+   "shot": [
+    "planet",
+    "earth",
+    "WE'RE SAFE"
+   ]
+  },
+  {
+   "text": "Myth number two. Black holes last forever.",
+   "shot": [
+    "myth",
+    "LAST FOREVER"
+   ]
+  },
+  {
+   "text": "Stephen Hawking showed that black holes should slowly leak energy, now called Hawking radiation.",
+   "shot": [
+    "spark",
+    "HAWKING RADIATION"
+   ]
+  },
+  {
+   "text": "But for a black hole the mass of our Sun, evaporating would take far longer than the age of the universe,",
+   "shot": [
+    "spark",
+    "SLOW LEAK"
+   ]
+  },
+  {
+   "text": "around ten to the power of sixty seven years.",
+   "shot": [
+    "stat",
+    "10\u2076\u2077",
+    "YEARS"
+   ]
+  },
+  {
+   "text": "So they're not eternal, but they're close enough.",
+   "shot": [
+    "truth",
+    "ALMOST FOREVER"
+   ]
+  },
+  {
+   "text": "So let's recap.",
+   "shot": [
+    "chap",
+    "9",
+    "RECAP",
+    "THE WHOLE FALL"
+   ]
+  },
+  {
+   "text": "A black hole is mass crushed so tight that not even light escapes the event horizon.",
+   "shot": [
+    "bh",
+    "horizon",
+    "NO ESCAPE"
+   ]
+  },
+  {
+   "text": "Fall into a small one, and the stretch tears you apart before you ever reach the edge.",
+   "shot": [
+    "astro",
+    "stretch",
+    "SMALL: NOODLE"
+   ]
+  },
+  {
+   "text": "Fall into a giant one, and you cross the edge without feeling it,",
+   "shot": [
+    "astro",
+    "calm",
+    "GIANT: NO BUMP"
+   ]
+  },
+  {
+   "text": "while your friend outside sees you freeze and fade away.",
+   "shot": [
+    "astro",
+    "fade",
+    "FRIEND: FADE"
+   ]
+  },
+  {
+   "text": "Inside, every path leads to the center, where our physics runs out.",
+   "shot": [
+    "bh",
+    "core",
+    "PHYSICS RUNS OUT"
+   ]
+  },
+  {
+   "text": "And no, black holes are not vacuum cleaners. They only grab what comes too close.",
+   "shot": [
+    "truth",
+    "DON'T GET CLOSE"
+   ]
+  },
+  {
+   "text": "So if you ever get to choose, pick the giant, and enjoy the view.",
+   "shot": [
+    "bh",
+    "shadow",
+    "PICK THE GIANT"
+   ]
+  },
+  {
+   "text": "And if you want a new what if every day, subscribe to AlphaLogics. See you in the next one.",
+   "shot": [
+    "sub"
+   ]
+  }
+ ]
+}
