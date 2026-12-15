@@ -1,0 +1,939 @@
+{
+ "title": "What Happens If You Stop Drinking Water for 3 Days? Hour by Hour",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.5,
+ "outro": 1.2,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "University of Connecticut Human Performance Laboratory: Armstrong LE et al., J Nutr 2012 and Ganio MS et al., Br J Nutr 2011 (about 1.5% body-water loss: headaches, fatigue, poor concentration in women; fatigue, tension, anxiety, worse vigilance and working memory in men; thirst only at about 1-2%) https://today.uconn.edu/2012/02/even-mild-dehydration-can-alter-mood/",
+  "USGS Water Science School, 'The Water in You: Water and the Human Body' (adults up to 60% water; brain and heart 73%, lungs about 83%) https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body",
+  "OpenStax Anatomy and Physiology 2e, 26.2 Water Balance (about 2,500 mL in and out per day, about 1.5 L urine, insensible loss through skin and breath; hypothalamic osmoreceptors, thirst, ADH/vasopressin and aquaporins; minimum about 0.47 L urine per day) https://openstax.org/books/anatomy-and-physiology/pages/26-2-water-balance",
+  "Popular Science, 'This is what happens to your body as you die of dehydration' (2% thirst, darker urine, thicker blood, faster heart; 4% about two days without water, low blood pressure, fainting, sweating stops; 7% reduced blood flow to kidneys and gut, waste builds; 10% potentially fatal, kidney failure in mild conditions, overheating in heat) https://www.popsci.com/dehydration-death-thirst-water/",
+  "Discover Magazine, 'How Dehydration Can Kill You in a Matter of Days' (body 60-70% water; sweating 3-4 lb per hour in heat; Mauro Prosperi lost in the Sahara 1994 for about 10 days, lost 35 lb; 11-12% loss considered incompatible with life) https://www.discovermagazine.com/how-dehydration-can-kill-you-in-a-matter-of-days-42297",
+  "Killer SC, Blannin AK, Jeukendrup AE. No evidence of dehydration with moderate daily coffee intake. PLOS ONE 2014 https://pmc.ncbi.nlm.nih.gov/articles/PMC3886980",
+  "Guinness World Records, 'Longest survival without food and water' (Andreas Mihavecz, 18 days, Austria 1979) https://guinnessworldrecords.com/world-records/67607-longest-survival-without-food-and-water",
+  "Mayo Clinic, 'Water: How much should you drink every day?' (food provides about 20% of daily fluid intake; coffee and tea count)",
+  "WHO, Oral rehydration salts (water, salt and sugar; glucose-sodium co-transport) and Merck Manual Professional, Hypernatremia (slow correction to avoid cerebral edema)"
+ ],
+ "lines": [
+  {
+   "text": "Right now, as you watch this, you are slowly drying out.",
+   "shot": [
+    "desert",
+    "walk",
+    "ALWAYS LEAKING"
+   ]
+  },
+  {
+   "text": "With every breath, every drop of sweat, every trip to the bathroom, water is leaving your body.",
+   "shot": [
+    "debt",
+    "LOSING WATER"
+   ]
+  },
+  {
+   "text": "Normally you just drink more and never think about it.",
+   "shot": [
+    "glass",
+    "plain",
+    "EASY FIX"
+   ]
+  },
+  {
+   "text": "But what if you stopped?",
+   "shot": [
+    "man",
+    "shock",
+    "WHAT IF?"
+   ]
+  },
+  {
+   "text": "No water, no juice, no tea. Nothing to drink for three whole days.",
+   "shot": [
+    "cal",
+    "3",
+    "DAYS, NO WATER"
+   ]
+  },
+  {
+   "text": "Hour by hour, here is exactly what your body would go through, and why the last day is the one that really matters.",
+   "shot": [
+    "clock",
+    "HOUR BY HOUR"
+   ]
+  },
+  {
+   "text": "First, you need to know how wet you really are.",
+   "shot": [
+    "chap",
+    "1",
+    "HOURS 0 TO 8",
+    "THE QUIET LEAK"
+   ]
+  },
+  {
+   "text": "Up to sixty percent of an adult body is water.",
+   "shot": [
+    "stat",
+    "60%",
+    "OF YOU IS WATER"
+   ]
+  },
+  {
+   "text": "Your brain and your heart are about seventy three percent water, and your lungs are about eighty three percent.",
+   "shot": [
+    "xr",
+    "brain",
+    "BRAIN: 73% WATER"
+   ]
+  },
+  {
+   "text": "That water is not just sitting there. It carries oxygen in your blood, cushions your joints, and keeps your body from overheating.",
+   "shot": [
+    "blood",
+    "WATER = TRANSPORT"
+   ]
+  },
+  {
+   "text": "And you lose it all day long.",
+   "shot": [
+    "debt",
+    "ALWAYS DRAINING"
+   ]
+  },
+  {
+   "text": "An average adult takes in and loses about two and a half liters of water every single day.",
+   "shot": [
+    "stat",
+    "2.5 L",
+    "LOST EVERY DAY"
+   ]
+  },
+  {
+   "text": "About one and a half liters leaves as urine.",
+   "shot": [
+    "kidney",
+    "flush",
+    "1.5 L AS URINE"
+   ]
+  },
+  {
+   "text": "The rest escapes through your skin and your breath, so quietly that you never notice it.",
+   "shot": [
+    "man",
+    "tired",
+    "INVISIBLE LOSS"
+   ]
+  },
+  {
+   "text": "Breathe onto a cold window and you can actually see it. That fog is water that just left your body.",
+   "shot": [
+    "man",
+    "point",
+    "WATER IN YOUR BREATH"
+   ]
+  },
+  {
+   "text": "So in the first few hours without a drink, nothing dramatic happens.",
+   "shot": [
+    "man",
+    "n",
+    "FEELS NORMAL"
+   ]
+  },
+  {
+   "text": "But the leak never stops, and your body starts counting.",
+   "shot": [
+    "clock",
+    "THE COUNT BEGINS"
+   ]
+  },
+  {
+   "text": "Deep in your brain, a tiny region called the hypothalamus is watching your blood.",
+   "shot": [
+    "xr",
+    "brain",
+    "HYPOTHALAMUS"
+   ]
+  },
+  {
+   "text": "It has special sensors that measure how concentrated your blood is.",
+   "shot": [
+    "gauge",
+    "ok",
+    "BLOOD SENSOR"
+   ]
+  },
+  {
+   "text": "As water leaves and salt stays behind, your blood gets slightly saltier.",
+   "shot": [
+    "cell",
+    "shrink",
+    "SALTIER BLOOD"
+   ]
+  },
+  {
+   "text": "And the moment the sensors notice, two alarms go off.",
+   "shot": [
+    "warn",
+    "TWO ALARMS"
+   ]
+  },
+  {
+   "text": "The first alarm is one you already know. Thirst.",
+   "shot": [
+    "man",
+    "tired",
+    "ALARM 1: THIRST"
+   ]
+  },
+  {
+   "text": "Here is the strange part. Thirst usually does not appear until you have already lost around one to two percent of your body water.",
+   "shot": [
+    "stat",
+    "1-2%",
+    "BEFORE YOU FEEL THIRST"
+   ]
+  },
+  {
+   "text": "So by the time you feel thirsty, your body has been running low for a while.",
+   "shot": [
+    "debt",
+    "ALREADY BEHIND"
+   ]
+  },
+  {
+   "text": "Your mouth starts to feel a little sticky, and you keep thinking about a cold glass of water.",
+   "shot": [
+    "glass",
+    "plain",
+    "THAT COLD GLASS"
+   ]
+  },
+  {
+   "text": "The second alarm is silent, and it is aimed at your kidneys.",
+   "shot": [
+    "chap",
+    "2",
+    "HOURS 8 TO 24",
+    "LOCKDOWN"
+   ]
+  },
+  {
+   "text": "Your brain releases a hormone called vasopressin, also known as antidiuretic hormone.",
+   "shot": [
+    "xr",
+    "head",
+    "VASOPRESSIN"
+   ]
+  },
+  {
+   "text": "Its message to your kidneys is simple. Stop wasting water.",
+   "shot": [
+    "kidney",
+    "show",
+    "STOP WASTING WATER"
+   ]
+  },
+  {
+   "text": "Your kidneys filter your blood all day, and normally they let a lot of water go.",
+   "shot": [
+    "kidney",
+    "filter",
+    "FILTERING"
+   ]
+  },
+  {
+   "text": "Now, tiny water channels open up in their tubes, and water gets pulled back into your blood instead of going to your bladder.",
+   "shot": [
+    "kidney",
+    "filter",
+    "PULLING WATER BACK"
+   ]
+  },
+  {
+   "text": "The result is less urine, and it gets darker and darker.",
+   "shot": [
+    "pee",
+    "2",
+    "DARKER URINE"
+   ]
+  },
+  {
+   "text": "Pale yellow turns to amber. That color is your body squeezing every possible drop back in.",
+   "shot": [
+    "pee",
+    "3",
+    "AMBER = LOW WATER"
+   ]
+  },
+  {
+   "text": "But there is a hard limit.",
+   "shot": [
+    "warn",
+    "A HARD LIMIT"
+   ]
+  },
+  {
+   "text": "Your kidneys still need to flush out waste, and to do that, you must make at least about half a liter of urine a day.",
+   "shot": [
+    "stat",
+    "0.5 L",
+    "MINIMUM URINE"
+   ]
+  },
+  {
+   "text": "So even in full lockdown mode, you keep losing water.",
+   "shot": [
+    "debt",
+    "STILL LEAKING"
+   ]
+  },
+  {
+   "text": "By the end of the first day, you might be down around one and a half percent of your body water.",
+   "shot": [
+    "stat",
+    "1.5%",
+    "AFTER DAY 1"
+   ]
+  },
+  {
+   "text": "That sounds tiny, but scientists have measured what it does.",
+   "shot": [
+    "man",
+    "point",
+    "MEASURED"
+   ]
+  },
+  {
+   "text": "In a University of Connecticut study, mild dehydration of about one and a half percent gave young women headaches, tiredness, and trouble concentrating.",
+   "shot": [
+    "xr",
+    "head",
+    "HEADACHE"
+   ]
+  },
+  {
+   "text": "Young men in a similar study felt tired, tense, and anxious, and struggled with memory and focus tasks.",
+   "shot": [
+    "man",
+    "tired",
+    "TIRED AND TENSE"
+   ]
+  },
+  {
+   "text": "And that is with only a tiny bit missing.",
+   "shot": [
+    "man",
+    "dizzy",
+    "JUST 1.5%"
+   ]
+  },
+  {
+   "text": "Now let's keep going.",
+   "shot": [
+    "clock",
+    "KEEP GOING"
+   ]
+  },
+  {
+   "text": "Day two is where it starts to feel serious.",
+   "shot": [
+    "chap",
+    "3",
+    "DAY 2",
+    "THICK BLOOD"
+   ]
+  },
+  {
+   "text": "After about two days without water, you could lose around four percent of your body weight in water.",
+   "shot": [
+    "cal",
+    "2",
+    "DAYS: ABOUT 4% GONE"
+   ]
+  },
+  {
+   "text": "And a big part of that water comes out of your blood.",
+   "shot": [
+    "blood",
+    "LESS BLOOD VOLUME"
+   ]
+  },
+  {
+   "text": "With less water in it, your blood becomes thicker and moves more slowly.",
+   "shot": [
+    "blood",
+    "THICKER BLOOD"
+   ]
+  },
+  {
+   "text": "Your heart has to work harder to push it around, so your heart rate climbs.",
+   "shot": [
+    "xr",
+    "heart",
+    "HEART RACES"
+   ]
+  },
+  {
+   "text": "Your blood pressure starts to drop, especially when you stand up.",
+   "shot": [
+    "man",
+    "dizzy",
+    "STAND UP, GET DIZZY"
+   ]
+  },
+  {
+   "text": "Get up too fast and the room spins, your vision dims, and you might faint.",
+   "shot": [
+    "man",
+    "dizzy",
+    "FAINTING RISK"
+   ]
+  },
+  {
+   "text": "Your mouth feels like sandpaper, because your body has cut back on saliva.",
+   "shot": [
+    "xr",
+    "tongue",
+    "DRY MOUTH"
+   ]
+  },
+  {
+   "text": "Swallowing gets harder, and talking for long makes your throat sting.",
+   "shot": [
+    "man",
+    "sick",
+    "HARD TO SWALLOW"
+   ]
+  },
+  {
+   "text": "Your lips crack, and your eyes feel dry and gritty.",
+   "shot": [
+    "man",
+    "tired",
+    "DRY EYES"
+   ]
+  },
+  {
+   "text": "Your skin changes too. Pinch it, and it stays tented for a moment instead of snapping back.",
+   "shot": [
+    "man",
+    "sick",
+    "SKIN STAYS TENTED"
+   ]
+  },
+  {
+   "text": "And then your body makes a dangerous trade.",
+   "shot": [
+    "warn",
+    "A DANGEROUS TRADE"
+   ]
+  },
+  {
+   "text": "To save water, it starts to sweat less.",
+   "shot": [
+    "thermo",
+    "1",
+    "LESS SWEAT"
+   ]
+  },
+  {
+   "text": "But sweat is how you cool down.",
+   "shot": [
+    "desert",
+    "sit",
+    "NO COOLING"
+   ]
+  },
+  {
+   "text": "So with less sweat, your body temperature starts to creep up.",
+   "shot": [
+    "thermo",
+    "2",
+    "TEMPERATURE RISING"
+   ]
+  },
+  {
+   "text": "In a hot place, this is how dehydration turns into heatstroke.",
+   "shot": [
+    "warn",
+    "HEATSTROKE RISK"
+   ]
+  },
+  {
+   "text": "Meanwhile, the cells all over your body are in trouble.",
+   "shot": [
+    "chap",
+    "4",
+    "DAY 2 NIGHT",
+    "SHRINKING CELLS"
+   ]
+  },
+  {
+   "text": "When the fluid around your cells gets too salty, water moves out of the cells to balance it.",
+   "shot": [
+    "cell",
+    "shrink",
+    "WATER LEAVES CELLS"
+   ]
+  },
+  {
+   "text": "The cells shrink, a little like grapes slowly turning into raisins.",
+   "shot": [
+    "cell",
+    "raisin",
+    "GRAPES TO RAISINS"
+   ]
+  },
+  {
+   "text": "Your brain cells feel this too.",
+   "shot": [
+    "cell",
+    "brain",
+    "BRAIN CELLS SHRINK"
+   ]
+  },
+  {
+   "text": "Your sodium levels climb, and your brain does not like it.",
+   "shot": [
+    "gauge",
+    "high",
+    "SODIUM CLIMBS"
+   ]
+  },
+  {
+   "text": "You become irritable, confused, and very, very tired.",
+   "shot": [
+    "man",
+    "dizzy",
+    "CONFUSED"
+   ]
+  },
+  {
+   "text": "Simple thoughts become slow and hard, and it is difficult to make good decisions.",
+   "shot": [
+    "xr",
+    "brain",
+    "FOGGY THINKING"
+   ]
+  },
+  {
+   "text": "Hunger fades, but thirst becomes the only thing you can think about.",
+   "shot": [
+    "man",
+    "sick",
+    "ONLY THIRST"
+   ]
+  },
+  {
+   "text": "Sleep does not help much either. You wake up with a pounding head and a tongue that feels glued to the roof of your mouth.",
+   "shot": [
+    "bed",
+    "BAD NIGHT"
+   ]
+  },
+  {
+   "text": "Now, here is something a lot of people get wrong about water.",
+   "shot": [
+    "man",
+    "point",
+    "A COMMON MYTH"
+   ]
+  },
+  {
+   "text": "Maybe you have heard that coffee does not count, because it dehydrates you.",
+   "shot": [
+    "myth",
+    "COFFEE DEHYDRATES YOU"
+   ]
+  },
+  {
+   "text": "In twenty fourteen, researchers in England tested this. Men drank either moderate amounts of coffee or the same amount of water for three days.",
+   "shot": [
+    "bars",
+    "WATER",
+    "SAME",
+    "COFFEE",
+    "SAME"
+   ]
+  },
+  {
+   "text": "They found no real difference in hydration between the two.",
+   "shot": [
+    "truth",
+    "NO REAL DIFFERENCE"
+   ]
+  },
+  {
+   "text": "So in moderate amounts, coffee and tea still count toward your daily water.",
+   "shot": [
+    "truth",
+    "THEY STILL COUNT"
+   ]
+  },
+  {
+   "text": "And food counts too. Fruits, vegetables and soups give you water, and they make up roughly a fifth of the water most people take in.",
+   "shot": [
+    "stat",
+    "20%",
+    "OF WATER FROM FOOD"
+   ]
+  },
+  {
+   "text": "That is why going without drinks is very different from going without water completely.",
+   "shot": [
+    "glass",
+    "plain",
+    "FOOD HELPS"
+   ]
+  },
+  {
+   "text": "But in our experiment, there is no drink of any kind. And now comes day three.",
+   "shot": [
+    "chap",
+    "5",
+    "DAY 3",
+    "SHUTDOWN"
+   ]
+  },
+  {
+   "text": "By now, you might be missing five percent or more of your body water.",
+   "shot": [
+    "stat",
+    "5%+",
+    "BY DAY 3"
+   ]
+  },
+  {
+   "text": "Headaches get worse, exhaustion gets heavier, and your mood crashes.",
+   "shot": [
+    "man",
+    "sick",
+    "EXHAUSTED"
+   ]
+  },
+  {
+   "text": "Your body now protects what matters most, your brain and your heart.",
+   "shot": [
+    "xr",
+    "heart",
+    "PROTECT THE CORE"
+   ]
+  },
+  {
+   "text": "So it cuts blood flow to organs it sees as less urgent, like your kidneys and your gut.",
+   "shot": [
+    "xr",
+    "gut",
+    "LESS BLOOD TO GUT"
+   ]
+  },
+  {
+   "text": "And that is where real damage begins.",
+   "shot": [
+    "warn",
+    "ORGAN DAMAGE"
+   ]
+  },
+  {
+   "text": "Without enough blood flowing through them, your kidneys can no longer filter properly.",
+   "shot": [
+    "kidney",
+    "limit",
+    "KIDNEYS STRUGGLE"
+   ]
+  },
+  {
+   "text": "Waste products that are normally flushed away start building up in your blood.",
+   "shot": [
+    "blood",
+    "WASTE BUILDS UP"
+   ]
+  },
+  {
+   "text": "Your urine is now very dark, and there is very little of it.",
+   "shot": [
+    "pee",
+    "5",
+    "VERY DARK"
+   ]
+  },
+  {
+   "text": "Your heart is racing even when you lie still, and your hands and feet may feel cold, because blood is being pulled toward your core.",
+   "shot": [
+    "xr",
+    "heart",
+    "RACING AT REST"
+   ]
+  },
+  {
+   "text": "If dehydration keeps going, the kidneys can start to fail.",
+   "shot": [
+    "kidney",
+    "limit",
+    "KIDNEY FAILURE RISK"
+   ]
+  },
+  {
+   "text": "Doctors consider a loss of around ten percent of body weight in water an emergency, and losses much beyond that are often fatal.",
+   "shot": [
+    "stat",
+    "10%",
+    "EMERGENCY"
+   ]
+  },
+  {
+   "text": "At that point, people can become delirious, their blood pressure falls dangerously low, and they can slip into unconsciousness.",
+   "shot": [
+    "man",
+    "dizzy",
+    "DELIRIUM"
+   ]
+  },
+  {
+   "text": "In mild weather, the most likely end is kidney failure and toxic waste in the blood.",
+   "shot": [
+    "kidney",
+    "limit",
+    "TOXIC BUILDUP"
+   ]
+  },
+  {
+   "text": "In the heat, it is the body overheating that kills first.",
+   "shot": [
+    "thermo",
+    "3",
+    "OVERHEATING"
+   ]
+  },
+  {
+   "text": "So how long can a person actually last?",
+   "shot": [
+    "chap",
+    "6",
+    "THE LIMITS",
+    "HOW LONG?"
+   ]
+  },
+  {
+   "text": "You may have heard the survival rule of threes. Three minutes without air, three days without water, three weeks without food.",
+   "shot": [
+    "cal",
+    "3",
+    "THE RULE OF THREES"
+   ]
+  },
+  {
+   "text": "Three days is a rough guide, not a fixed deadline.",
+   "shot": [
+    "truth",
+    "ONLY A GUIDE"
+   ]
+  },
+  {
+   "text": "In a hot desert, while walking under the sun, a person can sweat out more than a liter an hour. That can become deadly in less than a day.",
+   "shot": [
+    "desert",
+    "walk",
+    "HOURS, NOT DAYS"
+   ]
+  },
+  {
+   "text": "In nineteen ninety four, a runner named Mauro Prosperi got lost in a sandstorm in the Sahara during a desert race.",
+   "shot": [
+    "desert",
+    "walk",
+    "SAHARA, 1994"
+   ]
+  },
+  {
+   "text": "He wandered for about ten days, and he survived, but he lost around fifteen kilos and needed years to fully recover.",
+   "shot": [
+    "cal",
+    "10",
+    "DAYS LOST IN THE SAHARA"
+   ]
+  },
+  {
+   "text": "At the other extreme, the Guinness record for surviving without food or water belongs to Andreas Mihavecz.",
+   "shot": [
+    "myth0",
+    "18 DAYS",
+    "ANDREAS MIHAVECZ, 1979"
+   ]
+  },
+  {
+   "text": "In nineteen seventy nine, the eighteen year old was locked in a police cell in Austria and forgotten for eighteen days.",
+   "shot": [
+    "cal",
+    "18",
+    "DAYS FORGOTTEN"
+   ]
+  },
+  {
+   "text": "He reportedly survived by licking condensation off the walls, which means he was not truly at zero water.",
+   "shot": [
+    "truth",
+    "A LITTLE WATER"
+   ]
+  },
+  {
+   "text": "So the real answer is that it depends on heat, activity, your body, and whether you get any water at all from food or the air.",
+   "shot": [
+    "bars",
+    "COOL ROOM",
+    "DAYS",
+    "HOT DESERT",
+    "HOURS"
+   ]
+  },
+  {
+   "text": "For a healthy adult resting in the shade, most experts put the limit at a few days, and in the best conditions maybe around a week.",
+   "shot": [
+    "cal",
+    "7",
+    "DAYS AT BEST"
+   ]
+  },
+  {
+   "text": "But nobody should ever try to find their own limit.",
+   "shot": [
+    "warn",
+    "DO NOT TRY THIS"
+   ]
+  },
+  {
+   "text": "Now the good news. What happens when that first sip finally arrives?",
+   "shot": [
+    "chap",
+    "7",
+    "THE RESCUE",
+    "FIRST SIP"
+   ]
+  },
+  {
+   "text": "For mild dehydration, drinking water steadily is usually enough, and your body bounces back fast.",
+   "shot": [
+    "glass",
+    "plain",
+    "SIP STEADILY"
+   ]
+  },
+  {
+   "text": "Your kidneys switch off lockdown, your urine gets pale again, and the headache fades.",
+   "shot": [
+    "pee",
+    "1",
+    "PALE AGAIN"
+   ]
+  },
+  {
+   "text": "Within an hour or so of drinking, much of that water has already been absorbed into your blood.",
+   "shot": [
+    "blood",
+    "WATER BACK IN BLOOD"
+   ]
+  },
+  {
+   "text": "Because you also lose salts, doctors often recommend oral rehydration drinks, which mix water, a little salt, and a little sugar.",
+   "shot": [
+    "glass",
+    "salt",
+    "WATER + SALT + SUGAR"
+   ]
+  },
+  {
+   "text": "That mix helps your gut pull water back into your blood faster.",
+   "shot": [
+    "gut",
+    "FASTER ABSORPTION"
+   ]
+  },
+  {
+   "text": "But severe dehydration is a medical emergency. People who are confused, fainting, or not peeing need hospital care and fluids through a drip.",
+   "shot": [
+    "warn",
+    "SEVERE = HOSPITAL"
+   ]
+  },
+  {
+   "text": "Doctors refill them carefully, because a brain that adapted to salty blood must be brought back slowly.",
+   "shot": [
+    "cell",
+    "normal",
+    "REFILL SLOWLY"
+   ]
+  },
+  {
+   "text": "So let's recap the three days.",
+   "shot": [
+    "clock",
+    "RECAP"
+   ]
+  },
+  {
+   "text": "In the first hours, the leak starts and thirst arrives only after you have lost one to two percent.",
+   "shot": [
+    "debt",
+    "HOURS: THIRST"
+   ]
+  },
+  {
+   "text": "On day one, hormones lock down your kidneys, your urine darkens, and headaches and low mood kick in.",
+   "shot": [
+    "pee",
+    "3",
+    "DAY 1: LOCKDOWN"
+   ]
+  },
+  {
+   "text": "On day two, your blood thickens, your heart races, you get dizzy, and you stop cooling down.",
+   "shot": [
+    "xr",
+    "heart",
+    "DAY 2: THICK BLOOD"
+   ]
+  },
+  {
+   "text": "And on day three, your cells shrink, your thinking fogs, and your kidneys begin to struggle.",
+   "shot": [
+    "kidney",
+    "limit",
+    "DAY 3: SHUTDOWN"
+   ]
+  },
+  {
+   "text": "Your body fights incredibly hard to keep every drop, but it can only stretch so far.",
+   "shot": [
+    "man",
+    "point",
+    "EVERY DROP COUNTS"
+   ]
+  },
+  {
+   "text": "So the next time you feel thirsty, listen. Your brain has already been counting for a while.",
+   "shot": [
+    "glass",
+    "plain",
+    "LISTEN TO THIRST"
+   ]
+  },
+  {
+   "text": "If you learned something new, subscribe to AlphaLogics for a new what if every day.",
+   "shot": [
+    "sub"
+   ]
+  },
+  {
+   "text": "And tell me in the comments, what should we test next?",
+   "shot": [
+    "man",
+    "grin",
+    "COMMENT BELOW"
+   ]
+  }
+ ]
+}
