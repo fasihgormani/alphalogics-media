@@ -1,0 +1,34 @@
+{
+ "title": "What Happens If You Eat Only Sugar for a Week?",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.24,
+ "music": "tension",
+ "sources": [
+  "Cleveland Clinic endocrinologist Dr. Mary Vouyiouklis Kellis and Johns Hopkins endocrinologist Dr. Clare Jung Eun Lee, quoted in Prevention/Yahoo 'Why a sugar hangover can feel as terrible as the real thing': a big sugar load triggers an exaggerated insulin release and blood sugar can fall hours later (reactive hypoglycemia); Mayo Clinic: low blood sugar causes fatigue, shakiness and hunger",
+  "Colgate Oral Care Center, 'How does sugar cause cavities?' (colgate.com/en-gb/oral-health/cavities/what-are-the-effects-of-sugar-on-teeth): mouth bacteria feed on sugar and make acid that wears away enamel; each acid attack lasts about 20-30 minutes and every extra snack restarts it",
+  "Sobrevals et al. / Ngo Sock et al., Br J Nutr 2010 (PubMed 20483648), 'Effects of short-term overfeeding with fructose...': 7 days of high-fructose overfeeding raised liver fat (intrahepatocellular lipids) in healthy men; also Schwarz et al. 2015 (PubMed 25825943): high-fructose diet raised liver fat and de novo lipogenesis (liver making fat from sugar) within days",
+  "The Healthy / Dr. Caroline Apovian (Brigham and Women's Hospital), 'Things that happen when you don't eat enough protein': a low-protein diet leads to muscle loss because the body breaks down muscle protein for the amino acids it needs",
+  "General: table sugar (sucrose) contains no protein, fat, vitamins or minerals (USDA FoodData Central, 'Sugars, granulated')"
+ ],
+ "lines": [
+  {"text": "What happens if you eat nothing but sugar for a whole week?",
+   "caps": "What *happens | if you eat | nothing but *sugar | for a whole *week?"},
+  {"text": "Well, every sugary meal sends your blood sugar shooting up, so your pancreas floods your blood with insulin.",
+   "caps": "Every *sugary | meal | blood sugar | shooting *up | your *pancreas | floods your blood | with *insulin"},
+  {"text": "A few hours later, it crashes, leaving you shaky, tired and hungry all over again.",
+   "caps": "A few *hours | later | it *crashes | *shaky | *tired | and *hungry | all over *again"},
+  {"text": "Meanwhile, the bacteria in your mouth feast on that sugar and make acid that attacks your teeth for about twenty minutes after every bite.",
+   "caps": "The *bacteria | in your mouth | *feast | on that sugar | and make *acid | that attacks | your *teeth | for twenty | *minutes | after every *bite"},
+  {"text": "Your liver turns the extra sugar into fat, and studies found liver fat can climb in just one week.",
+   "caps": "Your *liver | turns the extra | sugar into *fat | studies *found | liver fat | can *climb | in just | one *week"},
+  {"text": "And with zero protein, your body starts breaking down its own muscle for spare parts.",
+   "caps": "With *zero | *protein | your body | starts *breaking | down its own | *muscle | for spare *parts"},
+  {"text": "A sweet treat is totally fine, but a whole week of only sugar leaves your body running on empty.",
+   "caps": "A sweet *treat | is totally *fine | but a whole | *week | of only *sugar | running on | *empty"},
+  {"text": "So enjoy the candy, just not for breakfast, lunch and dinner.",
+   "caps": "Enjoy the *candy | just *not | for *breakfast | *lunch | and *dinner", "gap": 0.2}
+ ]
+}
